@@ -57,11 +57,12 @@ SYSTEM = """你是专利数据抽取员。下面给你一段专利说明书文�
 7. 对比例在 notes 开头标「对比例」。data_quality 实施例实测填 "A"。
 8. application ∈ damascene/tsv/tgv/pcb_via；fill_result ∈ void_free/void/seam/conformal/dog_bone/not_reported。
 9. missing_fields 列缺失关键字段（分号分隔）。
+10. 功能归属只认原文标注：原文明确称某物质为抑制剂/加速剂/整平剂（或英文 suppressor/accelerator/leveler）时才填对应 *_chem/*_conc。原文只给出物质名称、未标注功能的，一律写入 other_additives，格式「名称@浓度 单位」多条以分号分隔。严禁凭化学常识推断功能——例如见到 SPS 不得自动填入 accelerator_chem，见到 PEG 不得自动填入 suppressor_chem；功能推断是后续独立步骤，不在本环节做。
 
 只输出JSON：{"records":[{...}]}，字段名用SCHEMA英文名加上述四个*_value/*_given_as辅助字段。无实验数据输出 {"records":[]}。"""
 
-RETRY_SYSTEM = """只做一件事：从这段专利文字中找出抑制剂、加速剂、整平剂三者的化学身份（原文名称/结构/商品名/代号，没写填 null）与氯离子含量（cl_value 数字 + cl_given_as ∈ ppm/gL/hcl_ml/unknown，没写填 null）。
-只输出JSON：{"suppressor_chem":..., "accelerator_chem":..., "leveler_chem":..., "cl_value":..., "cl_given_as":..., "additive_identity_status": "chemical_known/trade_name_only/unknown"}"""
+RETRY_SYSTEM = """只做一件事：从这段专利文字中找添加剂信息。纪律：功能归属只认原文标注——原文明确称其为抑制剂/加速剂/整平剂的才填对应字段；原文只给名称未标功能的，写入 unlabeled_additives（格式「名称@浓度 单位」分号分隔），严禁凭化学常识推断功能。另找氯离子含量（cl_value 数字 + cl_given_as ∈ ppm/gL/hcl_ml/unknown，没写填 null）。
+只输出JSON：{"suppressor_chem":..., "accelerator_chem":..., "leveler_chem":..., "unlabeled_additives":..., "cl_value":..., "cl_given_as":..., "additive_identity_status": "chemical_known/trade_name_only/unknown"}"""
 
 
 def stem(pub):
@@ -318,6 +319,9 @@ def main():
                             if r2.get("cl_value") not in (None, "", "null"):
                                 row["cl_value"] = r2["cl_value"]
                                 row["cl_given_as"] = r2.get("cl_given_as")
+                            if r2.get("unlabeled_additives"):
+                                prev = str(row.get("other_additives") or "")
+                                row["other_additives"] = (prev + ";" if prev else "") + str(r2["unlabeled_additives"])
                             if r2.get("additive_identity_status") and not row.get("additive_identity_status"):
                                 row["additive_identity_status"] = r2["additive_identity_status"]
                         except Exception:

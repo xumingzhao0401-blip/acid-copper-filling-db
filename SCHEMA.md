@@ -23,6 +23,8 @@
 | `h2so4_g_l` | g/L（原文 mL/L 浓硫酸按密度 1.84、98% 换算，注明） |
 | `cl_ppm` | Cl⁻，ppm (mg/L) |
 | `suppressor_chem` | 抑制剂化学身份（如 PEG-8000、PPG、EO/PO 共聚物）；只知商品名的填商品名并在 `additive_identity_status` 标 `trade_name_only` |
+
+> **功能归属纪律（2026-12-02 定，v2 起执行）**：抑制剂/加速剂/整平剂三个角色字段只收录原文明确标注功能的物质。原文只给物质名称、未标功能的，记入 `other_additives`（格式「名称@浓度 单位」），功能留空待后续独立推断步骤处理（推断结果另行标注、绝不回填事实层）。理由：专利常只写「加入某物质」而不说它是哪一剂，凭化学常识猜功能会污染数据。
 | `suppressor_conc` | 浓度 + 单位写在 `suppressor_conc_unit`（ppm / mg/L / mL/L） |
 | `accelerator_chem` | 加速剂化学身份（如 SPS、MPS、DPS）；同上规则 |
 | `accelerator_conc` | 同上 |
