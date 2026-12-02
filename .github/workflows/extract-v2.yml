@@ -1,0 +1,38 @@
+name: extract-pilot
+
+# Step-2 pilot: fetch full text from Google Patents pages for a
+# stratified sample of relevant records, extract example-level data
+# with DeepSeek per SCHEMA, open a PR with the resulting CSV.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  extract:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Run extraction pilot (24 patents, v2)
+        env:
+          DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
+        run: python scripts/extract_v2.py
+      - name: Remove credentials file before PR
+        run: rm -f gha-creds-*.json
+      - name: Open PR with extracted records
+        uses: peter-evans/create-pull-request@v6
+        with:
+          branch: auto-extract-pilot-v2
+          title: 第二步试点：24 篇全文抽取 v2
+          commit-message: 'extraction pilot: 24 patents full-text extraction'
+          body: |
+            从已筛出的相关专利中分层抽 24 篇，抓 Google Patents 全文，
+            按 SCHEMA 47 字段抽实施例数据，数字经脚本回查原文。
+            结果见 data/extraction/pilot_extract_v2.csv，人工核验后再决定放量。
+          add-paths: |
+            data/extraction/pilot_extract_v2.csv
