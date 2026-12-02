@@ -36,6 +36,11 @@ SYSTEM = (
 
 def fetch_rows():
     from google.cloud import bigquery
+    seen = set()
+    exclude_path = "data/screening/screened_ids.txt"
+    if os.path.exists(exclude_path):
+        with open(exclude_path, encoding="utf-8") as f:
+            seen = {ln.strip() for ln in f if ln.strip()}
     client = bigquery.Client(project=PROJECT)
     q = f"""
     SELECT publication_number, country_code,
@@ -43,13 +48,20 @@ def fetch_rows():
            title, abstract
     FROM {TABLE}
     ORDER BY RAND()
-    LIMIT {LIMIT}
+    LIMIT {LIMIT * 4}
     """
-    rows = [dict(r) for r in client.query(q).result()]
-    for r in rows:
-        d = str(r.get("pub_date") or "")
-        if len(d) == 8 and d.isdigit():
-            r["pub_date"] = f"{d[:4]}-{d[4:6]}-{d[6:]}"
+    rows = []
+    for r in client.query(q).result():
+        d = dict(r)
+        if d["publication_number"] in seen:
+            continue
+        pd = str(d.get("pub_date") or "")
+        if len(pd) == 8 and pd.isdigit():
+            d["pub_date"] = f"{pd[:4]}-{pd[4:6]}-{pd[6:]}"
+        rows.append(d)
+        if len(rows) >= LIMIT:
+            break
+    print(f"excluded {len(seen)} already-screened ids; kept {len(rows)} new rows")
     return rows
 
 

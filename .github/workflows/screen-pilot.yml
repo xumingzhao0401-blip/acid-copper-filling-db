@@ -37,6 +37,24 @@ jobs:
           PILOT_LIMIT: ${{ inputs.limit }}
           SCREEN_OUT: data/screening/screen_${{ inputs.limit }}${{ inputs.tag }}.csv
         run: python scripts/screen_pilot.py
+      - name: Append new ids to screened list
+        run: |
+          python3 - <<'PYEOF'
+          import csv, os
+          out = os.environ["SCREEN_OUT"]
+          ids_path = "data/screening/screened_ids.txt"
+          seen = set()
+          if os.path.exists(ids_path):
+              seen = {ln.strip() for ln in open(ids_path) if ln.strip()}
+          with open(out, encoding="utf-8") as f:
+              for r in csv.DictReader(f):
+                  seen.add(r["publication_number"])
+          with open(ids_path, "w", encoding="utf-8") as f:
+              f.write("\n".join(sorted(seen)) + "\n")
+          print("screened ids now:", len(seen))
+          PYEOF
+        env:
+          SCREEN_OUT: data/screening/screen_${{ inputs.limit }}${{ inputs.tag }}.csv
       - name: Remove credentials file before PR
         run: rm -f gha-creds-*.json
       - name: Open PR with screening results
@@ -51,3 +69,4 @@ jobs:
             人工抽查误判后再决定是否放量。
           add-paths: |
             data/screening/screen_${{ inputs.limit }}${{ inputs.tag }}.csv
+            data/screening/screened_ids.txt
