@@ -1,4 +1,4 @@
-DEEPSEEK_API_KEY=
+.env
 *.pdf
 __pycache__/
 data/harvest_*.csv
