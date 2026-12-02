@@ -19,6 +19,7 @@ jobs:
       - name: Incremental harvest since watermark
         run: |
           WM=$(cat data/watermark.txt)
+          mkdir -p data/incremental
           TODAY=$(date -u +%F)
           echo "watermark=$WM today=$TODAY"
           bq query --use_legacy_sql=false --format=csv --max_rows=100000 \
