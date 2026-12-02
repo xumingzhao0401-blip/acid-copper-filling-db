@@ -2,3 +2,5 @@
 *.pdf
 __pycache__/
 data/harvest_*.csv
+
+gha-creds-*.json

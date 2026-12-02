@@ -20,6 +20,8 @@ jobs:
         run: |
           pip install -q google-cloud-bigquery
           python3 scripts/bq_incremental.py
+      - name: Remove credentials file before PR
+        run: rm -f gha-creds-*.json
       - name: Open PR with new rows
         uses: peter-evans/create-pull-request@v6
         with:
