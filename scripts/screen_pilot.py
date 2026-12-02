@@ -38,13 +38,18 @@ def fetch_rows():
     client = bigquery.Client(project=PROJECT)
     q = f"""
     SELECT publication_number, country_code,
-           FORMAT_DATE('%Y-%m-%d', publication_date) AS pub_date,
+           CAST(publication_date AS STRING) AS pub_date,
            title, abstract
     FROM {TABLE}
     ORDER BY RAND()
     LIMIT {LIMIT}
     """
-    return [dict(r) for r in client.query(q).result()]
+    rows = [dict(r) for r in client.query(q).result()]
+    for r in rows:
+        d = str(r.get("pub_date") or "")
+        if len(d) == 8 and d.isdigit():
+            r["pub_date"] = f"{d[:4]}-{d[4:6]}-{d[6:]}"
+    return rows
 
 
 def classify(api_key, model, title, abstract):
