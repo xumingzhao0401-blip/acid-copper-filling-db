@@ -29,7 +29,7 @@ SYSTEM = (
     "与填充无关的表面处理。"
     '只输出JSON：{"relevant": true或false, '
     '"application": "damascene|tsv|tgv|pcb_via|other|unknown", '
-    '"confidence": "high|low", "reason": "一句话理由（中文，引用摘要原词）"}'
+    '"confidence": "high|low", "reason": "理由（中文25字内，引用摘要原词）"}'
 )
 
 
@@ -60,7 +60,7 @@ def classify(api_key, model, title, abstract):
                      {"role": "user", "content": user}],
         "response_format": {"type": "json_object"},
         "temperature": 0,
-        "max_tokens": 200,
+        "max_tokens": 500,
     }).encode()
     req = urllib.request.Request(API, data=body, method="POST", headers={
         "Authorization": f"Bearer {api_key}",
@@ -68,7 +68,15 @@ def classify(api_key, model, title, abstract):
     with urllib.request.urlopen(req, timeout=60) as r:
         resp = json.loads(r.read())
     content = resp["choices"][0]["message"]["content"]
-    return json.loads(content), resp.get("usage", {})
+    try:
+        return json.loads(content), resp.get("usage", {})
+    except json.JSONDecodeError:
+        import re
+        m = re.search(r'"relevant"\s*:\s*(true|false)', content)
+        if not m:
+            raise
+        return {"relevant": m.group(1) == "true", "application": "unknown",
+                "confidence": "low", "reason": "(JSON截断，靠正则兜底)"}, resp.get("usage", {})
 
 
 def main():
@@ -95,10 +103,17 @@ def main():
                     if e.code in (400, 404) and m != models[-1]:
                         continue
                     raise
+                except Exception:
+                    if m == models[-1]:
+                        verdict = {"relevant": "", "application": "",
+                                   "confidence": "", "reason": "(调用失败，待重跑)"}
+                    continue
             tot_in += usage.get("prompt_tokens", 0)
             tot_out += usage.get("completion_tokens", 0)
-            rel = bool(verdict.get("relevant"))
-            n_rel += rel
+            raw_rel = verdict.get("relevant")
+            rel = raw_rel if isinstance(raw_rel, bool) else ""
+            if rel is True:
+                n_rel += 1
             w.writerow([row["publication_number"], row["country_code"],
                         row["pub_date"], row["title"], rel,
                         verdict.get("application", ""),
