@@ -1,0 +1,1199 @@
+publication_number,country,pub_date,title,application,confidence,reason
+CN-100371502-C,CN,2008-02-27,Electrochemical plating electrolyte and method for plating metal on plating surface,unknown,low,提gap filling及聚合物添加剂，未明确铜/酸性
+CN-100577890-C,CN,2010-01-06,Electroplating method for improving uniformity of electroplated film,unknown,high,铜电镀开口，含accelerator并去镀整平
+CN-100589682-C,CN,2010-02-10,用于填充通孔的方法,other,high,涉及通孔填充的电镀方法，但未明确酸性硫酸铜
+CN-100595343-C,CN,2010-03-24,电镀铜浴和电镀铜的方法,unknown,high,含leveler的硫酸铜浴用于填充via hole
+CN-101053286-A,CN,2007-10-10,"Electrochemical method for filling hole with metal, especially with copper filling hole of printed circuit board",pcb_via,high,摘要明确涉及印刷电路板通孔铜填充电镀工艺
+CN-101099231-A,CN,2008-01-02,微电子中的铜电沉积,damascene,high,半导体亚微米互连特征，聚醚抑制剂，超填充
+CN-101137680-B,CN,2011-08-17,聚乙烯基铵化合物、及其制法、包含该化合物的酸性溶液和电解沉积铜沉积物的方法,unknown,low,酸性溶液电解沉积铜含聚乙烯基铵化合物，属添加剂化学
+CN-101378632-A,CN,2009-03-04,Method for forming wiring and interlayer connection via,damascene,high,摘要提及沟槽凹陷选择性沉积金属，添加剂抑制电镀反应
+CN-101416569-A,CN,2009-04-22,Electrolytic method for filling holes and recesses with metal,pcb_via,high,摘要提及填充盲孔/微盲孔，属孔填充电镀
+CN-101715495-B,CN,2012-07-04,Acid copper electroplating bath composition,pcb_via,high,摘要含抑制剂、光亮剂、整平剂添加剂，用于PCB通孔电镀
+CN-101796221-A,CN,2010-08-04,Copper electroplating bath,unknown,high,摘要明确“filling non-through holes”及leveller添加剂
+CN-101855714-A,CN,2010-10-06,穿硅通孔的铜金属填充,tsv,high,穿硅通孔铜填充，电解铜沉积组合物含极化剂/去极化剂
+CN-101892501-A,CN,2010-11-24,铜填充方法,other,high,酸性硫酸铜电镀填充高深宽比非通孔，含光亮剂添加剂
+CN-101911257-B,CN,2012-03-07,ULSI micro-interconnect member having ruthenium electroplating layer on barrier layer,damascene,high,ULSI微互连的vias/trenches经铜电镀填充，无空洞
+CN-101960054-A,CN,2011-01-26,"Aqueous, acid bath and method for the electrolytic deposition of copper",pcb_via,high,用于盲微孔和沟槽，含光亮剂/整平剂
+CN-101960054-B,CN,2012-07-04,"Aqueous, acid bath and method for the electrolytic deposition of copper",pcb_via,high,摘要含blind micro vias和trenches，电镀铜添加剂brightener/leveler
+CN-102021616-B,CN,2016-04-27,Copper electroplating bath and use the electro-plating method of this copper electroplating bath,pcb_via,high,硫酸铜浴含整平剂，改善通孔包覆与盲孔封埋
+CN-102061469-B,CN,2015-08-19,For the method and system of barrier layer surface passivation,damascene,low,摘要提及阻挡层沉积填充铜层用于半导体金属化，涉及铜填充
+CN-102250319-A,CN,2011-11-23,电镀液及电镀方法,unknown,high,含“流平剂”及咪唑环氧反应产物，属铜电镀添加剂化学
+CN-102276796-B,CN,2013-04-24,Electroplating bath and method,unknown,high,铜电镀液含整平剂，属添加剂化学
+CN-102286760-B,CN,2016-10-05,用金属电化学填充高纵横比的大型凹入特征的方法、水溶液电镀槽溶液、电镀设备以及系统,tsv,high,摘要明确TSVs及DSI抑制剂铜填充
+CN-102304218-B,CN,2013-11-06,Plating solution and plating method,damascene,high,铜电镀液含整平剂苯并咪唑环氧化物反应产物，沉积基本平坦铜层
+CN-102318041-A,CN,2012-01-11,"Process for electrodeposition of copper chip to chip, chip to wafer and wafer to wafer interconnects in through-silicon vias (tsv)",tsv,high,通孔中电沉积铜形成TSV，含酸、铜离子及添加剂
+CN-102369315-A,CN,2012-03-07,包含抑制剂的无空隙亚微米结构填充用金属电镀组合物,damascene,high,亚微米结构填充、抑制剂，属大马士革填充添加剂
+CN-102449742-B,CN,2015-12-09,用于在薄籽晶层上进行电镀的脉冲序列,damascene,high,摘要提及bottom-up fill及籽晶层保护，属铜互连填充
+CN-102471910-A,CN,2012-05-23,用于无孔隙亚微观特征填充的包含抑制剂的金属电镀组合物,other,low,摘要提及无孔隙亚微观特征填充及抑制剂添加剂，但未明确酸性硫酸铜或具体应用类型
+CN-102629601-A,CN,2012-08-08,Bonded stacked wafers and methods of electroplating bonded stacked wafers,tsv,high,摘要涉及硅通孔(TSVs)及种子层，与TSV电镀填充相关
+CN-102629601-B,CN,2014-12-10,Bonded stacked wafers and methods of electroplating bonded stacked wafers,tsv,high,摘要提及TSVs及种子层电镀
+CN-102644095-A,CN,2012-08-22,Method of copper electroplating,unknown,low,摘要提及铜电镀液含第一添加剂化合物，属添加剂化学，但未明确填充应用
+CN-102644095-B,CN,2016-06-08,Electrocoppering method,unknown,low,摘要含“电镀铜溶液”“第一添加剂”“晶种层”，属添加剂化学但未明填充
+CN-102803389-B,CN,2016-07-06,包含流平剂的金属电镀用组合物,unknown,low,金属电镀组合物含流平剂，聚亚烷基亚胺添加剂，未明确酸性硫酸铜或填充
+CN-102804343-B,CN,2015-06-10,用于增强型镶嵌金属填充的润湿预处理的设备,damascene,high,标题含镶嵌金属填充，摘要提预湿改善特征填充率
+CN-102939339-B,CN,2016-02-17,Comprise the composition for metal electroplating of levelling reagent,other,low,金属电镀组合物含整平剂，但摘要未明确酸性硫酸铜或孔填充
+CN-102939408-A,CN,2013-02-20,铜电镀组合物和使用该组合物填充半导体衬底中的空腔的方法,tsv,high,铜电镀填充半导体空腔via结构，用于3D集成电路
+CN-103038397-B,CN,2016-05-11,通过加热衬底和冷却电解质在硅通孔（tsv）中电沉积芯片到芯片、芯片到晶片以及晶片到晶片铜互连的方法,tsv,high,摘要明确在TSV高深宽比孔中电沉积金属
+CN-103103584-A,CN,2013-05-15,Plating bath and method,unknown,high,铜镀液含整平剂，吡啶化合物与环氧反应产物
+CN-103140057-A,CN,2013-06-05,Via hole plating method and printed circuit board manufactured using the same,pcb_via,high,PCB via hole采用pattern fill plating，提升via filling efficiency
+CN-103173811-A,CN,2013-06-26,Copper electroplating solution and method of copper electroplating,other,high,铜电镀溶液含-X-S-Y-化合物，用于良好填充通孔
+CN-103179806-A,CN,2013-06-26,Through-hole plating and filling combined method,pcb_via,high,铜电镀适合通孔与盲微孔填充
+CN-103184489-A,CN,2013-07-03,Copper electroplating solution and method of copper electroplating,unknown,low,摘要提及铜电镀液和填充孔，但未明确孔类型
+CN-103361681-B,CN,2016-11-16,The addition of C that can change TSV micropore copper facing filling mode and the electroplate liquid comprising it,tsv,high,摘要明确用于TSV微孔镀铜填充及添加剂C
+CN-103361694-A,CN,2013-10-23,Micro-pore electroplated copper filling method for three-dimensional (3D) copper interconnection high aspect ratio through-silicon-via technology,tsv,high,硅通孔高深宽比微孔电镀填铜，涉及铜电镀液与添加剂分布
+CN-103492617-A,CN,2014-01-01,Process for filling vias in the microelectronics,tsv,high,涉及through silicon via铜填充与leveler脱附
+CN-103493609-B,CN,2017-05-31,Coating method,pcb_via,low,印刷基板through hole填充，涉及镀液
+CN-103646923-A,CN,2014-03-19,Electroplating method for wafer level substrate micro through hole,pcb_via,high,晶圆级基板微通孔电镀，硫酸铜溶液填充通孔
+CN-103992235-A,CN,2014-08-20,用于电沉积的添加剂,unknown,high,铜电镀整平剂添加剂，含正电荷氮基团
+CN-104053313-A,CN,2014-09-17,Method Of Filling Through-holes,pcb_via,high,PCB通孔电镀铜填充，涉及光亮剂和流平剂
+CN-104053313-B,CN,2017-08-08,The method for filling through hole,pcb_via,high,PCB通孔电镀填充，含光亮剂和整平剂添加剂
+CN-104195602-A,CN,2014-12-10,Composition for metal plating comprising suppressing agent for void free submicron feature filling,damascene,high,金属电镀抑制剂用于无空洞亚微米填充
+CN-104233451-B,CN,2017-11-24,利用场与特征对比的tsv浴评估,tsv,high,摘要明确TSV填充浴评估与填孔预测
+CN-104746112-A,CN,2015-07-01,Preparation method of blind hole full copper filling additive,pcb_via,high,摘要称盲孔填铜添加剂用于电路板电镀盲孔填充
+CN-104854265-A,CN,2015-08-19,Copper plating bath composition,pcb_via,high,酸性铜电镀液含脲撑聚合物，用于填充凹槽结构
+CN-104966671-A,CN,2015-10-07,Apparatus for wetting pretreatment for enhanced damascene metal filling,damascene,high,标题含damascene metal filling，摘要提预润湿改善特征填充速率
+CN-105027265-A,CN,2015-11-04,用于半导体晶片的电化学沉积工艺,tsv,high,摘要提及TSV特征与SPS转MPS的槽液失效
+CN-105075411-A,CN,2015-11-18,Method for manufacturing multilayer wiring substrate,pcb_via,high,通孔用孔利用填充电镀层填埋，属PCB孔填充
+CN-105102687-A,CN,2015-11-25,"Additive for copper electroplating bath, copper electroplating bath containing said additive, and copper electroplating method using said copper electroplating bath",damascene,high,添加剂用于填充细沟槽或孔并抑制空洞
+CN-105206563-A,CN,2015-12-30,TSV electroplating process,tsv,high,涉及TSV电镀填充及退镀电流降低过镀铜层
+CN-105316712-A,CN,2016-02-10,电镀法,other,low,摘要称铜电镀液填充through-holes且无空洞
+CN-105418891-B,CN,2019-03-22,杂环氮化合物，聚环氧化物和多卤化物的反应产物,unknown,high,摘要称可作整平剂用于铜电镀液
+CN-105517371-A,CN,2016-04-20,填充通孔,pcb_via,high,铜电镀填充印刷电路板通孔，抑制凹陷和空隙
+CN-105568326-A,CN,2016-05-11,Coppering solution special for vertical and continuous electroplating of PCB,pcb_via,high,PCB孔电镀用酸性硫酸铜及整平剂/抑制剂/加速剂添加剂
+CN-105646346-B,CN,2018-06-22,Naphthalimide quaternary ammonium compound and application thereof,unknown,high,摘要称其可作为酸性电镀铜的平整剂
+CN-105683421-A,CN,2016-06-15,Copper electroplating method,pcb_via,high,酸性铜浴含leveler，填充blind micro-holes和trenches
+CN-105696035-A,CN,2016-06-22,High-performance pore filling and copper plating solution,unknown,high,涉“pore filling”铜电镀及胺类聚合物添加剂化学
+CN-105696043-A,CN,2016-06-22,Method for achieving high aspect ratio and copper plating uniformity,pcb_via,high,PCB孔铜填充能力>90%，高深宽比>8:1
+CN-105705491-B,CN,2019-04-09,作为调平剂的含有苯并咪唑部分的聚合物,other,low,含苯并咪唑聚合物作金属电镀调平剂
+CN-105732542-B,CN,2020-02-14,Sulfonamide-based polymers for copper electroplating,unknown,low,铜电镀浴中用作调平剂，属添加剂化学
+CN-105732955-B,CN,2018-12-25,The reaction product of amino acid and epoxides,unknown,high,氨基酸-环氧化物反应产物作铜电镀匀镀添加剂
+CN-105732974-A,CN,2016-07-06,Amino sulfonic acid based polymers for copper electroplating,unknown,low,氨基磺酸系聚合物作铜电镀调平剂，未提填充
+CN-105839151-A,CN,2016-08-10,Even-plating agent of copper electroplating bath of HDI board used for copper interconnection and copper electroplating bath,pcb_via,high,HDI板微盲孔填充，含整平剂与加速剂
+CN-105839151-B,CN,2018-08-21,A kind of plating agent of HDI plate electrolytic copper plating baths for copper-connection and electrolytic copper plating bath,pcb_via,high,涉及HDI板微孔填孔、盲孔填孔镀铜及 plating agent 添加剂
+CN-105845558-A,CN,2016-08-10,Process for filling through silicon vias,tsv,high,铜沉积完全填充穿硅通孔，低铜高酸电镀液
+CN-105887144-B,CN,2018-09-21,电镀铜镀液及其电镀铜工艺,pcb_via,high,含硫酸铜、光亮剂、抑制剂，提及孔内电镀及TP
+CN-105899715-B,CN,2019-05-31,含有电化学惰性阳离子的铜电沉积浴,damascene,high,铜电沉积添加剂实现<40nm沟槽bottom-up填充
+CN-105917032-A,CN,2016-08-31,Electrodeposition of copper,unknown,low,铜电镀组合物含整平剂和抑制剂添加剂
+CN-105937043-A,CN,2016-09-14,Pretreatment of nickel and cobalt liners for electrodeposition of copper into through silicon vias,tsv,high,摘要提及TSV填充、酸性电镀液及电镀抑制剂
+CN-106011962-A,CN,2016-10-12,TSV electroplating method and TSV electroplating system under action of ultrasonic outfield,tsv,high,涉及TSV微盲孔镀铜填充、添加剂及自底向上完全填充
+CN-106086954-A,CN,2016-11-09,酸性铜电镀浴以及用于电镀低内应力和优良延展性的铜沉积物的方法,other,high,含支化聚亚烷基亚胺和加速剂，属添加剂化学
+CN-106119913-A,CN,2016-11-16,Copper electroplating liquid and using method thereof and the synthetic method of leveling agent therein,pcb_via,high,解决PCB盲孔填充，含自主合成整平剂
+CN-106245073-A,CN,2016-12-21,"The method of large-scale recessed features of high aspect ratio, aqueous solution electroplating bath solution, electroplating device and system is filled with electrochemical metal",tsv,high,摘要提及TSV、铜电填充及双态抑制剂DSI
+CN-106283131-A,CN,2017-01-04,Subacidity plating solution bright copper plating brightener and preparation method thereof,other,high,铜电镀光亮剂配方，含烟酸、PVP等添加剂
+CN-106283132-B,CN,2018-07-10,一种微酸性体系电镀光亮铜的柔软分散剂,unknown,low,微酸性电镀光亮铜柔软分散剂配方，属添加剂化学
+CN-106435663-B,CN,2019-03-26,自含有咪唑和双环氧化物化合物的反应产物的铜电镀浴电镀光致抗蚀剂限定的特征的方法,pcb_via,low,摘要提及光致抗蚀剂限定特征铜电镀浴含咪唑与双环氧化物反应产物
+CN-106521573-B,CN,2019-10-01,Prepare the method and its application with the copper electroplating layer of preferred orientation growth structure,other,low,半导体晶圆级封装电镀铜层，非染料系整平剂，未提填充
+CN-106757194-A,CN,2017-05-31,一种利用电镀铜填pcb盲孔的方法,pcb_via,high,酸性硫酸铜含抑制剂加速剂整平剂填PCB盲孔
+CN-106978617-A,CN,2017-07-25,Method for electroplating metal in concave structure and electroplated layer in concave structure,other,high,凹入结构内电镀，含加速剂抑制剂整平剂配比
+CN-106978617-B,CN,2022-01-04,Method for electroplating metal in recessed structure,other,high,凹入结构内电镀金属，含加速剂抑制剂整平剂
+CN-107082781-B,CN,2019-08-09,Perylene bisimide quaternary ammonium compound and electroplating application thereof,other,high,摘要称其用作酸铜电镀整平剂
+CN-107087353-A,CN,2017-08-22,Fill method of the through hole to reduce space and other defects,pcb_via,high,电镀铜填充通孔，抑制空隙、减少凹陷
+CN-107112279-A,CN,2017-08-29,Electrolysis conducting coating method from the bottom up,pcb_via,low,通孔电解导通镀覆，从下往上填充，涉及种子层
+CN-107217282-B,CN,2020-10-16,一种高tp值软板电镀液及电镀方法,pcb_via,high,软板通孔铜电镀，含硫酸铜及磺酸盐添加剂
+CN-107217283-A,CN,2017-09-29,"Leveling agent, the metal plating compositions containing it, preparation method and application",pcb_via,high,摘要提及酸性铜电镀液、整平剂及印刷电路板铜互连电镀
+CN-107236975-A,CN,2017-10-10,The copper electroplating bath and electro-plating method of the feature in large size limited through photoresist can be electroplated,other,low,铜电镀浴含杂环含氮共聚物，用于光致抗蚀剂限定大型特征填充
+CN-107236976-B,CN,2018-11-16,"Leveling agent, the metal plating compositions containing it and preparation method, application",pcb_via,high,含leveling剂、铜盐酸性电解液，用于PCB及孔径封孔
+CN-107268043-B,CN,2019-11-05,A kind of inhibitor and electrolytic copper plating bath for copper-connection HDI plating filling perforation,pcb_via,high,HDI板盲孔填铜，抑制剂用于电解铜镀
+CN-107313082-A,CN,2017-11-03,"Leveling agent, the metal plating compositions containing it, preparation method and application",damascene,high,含整平剂与酸性铜电镀液，用于PCB及铜互连电镀
+CN-107313082-B,CN,2018-08-17,"Leveling agent, the metal plating compositions containing it, preparation method and application",pcb_via,high,酸性硫酸铜电镀整平剂，用于PCB和集成电路铜互连
+CN-107313085-B,CN,2019-10-22,一种高密度电路板中微细盲孔的铜电镀填充方法,pcb_via,high,高密度电路板微细盲孔铜电镀填充，调对流助添加剂吸附
+CN-107432087-B,CN,2019-10-22,多层配线基板的制造方法,pcb_via,low,多层配线板通孔以填充电镀层填孔
+CN-107531859-A,CN,2018-01-02,As the bisgallic acid acid anhydride of plating bath additive and the reaction product of diamines,pcb_via,low,摘要提及through hole，添加剂用于金属电镀浴
+CN-107675218-A,CN,2018-02-09,A kind of acid electrochemical copper-plating technique,pcb_via,high,酸性电镀铜工艺含钻孔、去钻污、电镀铜步骤，属PCB微孔填充
+CN-107771227-A,CN,2018-03-06,Electrolytic copper plating bath composition and usage thereof,pcb_via,high,摘要提及PCB、sunk structure铜填充及胍类添加剂
+CN-107771227-B,CN,2019-04-02,电解铜镀液组合物及其用法,unknown,low,酸性镀铜液含胍化合物，用于凹陷结构镀铜，属填充添加剂化学
+CN-107833858-A,CN,2018-03-23,A kind of three step pre-invasion methods of silicon hole plating,tsv,high,硅孔电镀预浸润，涉及种子层与高深宽比孔填充
+CN-107858714-A,CN,2018-03-30,一种酸性电镀铜工艺,pcb_via,high,HDI产品blind hole填充，酸性镀铜工艺
+CN-107858715-A,CN,2018-03-30,A kind of Electrocoppering method,damascene,high,芯片沟槽电镀铜填充，涉及大马士革工艺
+CN-107858728-A,CN,2018-03-30,TSV electro-plating methods,tsv,high,摘要提及TSV硅孔、additive及电镀填充
+CN-107858728-B,CN,2019-08-23,Tsv电镀方法,tsv,high,标题为TSV电镀方法，摘要称加添加剂并填满硅通孔
+CN-108026128-A,CN,2018-05-11,The copper electroplating bath of the compound of reaction product containing amine and quinone,unknown,high,摘要称聚合物为铜电镀浴整平剂
+CN-108026655-A,CN,2018-05-11,The copper electroplating bath of the compound of reaction product containing amine and polyacrylamide,unknown,high,摘要称反应产物用作整平剂，属铜电镀添加剂化学
+CN-108085722-A,CN,2018-05-29,一种酸性镀铜工艺以及方法,unknown,low,(JSON截断，靠正则兜底)
+CN-108130564-A,CN,2018-06-08,Vertical continuous is electroplated（VCP）High TP values acid copper-plating gloss agent and preparation method and application,pcb_via,high,酸性铜光泽剂含光亮剂/整平剂，用于线路板通孔
+CN-108130565-A,CN,2018-06-08,A kind of stability electroplate liquid,unknown,low,酸性硫酸铜电镀液含加速剂硫醇化合物，但摘要未提孔填充
+CN-108166030-A,CN,2018-06-15,A kind of through-hole direct current electrode position filling perforation liquid medicine,unknown,low,(JSON截断，靠正则兜底)
+CN-108179446-A,CN,2018-06-19,一种高速vcp镀铜添加剂及其制备方法,pcb_via,high,线路板VCP镀铜添加剂，含抑制剂加速剂整平剂
+CN-108203836-A,CN,2018-06-26,A kind of method for improving electro-coppering covering power,pcb_via,low,酸性硫酸铜电镀液含光亮剂整平剂，提及电路基板，但未明确孔填充
+CN-108207090-A,CN,2018-06-26,The production method of printed circuit board,pcb_via,high,印制板填孔电镀液含硫酸铜、光亮剂、整平剂
+CN-108265317-B,CN,2019-11-19,一种复合镀铜用光亮剂,other,high,复合镀铜用光亮剂，属电镀添加剂技术领域
+CN-108315781-A,CN,2018-07-24,Fill plating system and filling method for plating,unknown,low,(JSON截断，靠正则兜底)
+CN-108474129-B,CN,2020-12-25,Process and chemistry for electroplating through-silicon vias,unknown,low,(JSON截断，靠正则兜底)
+CN-108475660-A,CN,2018-08-31,Method for manufacturing the interconnection for including the conductive hole extended through substrate,tsv,high,摘要提及导电孔贯穿基板及铜填充孔，属TSV填充
+CN-108546967-A,CN,2018-09-18,A kind of electro-coppering leveling agent and its preparation method and application,pcb_via,high,电镀铜整平剂用于盲孔填孔与通孔
+CN-108560029-A,CN,2018-09-21,A kind of FPC flexible boards copper plating additive and preparation method thereof,pcb_via,low,FPC铜电镀添加剂，含聚醚和磺酸盐，涉及电路板金属化
+CN-108566734-A,CN,2018-09-21,A method of making printed circuit board using imprint process,pcb_via,high,摘要提及沟槽和微孔金属铜电镀填充
+CN-108566734-B,CN,2021-10-22,Method for manufacturing printed circuit board by using imprinting process,pcb_via,high,电镀填满凹槽和微孔，属PCB微孔填充
+CN-108642534-A,CN,2018-10-12,VCP vertical continuous copper plating additives,pcb_via,high,VCP垂直连续镀铜添加剂，含巯基烷基磺酸盐等填充相关成分
+CN-108779240-A,CN,2018-11-09,The leveling composition used in the copper deposition of manufacture microelectronics product,unknown,high,摘要含铜离子、酸、抑制剂及聚(环氧卤丙烷)整平剂，属铜电镀添加剂化学
+CN-108950614-A,CN,2018-12-07,A kind of efficient copper brightener of VCP,pcb_via,high,VCP铜光亮剂，用于PCB通孔铜镀层
+CN-109112584-A,CN,2019-01-01,一种电镀铜用光亮剂,unknown,high,电镀铜光亮剂配方，摘要称“fills and leads up”填平能力强
+CN-109112587-A,CN,2019-01-01,A kind of safe environment protection type copper plating additive and preparation method thereof,unknown,high,铜电镀添加剂，含聚乙烯亚胺、杂环化合物等配方
+CN-109267118-A,CN,2019-01-25,A kind of route board blind hole filling perforation electroplating additive and preparation method thereof,pcb_via,high,路线板盲孔填充电镀添加剂，含硫酸铜、加速剂、整平剂
+CN-109267118-B,CN,2019-12-13,一种线路板盲孔填孔电镀添加剂及其制备方法,pcb_via,high,线路板盲孔填孔电镀添加剂，含加速剂/整平剂/抑制剂
+CN-109440144-B,CN,2021-10-12,Method for preparing conductive anticorrosive copper coating on aluminum alloy,other,high,酸性硫酸铜镀液含整平剂、光亮剂配方
+CN-109537005-A,CN,2019-03-29,A kind of acid electroplating hard copper processing additive and the preparation method and application thereof method,other,low,酸性电镀硬铜添加剂，含填平剂，但未明确孔/沟槽填充
+CN-109824674-B,CN,2021-03-19,杂环吡咯并吡咯二酮季铵盐类化合物及其制备方法与用途,other,high,摘要称用作酸性铜电镀季铵盐整平剂
+CN-109863261-A,CN,2019-06-07,硅贯通电极的无缺陷填充方法以及用于该填充方法的镀铜液,tsv,high,硅贯通电极通孔填充，含leveling agent镀铜液
+CN-109972180-A,CN,2019-07-05,"The new application of 2,2 &#39;-dithiodipyridine and the electro-plating method that filling perforation additive is electroplated and uses the additive for using it",unknown,low,(JSON截断，靠正则兜底)
+CN-109972180-B,CN,2020-12-18,"2,2＇-二硫代二吡啶的新用途及采用其的电镀填孔添加剂及采用该添加剂的电镀方法",pcb_via,high,二硫代二吡啶作为电镀填孔整平剂，用于线路板电镀填孔
+CN-110016699-B,CN,2021-05-04,Electro-coppering pore-filling leveling agent and preparation method and application thereof,unknown,low,(JSON截断，靠正则兜底)
+CN-110106536-A,CN,2019-08-09,A kind of printed circuit board blind hole fills out copper and fills out copper method with acid copper plating bath and its blind hole,pcb_via,high,PCB盲孔填铜用酸性铜电镀液及添加剂
+CN-110117801-B,CN,2021-04-20,一种印制电路板盲孔填铜用镀铜添加剂及其制备方法,pcb_via,high,摘要明确用于印制电路板酸性镀铜盲孔填铜添加剂
+CN-110129839-B,CN,2021-05-14,Preparation method of copper plating brightener,unknown,high,涉及镀铜光亮剂制备，属镀铜用添加剂化学
+CN-110129841-A,CN,2019-08-16,Leveling agent and electroplate liquid comprising it,pcb_via,low,整平剂用于盲孔/通孔电镀，防孔角镀层过薄
+CN-110158124-A,CN,2019-08-23,A kind of electro-coppering leveling agent and its electroplate liquid of application,pcb_via,high,电镀铜整平剂吸附盲孔口，提升填孔率
+CN-110168146-A,CN,2019-08-23,Copper electrodeposition solutions and method for high aspect-ratio pattern,unknown,high,电解质含联吡啶等添加剂，用于填充高深宽比空腔
+CN-110172716-B,CN,2021-08-17,"Leveler, electroplating solution, and use thereof in electroplating devices having photoresist-defining features",unknown,low,(JSON截断，靠正则兜底)
+CN-110241445-A,CN,2019-09-17,A kind of efficient filling perforation acid copper plating solution and electronic chemical product additive,pcb_via,high,摘要提及PCB板盲孔填充及整平剂添加剂
+CN-110268101-A,CN,2019-09-20,吡锭盐化合物，其合成方法，包括所述吡锭盐化合物的金属或金属合金电镀浴，及所述金属或金属合金电镀浴的使用方法,damascene,low,电镀浴适于填充凹陷结构，含dual damascene
+CN-110318079-A,CN,2019-10-11,A kind of VCP copper-plating technique for flexible printed circuit board,pcb_via,high,摘要含铜镀添加剂及via hole覆盖力
+CN-110453254-A,CN,2019-11-15,A kind of pulse plating brightener and preparation method thereof,pcb_via,high,摘要提及酸性镀铜光亮剂及孔壁凹陷区铜板平整化
+CN-110512243-A,CN,2019-11-29,A kind of reversed electroplating technology of HF link,pcb_via,low,摘要提及线路板电镀及gap filling，但未明确酸性硫酸铜
+CN-110541179-A,CN,2019-12-06,electroplating copper solution and electroplating method for wafer-level packaging super TSV copper interconnection material,tsv,high,用于super TSV铜互连填充，含硫酸铜及添加剂
+CN-110541179-B,CN,2020-07-21,Electroplating copper solution and electroplating method for wafer-level packaging super TSV copper interconnection material,tsv,high,TSV铜互连电镀液，含硫酸铜、氯离子及添加剂
+CN-110629259-B,CN,2021-08-10,Graphene-containing PCB copper composite electroplating solution,pcb_via,high,PCB铜复合电镀液含硫酸铜，提及孔线中石墨烯分布
+CN-110684995-A,CN,2020-01-14,Electroplating leveling agent and electroplating solution thereof,pcb_via,high,整平剂用于通孔盲孔等壁电镀，提及抑制剂光亮剂
+CN-110769616-B,CN,2022-08-02,Method for manufacturing circuit board structure,pcb_via,high,电路板孔深径比≥4，分步电镀填充
+CN-110938847-B,CN,2021-11-12,"Copper electroplating leveling agent, preparation method thereof and electroplating solution",unknown,low,(JSON截断，靠正则兜底)
+CN-110938848-A,CN,2020-03-31,Composition for electrolytic deposition of copper and acid copper electroplating solution,pcb_via,high,酸性铜电镀添加剂，具整平性，可填充微盲孔
+CN-111005043-A,CN,2020-04-14,电镀铜工艺方法及包括其形成的铜互连层的半导体器件,damascene,high,电镀铜填沟槽避免空洞，属铜互连填充
+CN-111005043-B,CN,2021-10-15,电镀铜工艺方法及包括其形成的铜互连层的半导体器件,damascene,high,沟槽内电镀铜填满，避免铜互连层空洞
+CN-111020649-A,CN,2020-04-17,一种整平剂及其制备方法、电镀液及其应用、线路板的电镀方法及线路板,pcb_via,low,整平剂用于线路板电镀，提高盲孔填孔质量
+CN-111041535-A,CN,2020-04-21,Method for continuously and movably electroplating through hole double-sided board,pcb_via,low,双面通孔板微孔铜电镀，涉及脉冲与整平
+CN-111058065-A,CN,2020-04-24,Composite electroplating brightener and preparation method thereof,other,low,摘要提及铜电镀及孔填充效果，但未明确酸性硫酸铜体系
+CN-111058066-A,CN,2020-04-24,Application of sodium polydithio-ethane sulfonate as accelerator and electroplating solution containing sodium polydithio-ethane sulfonate,unknown,high,铜电镀液用聚二硫二乙烷磺酸钠作加速剂，用于填孔电镀
+CN-111101174-A,CN,2020-05-05,Pulse electroplating method based on double-phase pulse,pcb_via,high,摘要称酸性铜电镀液、通孔填充效率高、适用通孔填充
+CN-111108235-A,CN,2020-05-05,电镀铜浴,pcb_via,high,摘要提及通孔填充性能，属酸性铜电镀添加剂
+CN-111155153-A,CN,2020-05-15,Copper electroplating solution and copper electroplating method,unknown,high,含硫酸铜、光亮剂、整平剂，属铜电镀添加剂化学
+CN-111155153-B,CN,2021-06-08,Copper electroplating solution and copper electroplating method,unknown,high,含硫酸铜、光亮剂、整平剂，属添加剂配方
+CN-111261585-B,CN,2023-11-10,电化学镀系统和工艺执行方法、形成半导体结构的方法,damascene,low,ECP防止金属化层导线空隙，调节镀液组分
+CN-111295468-B,CN,2021-03-30,"Electroplating composition for electrolytic copper deposition, use thereof and method for electrolytic deposition of a copper or copper alloy layer on at least one surface of a substrate",unknown,high,摘要含苯并噻唑化合物、吩嗪染料等电镀添加剂
+CN-111364076-B,CN,2022-04-22,Blind hole filling copper electroplating solution and application thereof,pcb_via,high,酸性硫酸铜含加速剂/抑制剂/整平剂，用于盲孔填充
+CN-111424296-A,CN,2020-07-17,填充ic载板通孔的电镀铜溶液及电镀方法,pcb_via,high,填充IC载板通孔，含MPS等添加剂
+CN-111424296-B,CN,2021-06-29,填充ic载板通孔的电镀铜溶液及电镀方法,pcb_via,high,填充IC载板通孔，含MPS等添加剂
+CN-111441071-A,CN,2020-07-24,Electroplating solution and electroplating method for double-sided copper plating of glass through hole,tgv,high,玻璃通孔双面镀铜，含PEG/SPS添加剂填满通孔
+CN-111454195-A,CN,2020-07-28,一种异靛蓝季铵盐类化合物及其制备方法与应用,unknown,high,摘要称整平剂用于酸性电镀铜
+CN-111454195-B,CN,2022-11-08,Isoindigo quaternary ammonium salt compound and preparation method and application thereof,unknown,high,作为季铵盐类整平剂用于酸性电镀铜
+CN-111519218-A,CN,2020-08-11,Electroplating process for through hole of printed circuit board,pcb_via,high,印刷电路板通孔电镀工艺，涉及酸性除油、电镀液
+CN-111575684-A,CN,2020-08-25,金属化填充玻璃转接板通孔的方法,tgv,low,玻璃转接板通孔填充，摘要含电镀
+CN-111575752-A,CN,2020-08-25,一种pcb中深微孔的电镀制作方法,pcb_via,high,PCB盲孔填孔电镀，解决深微孔无铜
+CN-111748087-A,CN,2020-10-09,Dye modified PEG and application thereof in acid bright copper plating,other,high,摘要为酸性亮铜电镀添加剂及光亮剂配方
+CN-111892706-A,CN,2020-11-06,PEG (polyethylene glycol) coupled heterocyclic compound and application thereof in acid bright copper plating,unknown,high,酸性光亮铜电镀添加剂，用作整平剂/光亮剂
+CN-111945192-A,CN,2020-11-17,用于hdi板和载板的盲孔填孔电镀铜溶液,pcb_via,high,HDI板盲孔填孔电镀铜溶液，含光亮剂、整平剂
+CN-111962109-A,CN,2020-11-20,Acid copper additive and preparation method thereof,unknown,high,酸铜添加剂，孔径较小孔填充能力强
+CN-111996563-A,CN,2020-11-27,Hole metallization composition for vertical continuous pulse electroplating and electroplating method,pcb_via,high,摘要含PCB孔金属化、光亮剂、杂环化合物组合物
+CN-112030199-A,CN,2020-12-04,High-speed electro-coppering additive for advanced packaging and electroplating solution,other,high,酸性硫酸铜电镀添加剂配方，用于先进封装Bump/RDL
+CN-112030203-B,CN,2021-10-26,Through hole electroplating filling method and preparation method of printed circuit board,pcb_via,high,印制电路板通孔电镀填孔，含加速剂有机磺酸盐及铜表面凸起
+CN-112135930-A,CN,2020-12-25,Copper electro-fill on non-copper liner layer,damascene,high,摘要提及feature无空洞铜填充及电镀液添加剂配方
+CN-112397422-A,CN,2021-02-23,Wafer deep hole electroplating pretreatment wetting method,tsv,high,晶圆深孔电镀前处理润湿，涉及深孔填充
+CN-112593262-A,CN,2021-04-02,Electroplating solution additive containing pyrrolidine dithioammonium formate and application thereof,pcb_via,high,酸性铜镀液整平剂填充盲孔，填孔率>90%
+CN-112608470-A,CN,2021-04-06,类支化型聚乙烯亚胺及其合成方法和在电镀液中作为整平剂的应用,pcb_via,high,酸性硫酸铜电镀整平剂，用于半导体或PCB通孔/盲孔填充
+CN-112725851-A,CN,2021-04-30,"Chip copper interconnection electroplating additive, preparation method and application thereof",damascene,high,芯片铜互连电镀添加剂，镀层无空洞缺陷、均匀性好
+CN-112877739-A,CN,2021-06-01,Electroplating solution and electroplating method and application thereof,pcb_via,low,酸性硫酸铜电镀液含抑制剂类表面活性剂，但摘要未提填充
+CN-112899737-A,CN,2021-06-04,Blind hole filling copper electroplating solution and application thereof,unknown,high,盲孔填充电镀铜液含加速剂、抑制剂、整平剂
+CN-112941579-A,CN,2021-06-11,Production method for improving copper thickness of circuit board hole dense area and circuit board,pcb_via,high,电路板孔密集区铜厚，电镀液喷淋，涉及PCB孔填充
+CN-113013085-A,CN,2021-06-22,Silicon through hole filling method for growing nano twin crystal copper with high temperature stability,tsv,high,摘要明确“硅通孔填充”采用“电镀”生长纳米孪晶铜
+CN-113026065-A,CN,2021-06-25,Production process of copper plating additive,pcb_via,high,涉及电路板电镀、HDI盲孔及填孔能力
+CN-113046798-A,CN,2021-06-29,Electroplating solution applied to display panel technology and through hole filling method,tgv,low,显示面板通孔填充，铜甲磺酸盐电镀液及添加剂
+CN-113174620-B,CN,2022-05-03,Electroplating method of plating solution flow velocity reinforced TSV metal column,tsv,high,摘要明确涉及TSV金属柱电镀方法及镀液流速
+CN-113186574-A,CN,2021-07-30,Method for inhibiting copper thermal expansion in TSV,tsv,high,涉及TSV镀铜填充及添加剂浓度调控
+CN-113186574-B,CN,2022-08-26,Method for inhibiting copper thermal expansion in TSV,tsv,high,摘要含TSV镀铜填充及添加剂分子浓度
+CN-113196892-A,CN,2021-07-30,Method for manufacturing package substrate for mounting semiconductor element,pcb_via,high,非贯通孔内壁电解镀铜实现层间连接，属PCB微孔填充
+CN-1132239-C,CN,2003-12-24,Method of manufacturing semiconductor device,damascene,high,镀铜层掩埋沟槽并CMP形成隐蔽布线
+CN-113278104-A,CN,2021-08-20,Quaternary ammonium salt surfactant and preparation method thereof,pcb_via,high,摘要明确用于PCB板酸性镀铜液整平添加剂
+CN-113279026-B,CN,2022-09-02,Liquid medicine for copper foil blind hole filling,pcb_via,high,铜箔盲孔填孔，含加速剂整平剂抑制剂
+CN-113373482-A,CN,2021-09-10,"Pulse electro-plating additive, electroplating solution and application of electroplating solution",pcb_via,high,脉冲电镀铜添加剂用于高纵横比电路板孔内电镀
+CN-113383115-A,CN,2021-09-10,Electrodeposition of cobalt or copper alloys and their use in microelectronics,damascene,high,摘要提及铜互连、电解质含铜离子及有机添加剂，属大马士革填充
+CN-113383115-B,CN,2024-09-10,钴或铜合金的电沉积及其在微电子学中的用途,damascene,high,摘要提及铜互连制造、电解液含氯离子及有机添加剂
+CN-113430594-A,CN,2021-09-24,Application of nitrogen-containing micromolecules and electroplating solution,pcb_via,high,含氮小分子用作电镀铜整平剂，提高通孔TP值
+CN-113430594-B,CN,2022-04-01,Application of nitrogen-containing micromolecules and electroplating solution,pcb_via,high,含氮小分子用作电镀铜整平剂，提高通孔TP值
+CN-113430597-A,CN,2021-09-24,Application of hole-filling electroplating leveling agent for circuit board,pcb_via,high,电路板孔填充电镀整平剂，填充盲孔/通孔/埋孔
+CN-113430597-B,CN,2021-11-09,Application of hole-filling electroplating leveling agent for circuit board,pcb_via,high,电路板填孔电镀整平剂，硫酸铜体系填盲孔/通孔
+CN-113445086-A,CN,2021-09-28,Copper plating additive and copper electroplating solution suitable for printed circuit board,pcb_via,high,含光亮剂、整平剂，涉及PCB通孔深镀能力
+CN-113463143-A,CN,2021-10-01,Electrochemical copper plating method based on full addition method,pcb_via,high,属于PCB技术领域，摘要提及孔内铜沉积与电镀加厚
+CN-113502512-A,CN,2021-10-15,"Copper electroplating solution additive, copper electroplating solution and electroplating method",pcb_via,high,摘要提及盲孔填孔率、超填充，含加速剂抑制剂整平剂配方
+CN-113549962-A,CN,2021-10-26,一种填孔镀铜整平剂分子及其应用,pcb_via,high,整平剂分子用于填孔镀铜，实现盲孔填充
+CN-113737232-A,CN,2021-12-03,Circuit board through hole copper electroplating leveling agent and application and preparation method thereof,pcb_via,high,电路板通孔镀铜整平剂，具通孔深镀能力
+CN-113802160-B,CN,2025-07-15,一种使用还原石墨烯为晶种层的盲孔填充方法,pcb_via,low,摘要称“盲孔填充”及“铜电镀”，属PCB盲孔
+CN-113825861-A,CN,2021-12-21,镀覆方法、镀覆用的不溶性阳极和镀覆装置,tsv,high,摘要提及贯通电极通孔(via)镀覆及添加剂消耗
+CN-113881983-A,CN,2022-01-04,Through hole pulse electroplating liquid and through hole pulse electroplating coating method,pcb_via,high,PCB通孔脉冲电镀液，含光亮剂和润湿剂
+CN-113881984-A,CN,2022-01-04,"Pulse electroplating leveling agent, preparation method and electroplating solution applying leveling solution",unknown,high,含蓝矾硫酸及整平剂光亮剂，属酸性镀铜添加剂
+CN-113881993-A,CN,2022-01-04,Process method capable of optimizing electroplating hole filling capacity,pcb_via,low,摘要提及“电镀铜填孔”及“盲孔”，属铜填孔工艺
+CN-113930813-B,CN,2022-04-08,一种应用于晶圆级封装的电镀铜溶液及其电镀工艺,other,high,酸性硫酸铜含光亮剂、整平剂、抑制剂、载体等添加剂配方
+CN-113956479-B,CN,2022-12-02,电镀铜加速剂及合成方法和应用,unknown,high,电镀铜加速剂，涉及填孔能力
+CN-114016094-A,CN,2022-02-08,Leveling agent and preparation method thereof,pcb_via,high,线路板整平剂，铜填充速度快、无空隙，可通盲共镀
+CN-114031769-B,CN,2024-03-26,"Quaternary ammonium salt leveling agent, preparation method thereof, electroplating solution containing quaternary ammonium salt leveling agent and electroplating method",pcb_via,high,季铵盐整平剂用于盲孔填充，涉及电镀液添加剂
+CN-114032592-B,CN,2023-06-13,铜互连结构的形成方法,damascene,high,摘要含沟槽、电镀工艺形成铜层及平坦化，属铜互连填充
+CN-114086223-A,CN,2022-02-25,"Preparation method of acid bath, copper deposit and plating homogenizing agent",unknown,high,酸性硫酸铜浴含整平剂，摘要称高表面均匀性
+CN-114150351-A,CN,2022-03-08,High-speed copper electroplating solution and ceramic substrate pattern electroplating method thereof,other,high,酸性硫酸铜体系含加速剂、抑制剂，用于陶瓷基板线路
+CN-114381770-A,CN,2022-04-22,Copper electroplating solution applied to dry etching method copper interconnection Damascus and copper electroplating method thereof,damascene,high,摘要提及铜互连Damascus电镀液及加速剂
+CN-114574911-A,CN,2022-06-03,Electroplating process for through hole of circuit board with high thickness-diameter ratio,pcb_via,high,电路板通孔电镀，硫酸铜镀液，脉冲填充
+CN-114574911-B,CN,2022-07-19,Electroplating process for through hole of circuit board with high thickness-diameter ratio,pcb_via,high,电路板通孔脉冲电镀，使用硫酸铜电镀液
+CN-114592220-B,CN,2024-06-04,"Reticulation-like allylamine, synthesis method thereof and application of reticulation-like allylamine as leveling agent in electroplating liquid",unknown,low,(JSON截断，靠正则兜底)
+CN-114642084-A,CN,2022-06-17,填充印刷电路板和其他基板中的通孔的单步电解方法,pcb_via,high,铜填充PCB通孔和微过孔，酸性镀液含增亮剂平整剂
+CN-114672857-A,CN,2022-06-28,高纯硫酸铜的制备方法及应用于铜互连的电镀铜工艺,damascene,high,摘要含铜互连晶圆电镀及整平剂/加速剂/光亮剂配方
+CN-114703517-A,CN,2022-07-05,Copper electroplating solution for filling through holes of IC carrier plate and electroplating method,pcb_via,high,摘要提及IC载板通孔填充电镀铜溶液
+CN-114703517-B,CN,2024-02-27,Electrolytic copper plating solution for filling through holes of IC carrier plate and electrolytic plating method,pcb_via,high,摘要明确用于IC载板通孔填充的电镀铜液
+CN-114717615-B,CN,2025-06-24,通过各向异性铜电镀改善光刻胶分辨能力,damascene,high,摘要提及光刻胶限定特征铜电镀及各向异性镀覆抑制剂整平剂
+CN-114775000-A,CN,2022-07-22,Cyanide-free copper plating electroplating solution and electroplating process,unknown,low,含硫酸铜、硫酸、光亮剂整平剂等电镀添加剂，但未提孔填充
+CN-114775001-A,CN,2022-07-22,Copper interconnection electroplating solution and copper interconnection electroplating method,unknown,high,摘要含铜离子、硫酸、氯离子及磺酸助剂，实现孔超填充
+CN-114855229-A,CN,2022-08-05,Electroplating solution for co-plating blind holes and through holes of electronic circuit and formula,pcb_via,high,盲孔通孔共镀，硫酸铜整平剂填孔
+CN-114855229-B,CN,2023-05-19,一种电子电路盲孔通孔共镀的电镀液及配方,pcb_via,high,摘要提及盲孔通孔共镀、铜电镀液配方及整平剂，属PCB微孔填充
+CN-114875460-B,CN,2023-10-27,Synthesis method and application of ultrathin pore-filling copper plating leveling agent,pcb_via,low,摘要提及孔填充、硫酸铜整平剂及细线路工艺
+CN-114892253-A,CN,2022-08-12,Wafer plating solution rabbling mechanism,tsv,high,摘要提及through silicon via holes填充良率
+CN-114921819-A,CN,2022-08-19,Method for improving stability of hole-filling copper plating solution by using phosphorus-copper anode,unknown,high,涉及hole-filling镀液及添加剂活性维护
+CN-114921819-B,CN,2023-08-29,Method for improving stability of hole-filling copper plating solution of phosphorus copper anode,pcb_via,high,涉及填孔镀铜液稳定性与添加剂活性维护
+CN-114923871-A,CN,2022-08-19,一种铜电镀液中添加剂副产物相对含量水平的表征方法及其应用,other,high,涉及铜电镀液添加剂副产物表征
+CN-114930502-A,CN,2022-08-19,Improving TSV processing window and fill performance through long pulsing and ramping,tsv,high,标题含TSV，摘要涉及电镀填充与脉冲电流
+CN-114938586-B,CN,2024-11-29,Copper plating method for preparing printed wiring board by VCP (voltage controlled rectifier) wires,pcb_via,high,VCP线印制线路板镀铜，涉及带孔基材孔内沉铜层保护
+CN-114941163-A,CN,2022-08-26,Method and facility for improving copper plating uniformity of circuit board,pcb_via,high,电路板镀铜均匀度，涉及酸性硫酸铜镀液成分与CVS分析
+CN-115053326-A,CN,2022-09-13,Photoresist free electrohydrodynamic jet printing and plating for metal features,other,high,电镀添加剂如加速剂或抑制剂，优先沉积填充金属特征
+CN-115093353-A,CN,2022-09-23,一种opx的制备方法及其应用,other,high,用于酸性铜光亮剂原料，属添加剂化学
+CN-115135008-A,CN,2022-09-30,一种超厚铜hdi板制作工艺,pcb_via,high,涉及HDI激光盲孔电镀填孔平整
+CN-115142100-A,CN,2022-10-04,Acidic sulfate electronic copper electroplating combined additive for metal dense filling of PCB (printed circuit board) through hole,pcb_via,high,摘要提及PCB通孔密集填充及整平剂、载体等添加剂
+CN-115182004-A,CN,2022-10-14,Composition for metal plating comprising an inhibiting agent for void-free filling,unknown,low,抑制试剂用于无空洞填充，属添加剂化学
+CN-115215776-B,CN,2023-10-03,Preparation method and application of sodium polydithio-di-ethane sulfonate,unknown,high,摘要称用作铜电镀光亮剂，属添加剂化学
+CN-115261963-A,CN,2022-11-01,Method for improving deep plating capability of PCB,pcb_via,low,摘要提PCB深镀能力及电镀工艺参数优化，关联孔填充
+CN-115305534-A,CN,2022-11-08,High-speed electro-coppering additive for advanced packaging and preparation method thereof,pcb_via,high,含整平剂光亮剂抑制剂，评盲孔深镀能力
+CN-115323444-A,CN,2022-11-11,Power supply chip blind hole punching process,pcb_via,high,电镀铜填孔加光亮剂湿润剂整平剂，盲孔填充
+CN-115335434-A,CN,2022-11-11,Composition for copper bump electrodeposition comprising polyaminoamide type leveling agent,other,high,含铜离子、酸和聚氨基酰胺整平剂
+CN-115354369-A,CN,2022-11-18,一种用于mems器件封装的超深孔tsv电镀溶液,tsv,high,硫酸铜溶液用于超深孔TSV无空洞填充
+CN-115404524-A,CN,2022-11-29,"Application of 3,3&#39; -disulfanediylbis (pyridine-2-amine) and electroplating solution",pcb_via,high,用作电镀铜整平剂，达通孔均匀性
+CN-115427613-A,CN,2022-12-02,Acidic aqueous composition for the electrolytic deposition of copper deposits,unknown,high,酸性铜电镀组合物含抑制剂，属添加剂化学
+CN-115449862-A,CN,2022-12-09,一种印刷电路板电镀铜液用光亮剂及其制备方法,pcb_via,high,PCB电镀铜液光亮剂，属添加剂化学
+CN-115449862-B,CN,2025-09-16,Brightening agent for printed circuit board copper electroplating solution and preparation method thereof,pcb_via,high,PCB铜电镀光亮剂，含羰基二硫化物结构
+CN-115536561-B,CN,2024-08-16,Brightening agent suitable for acid copper electroplating solution and preparation method thereof,unknown,high,摘要为酸性铜电镀光亮剂（brightening agent）配方
+CN-115537885-A,CN,2022-12-30,一种孔填充导电液及其应用,pcb_via,low,涉及盲孔填充及电镀添加剂，摘要提表面铜薄
+CN-115573009-A,CN,2023-01-06,"High-aspect-ratio TSV (through silicon Via) structure, and preparation method and application thereof",tsv,low,摘要涉及TSV结构及脉冲反向电沉积填充孔洞，但未明确酸性硫酸铜
+CN-115735024-A,CN,2023-03-03,铜电镀浴,pcb_via,high,酸性铜浴含亚脲基聚合物，用于填充凹陷结构
+CN-116083976-A,CN,2023-05-09,Copper electroplating bath for filling blind micro-through holes and application method thereof,pcb_via,high,铜电镀液用于填充盲微孔，含整平剂、光亮剂
+CN-116103709-A,CN,2023-05-12,一种pcb通孔电镀铜溶液及其制备方法,pcb_via,high,PCB通孔电镀铜溶液含加速剂、抑制剂、整平剂
+CN-116180076-A,CN,2023-05-30,Environment-friendly process applied to filling through holes of wafers,tsv,high,晶圆通孔填充，电镀铜填孔率>95%
+CN-116284745-A,CN,2023-06-23,一种半导体镀铜填孔剂及其制备方法与应用,other,high,半导体镀铜填孔剂，用于盲孔填充并配加速剂
+CN-116375619-A,CN,2023-07-04,一种3－巯基丙烷磺酸钠的制备方法和具有其的镀铜光亮剂,other,high,涉及“镀铜光亮剂”，属添加剂化学
+CN-116516426-A,CN,2023-08-01,镀铜用组合物和使用该组合物制造含铜导体的方法,damascene,low,摘要提及整平剂和镀铜组合物，但未明确孔/沟槽填充
+CN-116516427-A,CN,2023-08-01,Composition for copper plating and method for manufacturing copper-containing conductor using the same,unknown,high,含整平剂(leveling agent)的酸性铜电镀组合物
+CN-116555856-A,CN,2023-08-08,一种化学电镀铜方法,damascene,high,摘要含groove和via hole，电镀铜填充生长
+CN-116555856-B,CN,2026-05-19,一种化学电镀铜方法,damascene,high,摘要提及沟槽及过孔铜电镀填充，解决孔洞问题
+CN-116590764-A,CN,2023-08-15,一种酸性光亮镀铜电镀液及其制备方法和应用,pcb_via,high,含光亮剂润湿剂，用于印刷电路板，TP值90%
+CN-116621751-A,CN,2023-08-22,Preparation method of leveling agent for filling acid copper-plated blind holes and copper electroplating solution,other,high,摘要明确为“酸性镀铜盲孔填充用整平剂”及电镀铜液
+CN-116695200-A,CN,2023-09-05,Method for filling vias to reduce voids,pcb_via,high,铜电镀填充through-holes，脉冲电镀减小空洞
+CN-116710599-A,CN,2023-09-05,镀敷液及金属填充结构体的制造方法,tgv,high,贯穿孔填充，含巯基化合物添加剂
+CN-116716638-B,CN,2026-01-16,Acid copper plating electroplating solution for printed circuit board and application thereof,pcb_via,high,酸性硫酸铜电镀液用于印刷电路板，含光亮剂等添加剂
+CN-116732582-A,CN,2023-09-12,一种pcb生产过程中的甲基磺酸镀铜液及其制备方法,pcb_via,high,PCB镀铜液含抑制剂整平剂，具深镀性能
+CN-116791163-A,CN,2023-09-22,TSV deposited copper electroplating method and processing system,tsv,high,摘要提及TSV填铜电镀
+CN-116854676-A,CN,2023-10-10,香豆素类杂环季铵盐化合物及其制备方法与应用,unknown,high,公开化合物作电镀整平剂，抑制铜离子，属添加剂化学
+CN-116874740-A,CN,2023-10-13,"Electroplating leveling agent, electroplating solution, preparation method and application thereof",pcb_via,high,用于盲孔电镀且填孔性能优越
+CN-116925345-A,CN,2023-10-24,Polyquaternary ammonium salt and preparation method and application thereof,other,high,聚季铵盐作整平剂，用于沟槽或孔填充
+CN-117107310-A,CN,2023-11-24,一种填孔整平剂及其制备方法、电镀铜药水、电镀铜方法,pcb_via,high,摘要提及盲孔填充整平剂及电镀铜药水，属填充添加剂化学
+CN-117304481-A,CN,2023-12-29,Leveling agent for filling through holes and electroplating composition,pcb_via,high,PCB制造通孔填充的整平剂与电镀组合物
+CN-117364185-A,CN,2024-01-09,Inhibitor and preparation method and application thereof,pcb_via,high,抑制剂含硫氮化合物，改善通孔TP值并填充盲孔
+CN-117447389-A,CN,2024-01-26,一种基于含苯基偶氮萘酚季铵盐类化合物的湿电子化学品及其应用,unknown,high,摘要明确为电镀铜整平添加剂，属添加剂化学
+CN-117447389-B,CN,2026-06-16,Wet electronic chemical based on phenyl azo naphthol quaternary ammonium salt compound and application thereof,other,low,摘要称电镀铜整平添加剂，属添加剂化学
+CN-117460181-B,CN,2024-04-05,PCB manufacturing process with high copper plating uniformity,pcb_via,high,PCB铜电镀含整平剂配方，涉及电镀均匀性
+CN-117480872-A,CN,2024-01-30,填充印刷电路板和其他基板中的通孔的单步电解方法,pcb_via,high,摘要称用酸性铜电解质填充通孔和微过孔
+CN-117488377-A,CN,2024-02-02,Preparation method and application of leveling agent for electroplating,pcb_via,high,摘要提及PCB通盲孔及电镀填孔工艺，整平剂用于电镀填孔
+CN-117488377-B,CN,2024-04-05,Preparation method and application of leveling agent for electroplating,pcb_via,high,PCB盲孔电镀填孔用整平剂
+CN-117512719-A,CN,2024-02-06,一种填孔镀铜工艺和应用,pcb_via,high,涉及PCB通孔填孔镀铜，改善通孔铜层均匀性
+CN-117535749-A,CN,2024-02-09,Circuit board positive plate process black hole electroplating method,pcb_via,low,电路板黑孔后电镀，涉及铜镀液和孔无铜问题
+CN-117587472-A,CN,2024-02-23,Electroplating solution for through blind hole co-plating and application thereof and method for through blind hole co-plating of HDI board,pcb_via,high,酸性硫酸铜电镀液含抑制剂整平剂，用于HDI盲孔填孔前电镀
+CN-117626369-A,CN,2024-03-01,Electroplating simulation method of additive for electroplating hole filling,pcb_via,high,摘要提及电镀填孔添加剂及填孔能力评估
+CN-117684222-A,CN,2024-03-12,一种用于电解铜涂层的金属电镀组合物及其应用方法,damascene,high,芯片铜互连电镀添加剂，解决孔口封口
+CN-117845289-A,CN,2024-04-09,含有胺、聚丙烯酰胺和双环氧化物的反应产物的铜电镀浴,unknown,high,铜电镀浴含反应产物作流平剂，属添加剂化学
+CN-117888152-A,CN,2024-04-16,"Pulse copper plating solution, preparation method thereof and pulse copper plating method",pcb_via,high,含硫酸铜、载体、光亮剂，提升孔铜和TP深镀能力
+CN-117888153-A,CN,2024-04-16,一种适用于微米级铜布线层的铜电镀液,other,low,酸性硫酸铜电镀液含有机硫化合物和表面活性剂，用于微米级铜布线层
+CN-117964576-A,CN,2024-05-03,一种光亮剂及其制备方法和应用,unknown,high,光亮剂用于酸性铜电镀液，提高深镀能力与孔内加速
+CN-118043502-A,CN,2024-05-14,用于铜电沉积的包含聚氨基酰胺型流平剂的组合物,unknown,high,铜电镀组合物含聚氨基酰胺流平剂，属添加剂化学
+CN-118086985-A,CN,2024-05-28,Brightening agent for acid copper electroplating of printed circuit board,pcb_via,high,PCB酸性镀铜光亮剂，具深镀能力
+CN-118086986-A,CN,2024-05-28,High-coverage electroplated copper additive composition for printed circuit board,pcb_via,low,PCB铜电镀添加剂组合物，但摘要未明确孔填充
+CN-118186514-B,CN,2024-09-20,一种用于芯片封装电沉积铜填充工艺的电解液,other,high,含加速剂/抑制剂/整平剂，用于芯片封装通孔充填
+CN-118206748-A,CN,2024-06-18,PCB electroplating additive and preparation method thereof,pcb_via,high,PCB电镀添加剂，用于印制电路板电镀，提升铜层平整性
+CN-118256967-A,CN,2024-06-28,Through hole copper electroplating solution and through hole copper electroplating method,pcb_via,high,硫酸铜镀液含加速剂/抑制剂，用于通孔铜电镀填充
+CN-118280845-A,CN,2024-07-02,半导体结构的制备方法,damascene,low,摘要提及沟槽电镀填充，但未明确酸性硫酸铜
+CN-118283947-A,CN,2024-07-02,一种玻璃通孔金属化的方法,tgv,high,玻璃通孔金属化，电镀铜填充
+CN-118292061-A,CN,2024-07-05,一种芯片封装用铜电镀液及其制备方法,other,high,芯片封装铜电镀液，含整平剂巯基化壳聚糖季铵盐
+CN-118292061-B,CN,2024-12-03,Copper electroplating solution for chip packaging and preparation method thereof,other,high,芯片封装铜电镀液，含整平剂、加速剂等添加剂化学
+CN-118390125-B,CN,2024-08-16,一种适用于ic载板的电镀铜添加剂及其制备方法与应用,pcb_via,high,IC载板酸铜添加剂，具盲孔填充与通孔深镀能力
+CN-118461112-A,CN,2024-08-09,Electroplating control method and electronic equipment,tsv,high,摘要提及through silicon via参数及电镀控制
+CN-118461113-A,CN,2024-08-09,Electro-oxidized metal removal in mask-through interconnect fabrication,other,low,摘要提及填充通抗蚀剂凹陷特征及电化学去除金属，但未明确酸性硫酸铜电镀或添加剂化学
+CN-118480834-A,CN,2024-08-13,Advanced packaging copper electroplating solution dispersing agent and preparation method thereof,other,high,铜电镀分散剂，配整平剂/光亮剂/抑制剂，涉及via和pad结构
+CN-118530220-A,CN,2024-08-23,一种吖啶酮季铵盐类化合物电聚集电子化学品与应用,unknown,low,摘要提及电镀整平剂，但未明确酸性硫酸铜或孔填充
+CN-118607265-B,CN,2024-11-19,电化学沉积表面地形仿真方法、装置及可读存储介质,damascene,low,芯片版图电化学沉积仿真，涉及沉积表面地形
+CN-118621394-A,CN,2024-09-10,一种应用于电路板的脉冲电镀铜溶液,pcb_via,high,电路板脉冲电镀铜溶液，含加速剂整平剂，深镀能力10-20:1
+CN-118685829-A,CN,2024-09-24,线路板整孔液及其复配工艺,pcb_via,high,线路板整孔液处理孔壁后电镀满孔，涉及PCB微孔填充
+CN-118727075-A,CN,2024-10-01,一种用于高深宽比tsv盲孔填实的电镀液和电镀工艺,tsv,high,硫酸铜+光亮剂/抑制剂/整平剂填TSV盲孔
+CN-118812171-A,CN,2024-10-22,贯穿玻璃的通孔的铜金属化方法和由此制造的玻璃制品,tgv,high,摘要涉及贯穿玻璃通孔铜金属化及电镀填充通孔
+CN-118854425-A,CN,2024-10-29,电解镀铜液的再生处理方法及电解镀铜液的再生处理系统,other,low,涉及镀铜液光亮剂/整平剂等添加剂再生处理
+CN-118932439-A,CN,2024-11-12,一种酸性硫酸盐电子电镀铜电镀液及其在高深宽比硅通孔金属致密填充中的应用,tsv,high,摘要明确TSVs高深宽比铜致密填充及添加剂
+CN-118932460-A,CN,2024-11-12,一种晶圆陶瓷镍钯金表面处理生产线及生产工艺,other,low,摘要含孔填充铜电镀站，但整体为镍钯金表面处理生产线
+CN-118996591-A,CN,2024-11-22,Method for controlling copper thickness of electroplating hole filling surface of glass-based packaging loading plate,tgv,high,玻璃基板通孔电镀填充，涉及分段电流控制
+CN-119101963-A,CN,2024-12-10,一种用于高深宽比tsv镀铜的单一抑制剂及电镀工艺,tsv,high,TSV镀铜用单一抑制剂，实现底向上填充
+CN-119156468-A,CN,2024-12-17,Electrolyte containing accelerator for bottom-up copper electroplating,damascene,high,铜互连腔体填充，含accelerator改善bottom-up effect
+CN-119194543-A,CN,2024-12-27,一种环保型脉冲电镀液及其制备方法,unknown,low,酸性硫酸铜电镀液含抑制剂类添加剂，提及深镀能力但未明确填充应用
+CN-119243271-A,CN,2025-01-03,用于印制电路x型孔填孔的电镀铜镀液及应用,pcb_via,high,印制电路X型孔填孔，含抑制剂加速剂整平剂添加剂体系
+CN-119265649-A,CN,2025-01-07,一种填孔镀铜方法,pcb_via,high,酸性镀铜液含整平剂光亮剂，用于打孔基板填孔镀铜
+CN-119306943-B,CN,2025-03-21,一种聚合物整平剂及制备方法、电镀液及电镀方法与产品,other,high,整平剂属添加剂化学，摘要提电镀铜柱/铜RDL
+CN-119352116-A,CN,2025-01-24,一种电镀铜氧化还原型添加剂的定量方法,damascene,high,摘要提及大马士革晶圆电镀铜及酸性硫酸盐添加剂定量
+CN-119593027-A,CN,2025-03-11,Acidic copper plating gloss agent and preparation method thereof,pcb_via,high,酸性镀铜光剂含光亮剂整平剂，提升填孔效率与通孔深镀能力
+CN-119900058-A,CN,2025-04-29,一种镀铜液、包括其的金属铜层及其应用,other,low,摘要含硫酸铜、硫酸、氯离子及光亮剂/润湿剂/整平剂添加剂，但未提孔/沟槽填充
+CN-120058613-A,CN,2025-05-30,Anthraquinone ether quaternary ammonium salt compound and preparation method and application thereof,other,low,摘要提及用作电镀添加剂，对铜面整平
+CN-120118302-A,CN,2025-06-10,聚亚烷基醚的改性方法、硫醚改性聚醚衍生物及应用,damascene,high,硫醚改性聚醚作抑制剂用于酸性镀铜互连填充
+CN-120136802-A,CN,2025-06-13,一种化合物及其制备方法与在制备电镀添加剂中的应用,pcb_via,high,PCB电镀添加剂，填孔率高、凹陷小
+CN-120138743-B,CN,2025-09-16,一种基于脉冲电镀的毫米波雷达线路板制备方法,pcb_via,high,脉冲电镀镀铜，涉及盲孔内铜分布偏差
+CN-120272997-A,CN,2025-07-08,Metal electroplating composition and application method thereof,pcb_via,high,摘要提及整平剂、无孔洞缺陷、解决孔口封闭、通孔盲孔填充
+CN-120272998-A,CN,2025-07-08,Metal electroplating composition and application method thereof,pcb_via,high,铜盐酸电解质加整平加速抑制剂，涉及通孔盲孔填充
+CN-120330856-A,CN,2025-07-18,一种水平双面电镀的阴阳极控制方法,tgv,high,摘要明确涉及TGV电镀工艺及阳极电流控制
+CN-120350413-A,CN,2025-07-22,Copper electroplating solution and application thereof,other,high,含硫酸铜、加速剂、整平剂，用于太阳电池电极
+CN-120359413-A,CN,2025-07-22,Quantification of unstable reaction products or decomposition products without the use of standard chemicals,other,high,酸性铜电镀液中SPS分解产物定量，属添加剂化学
+CN-120505677-A,CN,2025-08-19,Additive for metal electroplating and preparation method and application thereof,tsv,high,铜电镀添加剂用于填充沟槽通孔盲孔，提及TSV铜互连
+CN-120536993-A,CN,2025-08-26,一种改善线路板镀铜均匀性的方法,pcb_via,high,线路板镀铜均匀性，孔内外铜厚，PCB
+CN-120537013-A,CN,2025-08-26,一种改善线路板电镀镀层表面铜颗粒的方法,other,high,摘要含硫酸铜电镀液及光亮剂、整平剂等添加剂配方
+CN-120649105-A,CN,2025-09-16,Control method for ceramic substrate through hole copper electroplating hole filling process,other,high,摘要明确为陶瓷基板通孔电镀铜填孔工艺
+CN-120683572-A,CN,2025-09-23,一种用于先进封装铜柱电镀液整平剂及电镀液,other,high,先进封装铜柱电镀整平剂，属添加剂化学
+CN-120738714-A,CN,2025-10-03,Ultra-high-purity copper sulfate electroplating solution and preparation method and application thereof,damascene,high,酸性硫酸铜含咪唑离子液体加速/整平剂，用于晶圆铜互连
+CN-120738714-B,CN,2026-04-07,一种超高纯硫酸铜电镀液及其制备方法和应用,damascene,high,晶圆铜互连超微孔填充，含咪唑类加速剂整平剂与PEG抑制剂
+CN-120797108-A,CN,2025-10-17,Copper plating solution for PCB Kong Cu through hole electroplating,pcb_via,high,含抑制剂加速剂整平剂，用于PCB通孔/盲孔填孔
+CN-120965610-A,CN,2025-11-18,"Electroplating additive of 4, 5-dihydrothiazole-3-onium sulfonate series, and preparation method and application thereof",other,high,酸性镀铜添加剂，具光亮剂和整平剂功能
+CN-121045026-A,CN,2025-12-02,铵盐化合物、用于电解镀铜的添加剂、电解镀铜溶液组合物及电解镀铜方法,unknown,low,电解镀铜添加剂铵盐化合物，属添加剂化学
+CN-121228308-A,CN,2025-12-30,一种含有新型添加剂的电镀液及其在电镀铜中的应用,pcb_via,high,整平剂用于电镀铜，自下而上填充微孔
+CN-121556101-A,CN,2026-02-24,"Leveling agent for interposer perforation and silicon perforation copper electroplating, electroplating solution and filling method",tsv,high,硅穿孔铜电镀整平剂，高深宽比填充
+CN-121593160-A,CN,2026-03-03,"Automatic liquid supplementing device, electroplating system and method for TGV electroplating process",tgv,high,TGV电镀过程，涉及TGV填孔良率及镀层均匀性
+CN-121653778-A,CN,2026-03-13,一种电镀液、纳米晶铜薄膜及其制备方法和应用,other,high,含CuSO4/H2SO4及电镀加速剂、抑制剂配方
+CN-121781237-A,CN,2026-04-03,Copper interconnection electroplating process,damascene,high,铜互连电镀，含阻挡层/种子层及加速填充、平整化阶段
+CN-121826823-A,CN,2026-04-10,Copper interconnection electroplating solution and copper interconnection electroplating method,damascene,high,铜互连电镀液含抗氧剂，减少纳米空洞
+CN-122059863-A,CN,2026-05-19,一种硫代氨基甲酸盐类化合物及制备方法、应用、电镀液,other,high,有机电解铜镀添加剂，具光亮整平性能
+CN-122105559-A,CN,2026-05-29,High-thickness-diameter-ratio PCB through hole pulse electroplating method based on deep plating capability time evolution rule,pcb_via,high,PCB通孔脉冲电镀，涉及深镀能力与填充
+CN-122206829-A,CN,2026-06-12,Method for processing silicon dioxide-containing substrates to fill vias with metal,tsv,high,摘要提及via贯穿基底、电镀填充金属，属TSV填充
+CN-122215004-A,CN,2026-06-16,Metal electroplating composition,unknown,high,含硫酸铜及加速剂/抑制剂/整平剂，实现铜填充
+CN-122318094-A,CN,2026-06-30,布线电路基板的制造方法、布线电路基板的制造系统、以及电解镀覆装置,pcb_via,low,凹槽内电解镀覆填充，处理液含镀覆促进成分
+CN-1244720-C,CN,2006-03-08,Plating method of electrocytic copper,pcb_via,low,摘要提及维持镀液以保持via-filling
+CN-1253606-C,CN,2006-04-26,"Copper-plating solution, plating method and plating apparatus",other,high,摘要提及填充高深宽比细凹槽，属孔填充
+CN-1277958-C,CN,2006-10-04,Electroplating method,pcb_via,high,摘要明确提及填充通路孔洞，采用正向反向电流及停滞时间
+CN-1283848-C,CN,2006-11-08,Method of copper-plating small-diameter holes,pcb_via,low,摘要提“小直径孔”及硫酸铜镀液、硫化合物，属孔填充
+CN-1314839-C,CN,2007-05-09,沉积无光泽铜镀层的铜浴及方法,pcb_via,high,摘要提及印刷电路板窄孔沉积铜及添加剂聚甘油化合物
+CN-1370245-A,CN,2002-09-18,铜电镀液、铜电镀用前处理液以及铜电镀方法,damascene,high,填充LSI微细通路/沟道，含吡咯或硅烷偶联剂抑制籽晶层溶解
+CN-1374827-A,CN,2002-10-16,带孔的组合用多层基板及其制造方法,pcb_via,high,摘要提及孔内电镀铜填充，涉及铜镀液与涡流
+CN-1432666-A,CN,2003-07-30,Copper electroplating method,pcb_via,low,摘要提及'填充的通孔'，但未明确酸性硫酸铜体系
+CN-1472794-A,CN,2004-02-04,在半导体器件中形成铜引线的方法,damascene,high,摘要称镀铜充分填满镶嵌图案，属大马士革填充
+CN-1473357-A,CN,2004-02-04,Substrate processing method,damascene,high,摘要提及trenches中电镀填充金属并抛光，符合沟槽填充
+CN-1636084-A,CN,2005-07-06,Dynamic pulse plating for high aspect ratio features,other,low,高深宽比特征无空洞填充，脉冲电沉积/溶解，未明确酸性硫酸铜
+CN-1729312-A,CN,2006-02-01,Mixture of oligomeric phenazinium compounds and acid bath for electrolytically depositing a copper deposit,unknown,high,铜电镀浴含寡聚吩嗪鎓添加剂，属整平/光亮剂化学
+CN-1733978-B,CN,2011-09-14,Electroplating liquid and copper plating method using the electroplating liquid,unknown,high,含整平剂混合物，铜层在小孔上平整
+CN-1824842-A,CN,2006-08-30,Process and apparatus for continuous electrochemical treatment of pieces,pcb_via,high,摘要提及印刷电路板通孔盲孔填充及电解液流动
+CN-1908240-A,CN,2007-02-07,Plating method,other,high,铜镀浴含流平试剂，用于基材孔中沉积铜
+EP-0912777-B1,EP,2002-07-31,Alkoxylated dimercaptans as copper additives,unknown,low,铜电镀添加剂，但摘要未提填充应用
+EP-1026286-A3,EP,2000-12-27,Method and apparatus for plating substrate with copper,damascene,low,铜硫酸盐电镀铜互连，涉及有机添加剂处理
+EP-1042538-A2,EP,2000-10-11,Water bath and method for electrolytic deposition of copper coatings,pcb_via,high,摘要提及印刷板铜镀层及添加剂，属PCB孔填充相关
+EP-1054080-A3,EP,2004-03-03,Electrolytic copper plating solutions,pcb_via,high,提高brightener浓度以镀高深宽比microvias孔壁
+EP-1069211-A3,EP,2003-12-17,Electroplating solutions,unknown,high,酸性硫酸铜电镀添加剂配方，含抑制剂/光亮剂/整平剂
+EP-1092790-A2,EP,2001-04-18,Electroplating of copper from alkanesulfonate electrolytes,damascene,high,摘要提及trenches or vias金属化，属孔/沟槽填充
+EP-1117283-A4,EP,2004-06-23,Printed wiring board and its manufacturing method,pcb_via,high,PCB制造中电镀形成导体布线与通孔
+EP-1148156-A2,EP,2001-10-24,Copper Electroplating,damascene,low,摘要提及小特征完全填充、减少空洞，但未明确酸性硫酸铜
+EP-1174912-A1,EP,2002-01-23,Semiconductor wafer processing apparatus and processing method,damascene,high,摘要提及填充电路图案沟槽/孔形成互连，属大马士革
+EP-1197586-A3,EP,2002-09-25,Electrolyte,unknown,high,铜电镀增强小特征填充并减少过镀，属填充相关
+EP-1225972-A2,EP,2002-07-31,Pattern dependent surface profile evolution of electrochemically deposited metal,damascene,high,铜互连凹槽填充，有机添加剂，反转电镀抑制凸起
+EP-1225972-A4,EP,2006-08-30,Pattern dependent surface profile evolution of electrochemically deposited metal,unknown,low,无摘要；标题称pattern dependent surface profile evolution，疑涉图形填充形貌
+EP-1249517-A1,EP,2002-10-16,"Copper electroplating liquid, pretreatment liquid for copper electroplating and method of copper electroplating",damascene,high,摘要涉及填充fine via holes/trenches的铜电镀液及唑类添加剂
+EP-1264918-A1,EP,2002-12-11,Electrolytic copper plating method,pcb_via,low,摘要提及via-filling及电镀液维护
+EP-1310582-A1,EP,2003-05-14,Process for electrolytic copper plating,unknown,high,摘要称适用于filled vias，含transition metal oxide
+EP-1325972-A1,EP,2003-07-09,Copper electroplating using insoluble anode,pcb_via,high,铜电镀液含-X-S-Y-化合物，实现filled via与MVH无空洞填充
+EP-1405336-A2,EP,2004-04-07,Substrate processing method,damascene,high,铜膜填充trenches，电镀后抛光，属大马士革
+EP-1485522-A1,EP,2004-12-15,High speed acid copper plating,other,low,酸性硫酸铜电镀液及光亮剂配方，但未明确孔/沟槽填充
+EP-1567695-A1,EP,2005-08-31,Methods for forming copper interconnect structures by co-plating of noble metals and structures formed thereby,damascene,high,摘要提及在介质层开口中电镀铜-贵金属合金形成互连
+EP-1592825-A1,EP,2005-11-09,Mixture of oligomeric phenazinium compounds and acid bath for electrolytically depositing a copper deposit,unknown,high,酸性铜电镀液添加剂，含低聚吩嗪鎓化合物
+EP-1592825-B1,EP,2009-03-25,Mixture of oligomeric phenazinium compounds and acid bath for electrolytically depositing a copper deposit,unknown,low,酸性镀铜浴中 phenazinium 添加剂，未提填充
+EP-1619274-A2,EP,2006-01-25,Leveler Compounds,unknown,high,含整平剂混合物，沉积铜层平整，用于小孔
+EP-1619274-A3,EP,2010-08-11,Leveler Compounds,unknown,high,含leveling agents，用于铜层平坦化及small apertures填充
+EP-1619274-B1,EP,2011-11-23,Leveler Compounds,unknown,low,标题为Leveler Compounds，属整平剂添加剂化学
+EP-1697561-A1,EP,2006-09-06,Copper electrodeposition in microelectronics,other,high,微电子器件铜电镀，含取代吡啶聚合物整平剂
+EP-1720842-A1,EP,2006-11-15,Acidic bath for electrolytically depositing a copper deposit containing halogenated or pseudohalogenated monomeric phenazinium compounds,other,high,酸性镀液含卤化吩嗪鎓化合物，属铜电镀整平/光亮添加剂化学
+EP-1798314-B1,EP,2011-08-24,Leveler compounds,unknown,low,标题为整平剂化合物，属添加剂化学；摘要为空，应用未明
+EP-1817443-A2,EP,2007-08-15,Membrane-limited selective electroplating of a conductive surface,damascene,high,摘要提及铜互连填入介电层凹槽，属大马士革
+EP-1865093-A1,EP,2007-12-12,"Copper electroplating liquid, pretreatment liquid for copper electroplating and method of copper electroplating",damascene,high,填充LSI细via/沟槽，含azole抑制剂
+EP-1923488-A2,EP,2008-05-21,A process for manufacturing a multilayer printed circuit board,unknown,low,(JSON截断，靠正则兜底)
+EP-2111087-A2,EP,2009-10-21,"Electroplating solution, method for fabricating multilayer printed wiring board using the solution, and multilayer printed wiring board",pcb_via,low,PCB多层板，via-hole填金属，标题含电镀液
+EP-2113587-A1,EP,2009-11-04,Aqueous acidic bath and method for electroplating copper,other,high,铜电镀添加剂含光亮剂和整平剂肽类
+EP-2113587-B1,EP,2011-04-20,Aqueous acidic bath and method for electroplating copper,unknown,high,摘要包含光亮剂和整平剂化合物，属添加剂化学
+EP-2161355-A4,EP,2012-01-25,Copper electroplating bath,unknown,low,标题仅称“铜电镀浴”，属镀液配方，未提及填充或添加剂细节
+EP-2327814-A1,EP,2011-06-01,Leveler Compounds,unknown,low,标题为Leveler Compounds，摘要为咪唑与聚环氧化物反应产物，属整平剂化学
+EP-2327814-B1,EP,2013-03-20,Leveler Compounds,unknown,low,(JSON截断，靠正则兜底)
+EP-2366686-A3,EP,2011-11-02,Copper electroplating bath and method,unknown,high,含咪唑与环氧化物反应产物的整平剂，属添加剂化学
+EP-2399281-B1,EP,2016-04-20,"Process for electrodeposition of copper chip to chip, chip to wafer and wafer to wafer interconnects in through-silicon vias (tsv)",tsv,high,标题明确TSV铜互连电沉积
+EP-2417283-A1,EP,2012-02-15,Composition for metal plating comprising suppressing agent for void free submicron feature filling,damascene,high,铜离子与suppressing agent用于亚微米特征无空洞填充
+EP-2417283-B1,EP,2014-07-30,Composition for metal plating comprising suppressing agent for void free submicron feature filling,damascene,low,标题含金属电镀抑制剂的亚微米无空洞填充，但摘要缺失
+EP-2417284-B1,EP,2015-01-14,Composition for metal plating comprising suppressing agent for void free submicron feature filling,damascene,low,标题含“suppressing agent”与“void free submicron feature filling”，属于填充添加剂化学
+EP-2417285-B1,EP,2014-07-16,Composition for metal plating comprising suppressing agent for void free submicron feature filling,unknown,low,标题含suppressing agent及feature filling
+EP-2459778-B1,EP,2015-01-14,Composition for metal plating comprising suppressing agent for void free submicron feature filling,unknown,low,标题称含抑制剂的金属镀组合物用于无空洞亚微米特征填充
+EP-2459779-A1,EP,2012-06-06,Composition for metal plating comprising suppressing agent for void free submicron feature filling,unknown,low,摘要含抑制劑及無空洞亞微米填充
+EP-2483454-A2,EP,2012-08-08,Copper electroplating composition,other,high,摘要提及抑制剂/加速剂/整平剂及微沟槽/通孔金属化
+EP-2504396-B1,EP,2021-02-24,Composition for copper electroplating comprising leveling agent,unknown,low,标题含铜电镀和整平剂，未明确孔填充
+EP-2537962-A1,EP,2012-12-26,Method for copper plating,unknown,high,摘要公开整平剂含杂环硫醇氨基，用于填充凹陷结构
+EP-2562294-A2,EP,2013-02-27,Plating bath and method,damascene,high,铜电镀液含整平剂，沉积基本平坦铜层，用于填充
+EP-2580375-A1,EP,2013-04-17,Copper-electroplating composition and process for filling a cavity in a semiconductor substrate using this composition,tsv,high,摘要提及through-via铜电镀填充空腔
+EP-2586893-A2,EP,2013-05-01,Copper plating bath and method,unknown,high,含leveling agent且沉积planar铜层
+EP-2586893-A3,EP,2014-07-09,Copper plating bath and method,unknown,high,摘要含整平剂：吡啶化合物与环氧化物反应产物
+EP-2669406-A1,EP,2013-12-04,Electrolytic copper plating solution and method of electrolytic copper plating,pcb_via,high,摘要提及via filling ability及filled vias，属铜电镀填孔
+EP-2716795-A1,EP,2014-04-09,"Electrolytic copper plating liquid, the electrolytic copper plating method and product obtained",pcb_via,high,铜电镀液具via filling ability，含-X-S-Y-添加剂
+EP-2770087-A1,EP,2014-08-27,Electroplating bath,other,low,摘要提及铜电沉积和填充孔，但未明确酸性硫酸铜或添加剂
+EP-2778260-A2,EP,2014-09-17,Method of filling through-holes,pcb_via,high,PCB通孔铜电镀填充，含光亮剂/整平剂
+EP-2796019-B1,EP,2017-01-04,Method for combined through-hole plating and via filling,pcb_via,low,标题含via filling与through-hole plating
+EP-2865787-A1,EP,2015-04-29,Copper electroplating method,pcb_via,high,酸性铜镀液用于同时填充盲微孔和沟槽
+EP-3036224-B1,EP,2019-04-17,Polymers containing benzimidazole moieties as levelers,unknown,low,标题称苯并咪唑聚合物为levelers，属添加剂化学
+EP-3045569-A1,EP,2016-07-20,Amino sulfonic acid based polymers for copper electroplating,unknown,high,摘要提及用作铜电镀浴整平剂，属添加剂化学
+EP-3045569-B1,EP,2019-11-13,Amino sulfonic acid based polymers for copper electroplating,unknown,low,标题仅含铜电镀用氨基磺酸聚合物，疑为添加剂，摘要缺失
+EP-3048190-B1,EP,2018-06-27,Sulfonamide based polymers for copper electroplating,unknown,low,仅标题示铜电镀用磺酰胺聚合物，疑为添加剂
+EP-3068819-B1,EP,2019-03-27,Nitrogen containing polymers as levelers,unknown,low,标题提及levelers添加剂
+EP-3074552-A1,EP,2016-10-05,Electrodeposition of copper,unknown,high,铜电镀组合物含levelers、suppressors等添加剂化学
+EP-3080340-A1,EP,2016-10-19,Copper electrodeposition bath containing an electrochemically inert cation,damascene,high,摘要提及沟槽自下而上填充，开口小于40nm
+EP-3080340-B1,EP,2018-04-18,Copper electrodeposition bath containing an electrochemically inert cation,unknown,low,标题仅提铜电镀液与惰性阳离子，未提填充
+EP-3088570-A2,EP,2016-11-02,Acid copper electroplating bath and method for electroplating low internal stress and good ductility copper deposits,unknown,high,酸性铜电镀液含accelerators等添加剂化学
+EP-3128042-A1,EP,2017-02-08,Method of electroplating photoresist defined features from copper electroplating baths containing reaction products of imidazole and bisepoxide compounds,other,high,铜电镀液含咪唑与双环氧化物反应产物，用于光刻胶限定特征
+EP-3128043-A1,EP,2017-02-08,Method of electroplating photoresist defined features from copper electroplating baths containing reaction products of alpha amino acids and bisepoxides,other,low,铜电镀浴含α-氨基酸与双环氧化物反应产物，电镀光刻胶限定特征
+EP-3128043-B1,EP,2018-04-11,Method of electroplating photoresist defined features from copper electroplating baths containing reaction products of alpha amino acids and bisepoxides,unknown,low,铜电镀液含α-氨基酸与双环氧化物反应产物
+EP-3128044-A1,EP,2017-02-08,"Method of electroplating photoresist defined features from copper electroplating baths containing reaction products of imidazole compounds, bisepoxides and halobenzyl compounds",other,high,铜电镀液含咪唑反应产物，用于光刻胶限定特征
+EP-3128044-B1,EP,2018-06-20,"Method of electroplating photoresist defined features from copper electroplating baths containing reaction products of imidazole compounds, bisepoxides and halobenzyl compounds",other,low,标题含铜电镀液及咪唑反应产物添加剂，但未明确填充应用
+EP-3162921-A1,EP,2017-05-03,Method of electroplating copper into a via on a substrate from an acid copper electroplating bath,pcb_via,high,酸性铜电镀液含嵌段共聚物添加剂，用于填充过孔，无空洞
+EP-3162921-B1,EP,2018-11-28,Method of electroplating copper into a via on a substrate from an acid copper electroplating bath,unknown,high,标题含acid copper electroplating bath及via填充
+EP-3195708-B1,EP,2020-07-01,Levelers for copper deposition in microelectronics,unknown,low,仅标题：微电子铜沉积用整平剂，属添加剂化学
+EP-3205750-A1,EP,2017-08-16,Method of filling through-holes to reduce voids and other defects,pcb_via,high,摘要提及电镀铜填充通孔，减少空洞，属孔填充
+EP-3205750-B1,EP,2019-10-23,Method of filling through-holes to reduce voids and other defects,unknown,low,标题仅提通孔填充减少空洞，未提酸性硫酸铜
+EP-3216050-A1,EP,2017-09-13,Bottom-up electrolytic via plating method,tsv,high,涉及through-via底部填充电镀方法
+EP-3225719-A1,EP,2017-10-04,Copper electroplating baths and electroplating methods capable of electroplating megasized photoresist defined features,other,low,铜电镀液含杂环氮共聚物，用于光刻胶大特征填充
+EP-3286358-B1,EP,2019-03-20,Electrolytic copper plating bath compositions and a method for their use,unknown,low,标题仅提及电解铜电镀液组合物，未给出摘要，无法确认填充用途
+EP-3307035-A1,EP,2018-04-11,Method for manufacturing wiring board,pcb_via,high,绝缘基板通孔电镀填充金属层
+EP-3344800-A1,EP,2018-07-11,Aqueous copper plating baths and a method for deposition of copper or copper alloy onto a substrate,pcb_via,high,摘要提及填充凹陷结构及PCB制造，含双脲添加剂
+EP-3359550-A1,EP,2018-08-15,Copper electroplating baths containing compounds of reaction products of amines and quinones,unknown,high,铜电镀浴添加剂，聚合物可作leveler
+EP-3359551-A4,EP,2019-04-17,"Copper electroplating baths containing reaction products of amines, polyacrylamides and bisepoxides",unknown,low,(JSON截断，靠正则兜底)
+EP-3359552-A4,EP,2019-04-17,"Copper electroplating baths containing compounds of reaction products of amines, polyacrylamides and sultones",unknown,low,标题含copper electroplating baths及添加剂反应产物，但摘要缺失无法确认填充用途
+EP-3360988-A1,EP,2018-08-15,"Pyridinium compounds, a synthesis method therefor, metal or metal alloy plating baths containing said pyridinium compounds and a method for use of said metal or metal alloy plating baths",damascene,low,吡啶鎓化合物电镀液用于dual damascene凹槽填充
+EP-3415664-A1,EP,2018-12-19,Aqueous acidic copper electroplating bath and method for electrolytically depositing of a copper coating,unknown,high,摘要含酸性硫酸铜镀液及SPS等添加剂化学
+EP-3417096-A1,EP,2018-12-26,Method for monitoring the total amount of brighteners in an acidic copper/copper alloy plating bath and controlled process for plating,unknown,high,监测酸性铜镀液光亮剂总量，属添加剂化学
+EP-3781969-A1,EP,2021-02-24,Fabrication of metallic optical metasurfaces,damascene,high,摘要提及damascene工艺形成铜层并填充nano-gaps
+EP-4151777-A4,EP,2024-02-28,Leveling agent and electroplating composition comprising same for filling via hole,pcb_via,low,标题含leveling agent及filling via hole
+EP-4151778-A4,EP,2023-11-15,"Leveling agent, and electroplating composition comprising same for filling via hole",pcb_via,high,标题含整平剂及电镀组合物用于填孔
+EP-4239109-A1,EP,2023-09-06,Method of filling through-holes to reduce voids,pcb_via,high,通孔填充减少空洞，采用脉冲电镀铜
+EP-4299796-A2,EP,2024-01-03,Leveler and electroplating composition for filling via hole,pcb_via,high,PCB via hole填充，含leveler，减少dimples/voids
+EP-4299796-A3,EP,2024-02-28,Leveler and electroplating composition for filling via hole,pcb_via,high,涉及PCB通孔填充用整平剂及电镀组合物
+EP-4342269-A1,EP,2024-03-27,Single step electrolytic method of filling through holes in printed circuit boards and other substrates,pcb_via,high,摘要提及酸铜电解质填充through-holes和micro-vias
+EP-4342269-A4,EP,2025-10-29,Single step electrolytic method of filling through holes in printed circuit boards and other substrates,pcb_via,low,标题含filling through holes in printed circuit boards，但摘要为空
+EP-4400534-A1,EP,2024-07-17,"Polymer, leveler and preparation method therefor, electroplating solution and electroplating method",unknown,low,整平剂聚合物用于电镀液，摘要未明确孔填充
+EP-4409058-B1,EP,2025-11-05,Composition for copper electrodeposition comprising a polyaminoamide type leveling agent,unknown,high,铜电沉积组合物含整平剂，属添加剂化学
+EP-4424884-A1,EP,2024-09-04,Method for coarsening copper crystal grains in objects to be plated and copper-plated membrane having coarsened copper crystal grains in copper-plated membrane,other,low,酸性硫酸铜电镀含光亮剂整平剂，但未提填充
+EP-4499903-A4,EP,2025-11-12,"Copper plating additive compositions, copper plating solutions, and uses thereof",unknown,low,标题含铜电镀添加剂组合物，但摘要缺失无法确认填充用途
+EP-4638837-A1,EP,2025-10-29,A composition for copper nanotwin electrodeposition,other,low,铜电镀添加剂组合物含明胶卤素离子，未提填充
+JP-2001003191-A,JP,2001-01-09,Electrolytic copper plating solution,unknown,high,铜电镀液含brightening agent，用于高aspect ratio开口填充
+JP-2001023932-A,JP,2001-01-26,Manufacture of semiconductor element and manufacturing apparatus,damascene,low,摘要提及compact hole内无空洞填充铜布线，属孔填充
+JP-2001073182-A,JP,2001-03-21,Improved acidic copper electroplating solution,unknown,high,含整平剂、载体、巯基光亮剂，属酸性铜电镀添加剂化学
+JP-2001089896-A,JP,2001-04-03,"Plating method, plating solution, semiconductor system and its producing method",damascene,high,摘要提及半导体铜电镀沟槽/孔填充，添加剂抑制空洞
+JP-2001181895-A,JP,2001-07-03,Process window for electrochemical deposition of structure having high aspect ratio,unknown,low,高深宽比开口镀金属，含抑制剂/加速剂
+JP-2001291954-A,JP,2001-10-19,Via-filling plating method,unknown,low,摘要提及via hole铜填充及plating accelerator，未明确TSV/PCB等类型
+JP-2002289559-A,JP,2002-10-04,Production method for integrated circuit,damascene,high,涉及trench/via铜种子层电沉积减小void
+JP-2003046250-A,JP,2003-02-14,Multilayer substrate with via for build-up and its manufacturing method,pcb_via,low,铜电镀液填充激光微孔，内壁镀层增厚，属PCB微孔
+JP-2003183885-A,JP,2003-07-03,Via filling method,pcb_via,high,标题Via filling method，摘要涉及PR电流填充通孔
+JP-2003203879-A,JP,2003-07-18,Method for producing metal film,unknown,low,(JSON截断，靠正则兜底)
+JP-2003328185-A,JP,2003-11-19,Blind via hole filling method,pcb_via,high,硫酸铜镀液填充盲孔，含聚醚与磺酸盐添加剂
+JP-2004346381-A,JP,2004-12-09,"Printed-circuit board, manufacturing method therefor, electrolytic copper-plating method and electrolytic copper-plating solution",pcb_via,high,PCB电镀液添加剂，用于填充via hole
+JP-2007262486-A,JP,2007-10-11,Method and apparatus for plating substrate,damascene,high,填充布线沟槽，涉及加速剂添加与去除
+JP-2007335470-A,JP,2007-12-27,Method of forming conductor pattern,other,low,电解电镀含加速添加剂形成导体图案
+JP-2008056968-A,JP,2008-03-13,Method of manufacturing copper wiring and electrolyte for copper plating,damascene,high,铜电镀液用于嵌入细孔或沟槽并形成铜布线
+JP-2009277772-A,JP,2009-11-26,Electrolytic plating method and semiconductor device manufacturing method,damascene,high,摘要提及铜盐电镀液填充精细凹凸图案，属铜互连填充
+JP-2010242151-A,JP,2010-10-28,Copper filling-up method,pcb_via,high,酸性铜电镀液含填充添加剂，用于非通孔填充
+JP-2010265532-A,JP,2010-11-25,Method for packing copper,other,high,酸性铜电镀液填充高深宽比非通孔，含光亮剂与共聚物
+JP-2011084779-A,JP,2011-04-28,Copper-electroplating bath and copper-electroplating method,pcb_via,high,铜硫酸盐浴含整平剂，保持通孔/导通孔均镀能力
+JP-2011174177-A,JP,2011-09-08,Plating method and plating apparatus,damascene,high,摘要提及recess for wiring填充及加速剂/抑制剂添加剂
+JP-2012127003-A,JP,2012-07-05,Method of electroplating uniform copper layer,pcb_via,high,PCB通孔电镀，含光亮剂和整平剂
+JP-2012132058-A,JP,2012-07-12,Electroplating method,tsv,low,铜填埋高深宽比via，底部向上生长
+JP-2012201976-A,JP,2012-10-22,Electric copper plating additive and electric copper plating bath,other,low,摘要提及电镀铜添加剂与镀浴，但未明确孔/沟槽填充
+JP-2012224944-A,JP,2012-11-15,Electroplating method,unknown,high,摘要称硫酸铜镀液、铜嵌入via hole
+JP-2013028821-A,JP,2013-02-07,Electrolytic copper plating bath for semiconductor and electrolytic copper plating method,damascene,high,半导体槽/孔嵌入，含光亮剂与抑制剂
+JP-2013091850-A,JP,2013-05-16,Plating bath and method,unknown,high,含整平剂吡啶-环氧化物反应产物，属添加剂化学
+JP-2013118370-A,JP,2013-06-13,Via hole plating method and printed circuit board manufactured using the same,pcb_via,high,PCB通孔电镀与填孔，涉及via filling
+JP-2013133495-A,JP,2013-07-08,Copper electroplating solution and method of copper electroplating,unknown,high,铜电镀液用于via填充，含-X-S-Y化合物和茚三酮添加剂
+JP-2014074205-A,JP,2014-04-24,"Electrolytic copper plating solution, and method of electrolytic copper plating",pcb_via,high,摘要提及via filling ability及filled vias，属酸性铜电镀填孔
+JP-2014105360-A,JP,2014-06-09,Method of manufacturing semiconductor device,damascene,low,沟槽VH内嵌金属膜，电解镀含添加剂
+JP-2015001523-A,JP,2015-01-05,Tsv bath evaluation using field versus feature contrast,tsv,high,摘要提及through-silicon-via及fill process电镀液评估
+JP-2015106653-A,JP,2015-06-08,Method of manufacturing printed wiring board,pcb_via,low,细径通孔金属填充，正反向电流电镀
+JP-2015120978-A,JP,2015-07-02,Additives for electroplating baths,pcb_via,high,PCB铜电镀整平剂，用于填充通孔和过孔
+JP-2015147761-A,JP,2015-08-20,"Reaction products of guanidine compounds or salts thereof, polyepoxides and polyhalogens",pcb_via,high,摘要提及用作金属电镀整平剂，用于印刷电路板电镀
+JP-2016029210-A,JP,2016-03-03,Composition for metal plating comprising suppressing agent for void free submicron feature filling,unknown,high,铜电镀浴抑制剂用于无空洞亚微米特征填充
+JP-2016074975-A,JP,2016-05-12,Plating method,unknown,low,铜硫酸盐镀液含添加剂填充凹陷，二极管防反向电流
+JP-2016104905-A,JP,2016-06-09,Filling through-holes,pcb_via,low,PCB通孔铜填充，摘要提铜电镀浴与脉冲电镀
+JP-2016125095-A,JP,2016-07-11,Electro-copper plating solution,pcb_via,high,摘要提及via-fill及电镀液添加剂组合
+JP-2016148023-A,JP,2016-08-18,Amino sulfonic acid based polymers for copper electroplating,unknown,high,摘要称聚合物用作铜电镀浴整平剂，属添加剂化学
+JP-2016199807-A,JP,2016-12-01,Monitoring electrolytes during electroplating,tsv,low,摘要明确TSV电镀并监测镀液质量
+JP-2016204749-A,JP,2016-12-08,Acid copper electroplating bath and method for electroplating low internal stress and good ductility copper deposits,other,low,酸性铜电镀浴含支化聚烷基亚胺和加速剂，但摘要未提填充
+JP-2016216830-A,JP,2016-12-22,Electroplating method for making copper layer uniform,pcb_via,high,PCB通孔铜电镀，含光亮剂/整平剂及硫醇磺酸添加剂
+JP-2017075405-A,JP,2017-04-20,Plating method and plating device,unknown,high,摘要明确填充via-hole，含抑制沉积剂，属孔填充
+JP-2017147441-A,JP,2017-08-24,Method of filling through-holes to reduce voids and other defects,pcb_via,high,通孔直流电镀填充，抑制空洞凹陷
+JP-2017222903-A,JP,2017-12-21,Halogen free or low halogen electrolytic hole filling copper plating bath,pcb_via,high,摘要明确盲孔填铜，含抑制剂、整平剂、加速剂
+JP-2018074020-A,JP,2018-05-10,Method of manufacturing electronic component,tsv,high,摘要提及through-hole、through electrode及电解镀填充
+JP-2018088560-A,JP,2018-06-07,Manufacturing method of wiring substrate,pcb_via,high,通孔填充金属层，抑制空洞，电镀种子层
+JP-2018115391-A,JP,2018-07-26,"Composition for substrate plating, and plating method using the same",pcb_via,high,铜电镀组合物用于via-filling填孔
+JP-2019085644-A,JP,2019-06-06,Copper electroplating compositions and methods of electroplating substrates with copper,other,high,铜电镀组合物含SPS加速剂和EO/PO抑制剂
+JP-2021185271-A,JP,2021-12-09,Acidic aqueous composition for electrolytic copper plating,unknown,low,酸性电镀铜组合物含铜离子及特定化合物，属添加剂化学
+JP-2022037901-A,JP,2022-03-09,Organic additive for electrolytic copper plating for forming high-flatness copper-plated film and electrolytic copper plating solution containing the same,unknown,high,含两种flattening agents提高图案铜膜flatness，属电镀添加剂
+JP-2022095629-A,JP,2022-06-28,Copper electrodeposition in micro electronics,damascene,high,半导体亚微米特征超填充，含胺抑制剂
+JP-2023129317-A,JP,2023-09-14,Method of filling through-holes to reduce voids,unknown,high,铜填充through-holes，脉冲电镀减少voids
+JP-2024159069-A,JP,2024-11-08,Regeneration treatment method for electrolytic copper plating solution and regeneration treatment system for electrolytic copper plating solution,unknown,low,涉及酸性铜电镀液光亮剂/整平剂添加剂及再生处理
+JP-3121346-B2,JP,2000-12-25,,pcb_via,low,酸性铜电镀液含聚烷二醇醚，用于印刷电路导体增强
+JP-3899313-B2,JP,2007-03-28,,pcb_via,high,摘要提及窄钻孔中沉积足够厚度铜层，涉及PCB微孔填充
+JP-4416979-B2,JP,2010-02-17,,other,low,酸性硫酸铜电镀添加剂（羟胺盐），但摘要未提填充
+JP-4898450-B2,JP,2012-03-14,,other,low,leveled/bright铜镀层添加剂，未提填充
+JP-5363523-B2,JP,2013-12-11,,other,low,摘要提及电镀铜添加剂及镀液，但未明确孔/沟槽填充
+KR-100803004-B1,KR,2008-02-14,Method for filling through hole,tsv,high,通孔填充电镀，种子层与电流密度控制
+KR-100832705-B1,KR,2008-05-28,Plating method of via in system-in-package and system of the same,tsv,high,涉及via孔电镀填充，防止voids，种子层润湿
+KR-100865748-B1,KR,2008-10-28,Electrolytic copper plating solutions and method for forming a metal line of semiconductor device using the same,damascene,high,酸性硫酸铜电镀液含DPS、PEG等添加剂，用于半导体金属线填充
+KR-100880521-B1,KR,2009-01-28,Cu electro deposition by using leveler,unknown,low,标题含“Cu electro deposition”和“leveler”
+KR-101134610-B1,KR,2012-04-09,Additive for copper plating and process for producing electronic circuit substrate therewith,unknown,low,标题仅称铜电镀添加剂及电子电路基板，未提酸性硫酸铜或填孔
+KR-101222627-B1,KR,2013-01-16,"Galvanic Process for Filling Through―Holes with Metals, in Particular of Printed Circuit Boards with Copper",pcb_via,high,标题摘要明确PCB通孔铜填充
+KR-101295196-B1,KR,2013-08-12,Leveler compounds,unknown,low,标题为整平剂化合物，属电镀添加剂化学；摘要缺失，无法确认用于酸性硫酸铜
+KR-101360595-B1,KR,2014-02-11,Method and compositions for direct copper plating and filling to form interconnects in the fabrication of semiconductor devices,damascene,high,标题含direct copper plating and filling与interconnects，属半导体互连填充
+KR-101657675-B1,KR,2016-09-22,Organic additive for electrolytic copper plating including two types of leveler and electrolytic copper plating solution including the same,unknown,high,含两类leveler改善图案铜膜均匀平坦
+KR-101693586-B1,KR,2017-01-06,Copper plating method using electrolytic copper plating solution including two types of levelor,unknown,high,含两种leveler改善pattern铜膜均匀性与整平
+KR-101743978-B1,KR,2017-06-07,Polymers containing benzimidazole moieties as levelers,unknown,low,标题称苯并咪唑聚合物用作整平剂
+KR-101750664-B1,KR,2017-07-03,"Additive c capable of changing microvia-filling method by tsv copper plating, and electroplating solution containing same",tsv,high,标题提及TSV铜电镀添加剂及微孔填充
+KR-101750665-B1,KR,2017-07-03,A method for microvia filling by copper electroplating with tsv technology for 3d copper interconnection at high aspect ratio,tsv,high,铜电镀microvia填充，TSV高深宽比3D互连
+KR-101752018-B1,KR,2017-06-28,Composition for metal plating comprising suppressing agent for void free submicron feature filling,damascene,low,标题含suppressing agent用于submicron feature filling，未明示酸性铜
+KR-101776067-B1,KR,2017-09-07,Electrolytic copper plating soution,unknown,low,标题为电解铜电镀液，可能涉及添加剂化学，但摘要为空无法确认填充用途
+KR-101779408-B1,KR,2017-09-18,"Method of electroplating photoresist defined features from copper electroplating baths containing reaction products of imidazole compounds, bisepoxides and halobenzyl compounds",unknown,low,铜电镀液含咪唑、双环氧化物、卤苄反应产物，属添加剂化学
+KR-101805642-B1,KR,2017-12-07,Method of electroplating copper into a via on a substrate from an acid copper electroplating bath,unknown,high,标题含酸铜电镀液向过孔填铜
+KR-101840436-B1,KR,2018-03-20,electrolytic copper solution and copper plating method using the electrolytic copper solution,unknown,low,摘要提及电镀添加剂含光亮剂、整平剂、抑制剂，但未明确填充应用
+KR-102070039-B1,KR,2020-01-29,Method of filling through-holes to reduce voids and other defects,pcb_via,low,标题含through-holes填充与减少空洞，但摘要缺失
+KR-102193485-B1,KR,2020-12-22,Copper plating bath composition,unknown,low,标题仅“Copper plating bath composition”，未明确酸性硫酸铜填充用途
+KR-102215340-B1,KR,2021-02-15,Copper electrolytic plating bath and copper electrolytic plating method,unknown,low,标题仅称铜电解电镀浴及方法，未提填充，属添加剂化学范畴
+KR-102335506-B1,KR,2021-12-06,Through silicon via metallization,tsv,low,标题含Through silicon via，属TSV金属化范畴；摘要为空
+KR-102339866-B1,KR,2021-12-16,Leveler and electroplating compositior plating through glass via substrate,tgv,high,玻璃基板via hole电镀，含leveling agent，抑制dimples/voids
+KR-102364570-B1,KR,2022-02-17,Low copper electroplating solutions for fill and defect control,unknown,low,标题含铜电镀液用于填充与缺陷控制，但摘要缺失无法定位具体填充场景
+KR-102442256-B1,KR,2022-09-08,Method of manufacturing void-free through silicon via electrode,tsv,high,标题含through silicon via电极无空洞制造
+KR-102447478-B1,KR,2022-09-26,Electrolytic copper plating additive for embedded trace substrate process and manufacturing thereof,other,low,铜电镀添加剂含smoothing agent，未提孔填充
+KR-102462472-B1,KR,2022-11-01,Composition for bright copper sulfate electroplating solution,other,high,染料型光亮硫酸铜电镀液，涉及整平与光亮添加剂
+KR-102509652-B1,KR,2023-03-13,Pretreatment of nickel and cobalt liners for electrodeposition of copper into through silicon vias,tsv,high,标题含copper into through silicon vias，属TSV铜填充
+KR-102527712-B1,KR,2023-05-03,Leveler for plating comprising Choline compounds and copper plating method using the same,unknown,low,(JSON截断，靠正则兜底)
+KR-102995060-B1,KR,2026-07-23,Composition for plating copper and method of forming conductors including copper using the same,unknown,low,仅标题提及铜电镀组合物与导体形成，摘要为空
+KR-20000053278-A,KR,2000-08-25,Process for the electrolytic deposition of copper layers,pcb_via,low,涉及印刷电路板铜电沉积及添加剂，但未明确孔填充
+KR-20010015297-A,KR,2001-02-26,Electrochemical deposition for high aspect ratio structures using electrical pulse modulation,other,low,摘要提金属填充高深宽比结构，但未明确酸性硫酸铜
+KR-20010074808-A,KR,2001-08-09,Wafer plating method and apparatus,damascene,high,摘要提及填充晶圆互连细凹槽，属大马士革填充
+KR-20010074915-A,KR,2001-08-09,Method for plating substrate and apparatus,damascene,high,摘要明确涉及铜大马士革布线，用酸性硫酸铜电镀填充细槽和孔
+KR-20010078217-A,KR,2001-08-20,Method of plating for filling via holes,pcb_via,high,铜电镀填充via孔，涉及plating promoter
+KR-20010089210-A,KR,2001-09-29,Method for electrochemical deposition of metal using modulated waveforms,damascene,high,高深宽比沟槽/通孔无空洞填充，电化学沉积金属
+KR-20010092658-A,KR,2001-10-26,Electrolytic coating method for circuited board and electrolytic coating apparatus for the same,pcb_via,high,印刷板via孔填充，铜镀液加Fe离子
+KR-20010092786-A,KR,2001-10-26,Method for galvanically forming conductor structures of high-purity copper in the production of integrated circuits,damascene,low,标题为IC高纯铜导体结构电镀成形，疑属大马士革
+KR-20020024890-A,KR,2002-04-03,Electrolyte for copper plating comprising polyvinylpyrrolidone and electroplating method for copper wiring of semiconductor devices using the same,damascene,high,摘要称填充via hole/trench，含PEG/PVP等添加剂
+KR-20020029630-A,KR,2002-04-19,Seed repair and electroplating bath,unknown,high,支化抑制剂、孔壁电解铜沉积
+KR-20020029933-A,KR,2002-04-20,Galvanizing solution for the galvanic deposition of copper,unknown,high,半导体铜电镀液中添加羟胺盐
+KR-20020050183-A,KR,2002-06-26,Electrolytic copper plating solution and method for controlling the same,unknown,high,含硫化合物用于filled vias无空洞填充
+KR-20030035684-A,KR,2003-05-09,Copper electroplating solution,unknown,high,酸性硫酸铜液含聚醚与氯离子抑制剂配方
+KR-20030094098-A,KR,2003-12-11,Leveler compounds,unknown,low,标题Leveler compounds为整平剂化合物
+KR-20030095005-A,KR,2003-12-18,Fabricating Method of Matal Film for Semiconductor Interconnection,damascene,low,半导体细图形沟槽内铜电解镀并平坦化，属大马士革填充
+KR-20040045328-A,KR,2004-06-01,Electroplating bath,pcb_via,high,酸性铜电镀浴含抑制剂，填充亚微米孔用于印刷线路板
+KR-20040045390-A,KR,2004-06-01,Method of copper-plating small-diameter holes,pcb_via,low,标题含copper-plating small-diameter holes，摘要缺失
+KR-20040047723-A,KR,2004-06-05,Method for electrolytic copper plating,unknown,low,酸性硫酸铜电镀液含-X-S-Y-添加剂，但摘要未提填充
+KR-20050095000-A,KR,2005-09-29,Composition for acidic copper plating additive producing no slime,unknown,low,标题为酸性铜电镀添加剂组合物，属添加剂配方，但无摘要难定填充用途
+KR-20060010026-A,KR,2006-02-02,Acid copper electroplating additives for via-hole filling and a method of doing,pcb_via,high,标题含acid copper electroplating additives与via-hole filling
+KR-20060053908-A,KR,2006-05-22,Leveler compounds,unknown,low,仅标题Leveler compounds，未提铜填充
+KR-20060067455-A,KR,2006-06-20,Superconformal cu electro-deposition by using new additive,unknown,low,标题含superconformal Cu及new additive
+KR-20070012525-A,KR,2007-01-25,Methods and apparatuses for monitoring organic additives in electrochemical deposition solutions,unknown,low,摘要提及ECD溶液抑制剂/加速剂/整平剂浓度分析，属添加剂化学
+KR-20070025643-A,KR,2007-03-08,Acid copper electroplating composition and process for plating through holes in printed circuit boards,pcb_via,high,酸性铜电镀组合物用于印刷电路板通孔，含半胱氨酸衍生物添加剂
+KR-20070037349-A,KR,2007-04-04,Leveler compounds,unknown,low,标题指整平剂化合物，属于添加剂化学；摘要为空，无法确认用于铜填充
+KR-20070053304-A,KR,2007-05-23,"Galvanic process for filling through-holes with metals, in particular of printed circuit boards with copper",pcb_via,high,铜填充印刷电路板通孔，属PCB孔填充
+KR-20070067813-A,KR,2007-06-29,New leveler for leveling and cu electro deposition by using the same,unknown,high,含quaternary ammonium bromide leveler，用于trench超共形沉积
+KR-20080101288-A,KR,2008-11-21,Method of fabricating semiconductor devices and apparatus for executing the same,damascene,low,摘要称电镀填充trench和via hole铜层，属沟槽/孔填充
+KR-20090016420-A,KR,2009-02-13,A copper plating bath formulation,unknown,low,铜电镀液含氯/溴离子配方，但摘要未提孔填充
+KR-20100055446-A,KR,2010-05-26,Copper metallization of through silicon via,tsv,high,TSV金属化，电解铜沉积组合物含氯离子
+KR-20100135736-A,KR,2010-12-27,"Aqueous, acid bath and method for the electrolytic deposition of copper",unknown,low,标题为酸性铜电镀液及沉积铜方法，未提填充用途
+KR-20110030299-A,KR,2011-03-23,Electrolytic copper plating bath and method for electroplating using the electrolytic copper plating bath,pcb_via,high,硫酸铜镀液含整平剂，用于via holes填补
+KR-20110041417-A,KR,2011-04-21,Copper electrolytic plating bath and copper electrolytic plating method,unknown,high,含硫有机添加剂与含氮化合物，属酸性硫酸铜添加剂化学
+KR-20110071093-A,KR,2011-06-28,Method for substantially uniform copper deposition onto semiconductor wafer,damascene,low,标题仅提铜均匀沉积于半导体晶圆，疑似大马士革
+KR-20110127617-A,KR,2011-11-25,Through silicon via filling using an electrolyte with a dual state inhibitor,tsv,high,标题为TSV填充，摘要提及电镀液含dual state inhibitor抑制金属沉积
+KR-20120005023-A,KR,2012-01-13,Composition for metal plating comprising suppressing agent for void free submicron feature filling,damascene,low,标题含金属镀抑制剂的亚微米无空洞填充，属添加剂化学
+KR-20120049237-A,KR,2012-05-16,Composition for metal plating comprising suppressing agent for void free submicron feature filling,damascene,low,标题含金属镀抑制剂的亚微米无空洞填充，属添加剂化学
+KR-20120095225-A,KR,2012-08-28,Copper electroplating solution and method of copper electroplating using the same,tsv,high,摘要提及TSV plugs及防止seam或void
+KR-20130021344-A,KR,2013-03-05,Plating bath and method,pcb_via,high,摘要提及through-hole和blind hole填铜，含整平剂加速剂
+KR-20130075710-A,KR,2013-07-05,Copper electroplating solution and method of copper electroplating,other,high,铜电镀液含硫化合物，涉及via charging性能
+KR-20140038484-A,KR,2014-03-28,Composition for metal electroplating comprising an additive for bottom-up filling of through silicon vias and interconnect features,tsv,high,标题含through silicon vias及bottom-up filling
+KR-20140044280-A,KR,2014-04-14,Electrolytic copper plating liquid and the electrolytic copper plating method,pcb_via,high,摘要提及via filling ability及添加剂结构-X-S-Y-
+KR-20140098023-A,KR,2014-08-07,Low copper electroplating solutions for fill and defect control,damascene,high,摘要提及damascene features及低铜电解液填充
+KR-20140106426-A,KR,2014-09-03,Electroplating bath,unknown,low,铜电镀浴用于“charging an aperture”填充
+KR-20140110962-A,KR,2014-09-17,Method for combined through-hole plating and via filling,pcb_via,low,标题含through-hole plating与via filling，摘要为空
+KR-20140120878-A,KR,2014-10-14,Method for producing conductive material structure and plating apparatus and plating method,tsv,high,摘要提及穿透电极凹部电镀填充，属TSV填充
+KR-20140146015-A,KR,2014-12-24,Tsv bath evaluation using field versus feature contrast,tsv,high,摘要明确TSV填充，评估bath能否成功fill feature
+KR-20150011466-A,KR,2015-02-02,Copper Clad Laminate of Fill plating and Plating Method,pcb_via,high,CCL激光微孔采用fill plating填充
+KR-20150039731-A,KR,2015-04-13,A copper plating process,other,low,摘要提及均匀平坦镀层与溴化物预处理，但未明确孔/沟槽填充
+KR-20150058038-A,KR,2015-05-28,Alkaline Pretreatment for Electroplating,tsv,high,涉及TSV，酸性铜电镀填充凹槽
+KR-20150119817-A,KR,2015-10-26,"Reaction products of heterocyclic nitrogen compounds, polyepoxides and polyhalogens",unknown,high,摘要称其为铜电镀浴整平剂，属添加剂化学
+KR-20150119987-A,KR,2015-10-27,Cu plating solution for filling through silicon via and method for filling through silicon via using the same,tsv,high,摘要明确TSV填充，含加速剂/抑制剂/整平剂
+KR-20150132464-A,KR,2015-11-25,Electrochemical deposition processes for semiconductor wafers,damascene,low,标题为半导体晶圆电化学沉积，摘要缺失，无法确认铜填充
+KR-20160002370-A,KR,2016-01-07,Plating method,unknown,high,酸性铜电镀液含加速剂/整平剂/抑制剂，填充via
+KR-20160043515-A,KR,2016-04-21,Filling through-holes,pcb_via,high,铜电镀填充印刷电路板通孔，抑制凹陷和空洞
+KR-20160076536-A,KR,2016-06-30,Polymers containing benzimidazole moieties as levelers,unknown,low,标题提及苯并咪唑聚合物作整平剂，属电镀添加剂化学，摘要缺失
+KR-20160105808-A,KR,2016-09-07,Copper electrodeposition bath containing an elecrochemically inert cation,unknown,low,标题为铜电镀浴惰性阳离子添加剂，未提及填充用途
+KR-20160132140-A,KR,2016-11-17,Method and apparatus for filling interconnect structures,damascene,high,铜层电镀并实现无空洞bottom-up填充
+KR-20160147133-A,KR,2016-12-22,Leveler for defect free filling trough silicon via and filling method,tsv,high,摘要提及through silicon via填充用flattening agent
+KR-20170017739-A,KR,2017-02-15,"Method of electroplating photoresist defined features from copper electroplating baths containing reaction products of imidazole compounds, bisepoxides and halobenzyl compounds",other,high,铜电镀液含咪唑反应产物，用于光刻胶限定特征
+KR-20170131419-A,KR,2017-11-29,Plating solution using sulfonium salt,unknown,low,标题含sulfonium salt电镀液，属酸性铜添加剂整平剂化学，摘要缺失
+KR-20180014375-A,KR,2018-02-08,Leveler for plating comprising bis-ammonium and diamine compounds and copper plating method using the same,unknown,high,摘要涉及铜电镀整平剂及bis-ammonium、diamine化合物
+KR-20180014377-A,KR,2018-02-08,Leveler for plating comprising Choline compounds and copper plating method using the same,unknown,high,铜电镀整平剂含choline基团，属添加剂化学
+KR-20180040444-A,KR,2018-04-20,Method for forming via contact,pcb_via,low,铝基板通孔电解镀填充，非酸性硫酸铜明确
+KR-20190120132-A,KR,2019-10-23,Copper electrolytic plating bath and copper electrolytic plating method,unknown,high,酸性硫酸铜镀液含有机添加剂及含氮聚合物，属添加剂化学
+KR-20200052537-A,KR,2020-05-15,The electrolyte solution containing bromide ion for copper electrodeposition and copper electrodeposition method using the same,tsv,high,含溴离子和加速剂，可无缺陷填充TSVs和microvias
+KR-20210110787-A,KR,2021-09-09,Tsv bath evaluation using field versus feature contrast,tsv,high,摘要明确涉及TSV填充及电镀液评估
+KR-20220063535-A,KR,2022-05-17,COMPOSITION FOR PLATING COPPER AND METHOD OF plating COPPER and substrate formed BY USING THE SAME,unknown,high,铜电镀组合物含leveler，用于vias填充且无voids
+KR-20220069687-A,KR,2022-05-27,Electrolytic copper plating solution and charging method of silicon through-electrode using same,tsv,high,酸性铜电镀液含整平剂，用于硅通孔填充
+KR-20220099505-A,KR,2022-07-13,Improving photoresist resolution capabilities by copper electroplating anisotropically,other,high,含整平剂、抑制剂及硫促进剂用于各向异性铜电镀填充
+KR-20220107756-A,KR,2022-08-02,The electrolytic copper plating chemical using organic additive both as a brightener and as a leveler,unknown,high,有机添加剂兼具brightening agent和leveling agent，属铜电镀添加剂化学
+KR-20230112884-A,KR,2023-07-28,Composition for plating copper and method of forming conductors including copper using the same,unknown,high,含整平剂酸性铜电镀添加剂化学
+KR-20240070425-A,KR,2024-05-21,Plating additive for pattern formation and via hole filling,pcb_via,low,plating additive用于via hole filling和pattern formation
+KR-20240114451-A,KR,2024-07-24,Manufacturing method of printed circuit board,pcb_via,high,PCB孔电镀，脉冲电流参数用于填充
+KR-20250172364-A,KR,2025-12-09,"Ammonium salt compound, additive for electrolytic copper plating, electrolytic copper plating solution composition and electrolytic copper plating method",unknown,low,标题含电解铜电镀添加剂，但无摘要，未见填充或酸性硫酸铜表述
+KR-20260005390-A,KR,2026-01-09,Copper electrodeposition sequence for cobalt lined features,damascene,low,标题含cobalt lined features的铜电沉积，疑似沟槽填充；摘要为空
+TW-200304508-A,TW,2003-10-01,Methods and devices for electrochemical metallization of hole walls and structures,pcb_via,high,涉及电路板孔/盲孔电镀填充，两步电解法选择性金属化孔壁
+TW-200305661-A,TW,2003-11-01,Electroplating method,pcb_via,high,摘要提及filling of vias，正向反向电流及休息时间
+TW-200402097-A,TW,2004-02-01,Method for producing metal film,damascene,high,铜镀膜添加剂实现bottom up fill/over fill，涉及wiring trench
+TW-200402111-A,TW,2004-02-01,Method of forming a copper wiring in a semiconductor device,damascene,high,摘要载明damascene patterns及铜电镀填充
+TW-200402483-A,TW,2004-02-16,Cu ECP planarization by insertion of polymer treatment step between gap fill and bulk fill steps,unknown,high,Cu ECP gap fill与suppressors，涉及特征填充
+TW-200420757-A,TW,2004-10-16,Method for electrolytic copper plating,unknown,low,酸性硫酸铜电镀液添加剂含-X-S-Y-结构，属添加剂化学
+TW-200421546-A,TW,2004-10-16,Defect-free thin and planar film processing,damascene,high,摘要提及电化学沉积填充窄/大特征形成铜互连，属大马士革填充
+TW-200424362-A,TW,2004-11-16,Electroplating bath,pcb_via,high,铜电镀液含抑制剂填充亚微米孔，用于印刷电路板
+TW-200508425-A,TW,2005-03-01,Method of manufacturing electronic device,damascene,low,摘要提及凹部填充、加速剂及电解镀，但未明确酸性硫酸铜
+TW-200530435-A,TW,2005-09-16,Chemical structure and compositions of ecp additives to reduce pit defects,unknown,high,摘要涉及电镀液suppressor additive及gap fill能力，属填充添加剂化学
+TW-200536965-A,TW,2005-11-16,Copper plating of semiconductor devices using intermediate immersion step,damascene,high,铜电镀填充vias和trenches，改善孔洞填充
+TW-200607003-A,TW,2006-02-16,Metal interconnect features with a doping gradient and method for fabricating the same,damascene,high,摘要提及damascene openings及ECD填充金属
+TW-200619432-A,TW,2006-06-16,Electro chemical plating addictives for improving stress and leveling effect,unknown,low,电镀添加剂改善应力与整平，属添加剂化学
+TW-200623995-A,TW,2006-07-01,"Galvanic process for filling through-holes with metals, in particular of printed circuit boards with copper",pcb_via,low,摘要称铜填充印刷电路板通孔
+TW-200634929-A,TW,2006-10-01,Methods for electrochemical deposition (ECD) and for fabrication integrated circuit devices on a semiconductor substrate with damascene structures and defect-free ECD metal layer on the semiconductor wafer,damascene,high,标题含damascene structures，摘要描述电化学沉积填充结构
+TW-200643226-A,TW,2006-12-16,Plating of a thin metal seed layer,damascene,low,摘要提及gap filling of features，但未明确酸性硫酸铜
+TW-200741870-A,TW,2007-11-01,Method and compositions for direct copper plating and filling to form interconnects in the fabrication of semiconductor devices,damascene,high,摘要提及铜电镀填充形成互连，属大马士革填充
+TW-200802610-A,TW,2008-01-01,Copper electrodeposition in microelectronics,damascene,high,亚微米互连特征，bottom-up superfill，含polyether抑制剂
+TW-200811998-A,TW,2008-03-01,Method for making copper circuit wiring and electrolytic solution for copper plating,damascene,high,摘要提及在细孔或沟槽中埋铜，用于布线连接孔/沟槽
+TW-200827489-A,TW,2008-07-01,"Method of preparing electrolytic copper solution acidified with sulfuric acid, sulfuric-acid-acidified electrolytic copper solution prepared by the preparation method, and electrodeposited copper film",other,high,摘要涉及酸性硫酸铜电镀液及添加剂双(3-磺丙基)二硫化物，属添加剂化学
+TW-200846506-A,TW,2008-12-01,Copper electroplating bath,pcb_via,high,用于填充non-through holes，含brightener、carrier、leveller添加剂
+TW-200907113-A,TW,2009-02-16,Codeposition of copper nanoparticles in through silicon via filling,tsv,high,涉及TSV填充的电解铜镀液及纳米颗粒涂层
+TW-201035389-A,TW,2010-10-01,Electrodeposition of copper in microelectronics with dipyridyl-based levelers,tsv,high,摘要提及via填充、铜电镀及dipyridyl整平剂
+TW-201040322-A,TW,2010-11-16,Composition for metal plating comprising suppressing agent for void free submicron feature filling,damascene,high,金属电镀组合物含抑制剂用于无空洞亚微米填充
+TW-201042096-A,TW,2010-12-01,Composition for metal plating comprising suppressing agent for void free submicron feature filling,unknown,low,(JSON截断，靠正则兜底)
+TW-201109481-A,TW,2011-03-16,Apparatus for wetting pretreatment for enhanced damascene metal filling,damascene,high,标题含damascene metal filling，摘要提pre-wetting及improve filling rates
+TW-201111558-A,TW,2011-04-01,Composition for metal plating comprising suppressing agent for void free submicron feature filling,damascene,high,摘要提及无空洞亚微米特征填充的抑制剂
+TW-201127999-A,TW,2011-08-16,Copper electroplating composition,unknown,high,含抑制剂/加速剂/整平剂，用于微沟槽或通孔金属化
+TW-201131023-A,TW,2011-09-16,Copper electrolytic plating bath and copper electrolytic plating method,unknown,high,铜电解电镀浴含氮有机化合物有机添加剂
+TW-201136891-A,TW,2011-11-01,Novel compound and use thereof,tsv,high,铜电镀添加剂使高深宽比via holes可填充
+TW-201136896-A,TW,2011-11-01,Plating bath and method,unknown,high,含苯并咪唑环氧化物反应产物整平剂的铜镀液
+TW-201139750-A,TW,2011-11-16,Composition for metal electroplating comprising leveling agent,unknown,low,金属电镀组合物含整平剂，但摘要未明确酸性硫酸铜或孔填充
+TW-201139760-A,TW,2011-11-16,Plating method and plating apparatus,damascene,high,填充interconnect recesses，涉及accelerator/suppressor
+TW-201209230-A,TW,2012-03-01,Copper filling of through-silicon vias,tsv,high,电解铜沉积组合物用于TSV自下而上填充
+TW-201218277-A,TW,2012-05-01,By-product mitigation in through-silicon-via plating,tsv,high,标题为through-silicon-via plating，摘要含accelerator和suppressor
+TW-201221703-A,TW,2012-06-01,Electrolytic copper plating bath and electrolytic copper plating method used for semiconductor,damascene,high,半导体沟槽/腔体嵌入，含光亮剂和抑制剂
+TW-201229328-A,TW,2012-07-16,Electroplating method,pcb_via,high,摘要提及via holes填充电镀，属孔填充
+TW-201245504-A,TW,2012-11-16,Method and apparatus for filling interconnect structures,damascene,high,摘要称铜电镀实现feature的void-free bottom-up fill
+TW-201247946-A,TW,2012-12-01,Electroplating method,pcb_via,high,摘要提及硫酸铜电镀液填充通孔(via holes)
+TW-201248780-A,TW,2012-12-01,Method and apparatus for filling interconnect structures,damascene,high,铜层plated并annealed，实现void-free bottom-up fill
+TW-201303088-A,TW,2013-01-16,Aqueous acidic bath for electrolytic deposition of copper,pcb_via,high,整平剂为钌化合物，用于填充盲微孔、通孔
+TW-201303089-A,TW,2013-01-16,包含用於由下而上填充矽穿孔及內連線特徵之添加劑之金屬電鍍用組合物,tsv,high,标题明确提及矽穿孔及內連線特徵填充，摘要含聚胺基醯胺添加剂
+TW-201313965-A,TW,2013-04-01,銅電鍍方法,pcb_via,high,铜电镀整平剂添加剂，填充凹形结构，用于PCB/IC基板
+TW-201321558-A,TW,2013-06-01,Plating bath and method,damascene,high,铜电镀液含整平剂，沉积基本平坦铜层
+TW-201425656-A,TW,2014-07-01,Electrolytic copper plating liquid and the electrolytic copper plating method,pcb_via,high,摘要提及via filling ability和filled via，属酸性铜电镀添加剂
+TW-201441432-A,TW,2014-11-01,電鍍方法,damascene,high,摘要提及鑲嵌、介層孔、電鍍抑制劑/促進劑
+TW-201510293-A,TW,2015-03-16,Tsv bath evaluation using field versus feature contrast,tsv,high,涉及through-silicon-via填充浴评估
+TW-201525200-A,TW,2015-07-01,Copper electroplating method,pcb_via,high,含leveler additive并填充blind micro vias/trenches
+TW-201527607-A,TW,2015-07-16,電鍍用鹼前處理,tsv,high,摘要提及TSV及酸性電鍍液沉積銅填充凹陷特徵部
+TW-201529905-A,TW,2015-08-01,鍍覆方法及鍍覆裝置,pcb_via,high,通孔内填充金属，添加剂浓度控制
+TW-201531465-A,TW,2015-08-16,Additives for electroplating baths,pcb_via,high,摘要提及铜电镀添加剂填充通孔和过孔
+TW-201612364-A,TW,2016-04-01,Plating method,pcb_via,high,铜电镀液填充通孔，无空洞无表面缺陷
+TW-201618630-A,TW,2016-05-16,Filling through-holes,pcb_via,high,摘要称铜电镀填充PCB通孔，减少凹陷和空洞
+TW-201623359-A,TW,2016-07-01,Sulfonamide based polymers for copper electroplating,unknown,high,摘要称用作铜电镀浴整平剂(levelers)，属添加剂化学
+TW-201623360-A,TW,2016-07-01,Amino sulfonic acid based polymers for copper electroplating,unknown,high,摘要称用作铜电镀浴整平剂
+TW-201638395-A,TW,2016-11-01,Acid copper electroplating bath and method for electroplating low internal stress and good ductility copper deposits,unknown,high,含accelerators及支化聚烷撑亚胺添加剂化学
+TW-201715089-A,TW,2017-05-01,自酸性銅電鍍浴液向基板上之通孔中電鍍銅之方法,pcb_via,high,酸性铜电镀浴填充通孔，含嵌段共聚物添加剂
+TW-201716636-A,TW,2017-05-16,含有胺與醌之反應產物的化合物的銅電鍍浴,unknown,high,聚合物可為銅電鍍浴之添加劑，充當調平劑
+TW-201716638-A,TW,2017-05-16,"Copper electroplating baths containing compounds of reaction products of amines, polyacrylamides and sultones",unknown,high,反应产物作levelers，提高throwing power
+TW-201718947-A,TW,2017-06-01,Copper plating bath composition and method for deposition of copper,pcb_via,high,摘要提及印刷电路板铜沉积及填充凹陷结构
+TW-201728786-A,TW,2017-08-16,酸性銅電鍍液、酸性銅電鍍物及半導體裝置之製造方法,unknown,high,酸性銅電鍍液含陽離子性聚合物及含硫原子添加劑配方
+TW-201739956-A,TW,2017-11-16,Method of filling through-holes to reduce voids and other defects,pcb_via,high,摘要提及电镀铜填充through-holes，属孔填充
+TW-201742523-A,TW,2017-12-01,Method of filling through-holes to reduce voids and other defects,unknown,low,(JSON截断，靠正则兜底)
+TW-201800618-A,TW,2018-01-01,自含有吡唑化合物及雙環氧化物的反應產物的銅電鍍浴液電鍍光致抗蝕劑限定的特徵之方法,other,high,含吡唑化合物与双环氧化物反应产物的铜电镀浴液，用于光刻胶限定特征
+TW-201802297-A,TW,2018-01-16,使用於在製造微電子品之銅沈積中的調平組成物,other,high,涉及铜电沉积及调平组成物、抑制剂，属添加剂化学
+TW-201821648-A,TW,2018-06-16,在微電子件中的銅的電沉積,damascene,high,銅電解沉積超填次微米特徵，含抑制劑添加劑
+TW-201826895-A,TW,2018-07-16,Method of manufacturing wiring board,damascene,high,摘要提及在绝缘层沟中电镀充填金属形成配线层，属大马士革填充
+TW-201833390-A,TW,2018-09-16,用於高縱橫比模式之銅電沉積溶液及方法,damascene,high,铜电沉积溶液填充空腔，无空洞，用于互连
+TW-201910565-A,TW,2019-03-16,電解鍍銅用陽極及使用其之電解鍍銅裝置,pcb_via,high,摘要提及via-filling properties及酸性电解铜镀液含二硫化物
+TW-201915220-A,TW,2019-04-16,Method for preparing electroplating copper layer with preferred growth orientation,other,high,摘要含润湿剂、光亮剂、非染料整平剂配方
+TW-201937003-A,TW,2019-09-16,"Leveler for plating comprising bis-aryl ammonium, copper plating solution comprising thereof and copper plating method using the same",unknown,high,摘要涉及鍍銅用整平劑及鍍銅方法，屬添加劑化學
+TW-201943896-A,TW,2019-11-16,Copper electrofill on non-copper liner layers,unknown,high,非銅襯墊層上銅由下往上填充，含硫酸、溴離子及有機添加劑
+TW-202003926-A,TW,2020-01-16,High flat copper electroplating method and copper electroplating product,other,low,含整平剂/抑制剂/加速剂铜电镀配方，但未明确孔填充
+TW-202012709-A,TW,2020-04-01,Bottom-up fill in damascene features,damascene,high,damascene features铜bottom-up fill填充
+TW-202037765-A,TW,2020-10-16,System and method of electrochemical plating and forming semiocnductor structure,damascene,low,ECP防止金属化层导电线孔隙，涉及填充
+TW-202117087-A,TW,2021-05-01,用於銅凸塊電沉積之包含調平劑之組成物,other,high,铜凸块电沉积含调平剂添加剂，属铜电镀添加剂化学
+TW-202118906-A,TW,2021-05-16,填充印刷電路板及其他基材中之通孔的單步驟電解方法,pcb_via,high,PCB通孔填充，酸性銅鍍液含增亮劑、調平劑
+TW-202229585-A,TW,2022-08-01,電鍍奈米雙晶及非奈米雙晶銅特徵部,other,high,摘要提及电镀铜填充凹槽(via/RDL)，属铜互连填充
+TW-202229650-A,TW,2022-08-01,酸性銅電鍍溶液,pcb_via,high,用于PCB通孔/微孔填充，含光亮剂整平剂
+TW-202231932-A,TW,2022-08-16,藉由各向異性銅電鍍改善光阻劑分辨能力,other,high,铜电镀组成物含选择性抑制剂和整平剂，用于特征填充
+TW-202314054-A,TW,2023-04-01,用於電沉積奈米雙晶銅的組成物及方法,other,high,銅電解質含整平劑及加速劑，屬添加劑化學
+TW-202331009-A,TW,2023-08-01,Composition for plating copper and method of forming conductors including copper using the same,unknown,high,镀铜组合物含流平剂，属添加剂化学
+TW-202340541-A,TW,2023-10-16,酸性電解鍍銅液、預成形層之形成方法、接合用薄片之製造方法、接合用基板之製造方法及接合體之製造方法,unknown,high,酸性镀铜液含唑化合物作为铜离子电沉积抑制剂
+TW-202403116-A,TW,2024-01-16,Electrolyte comprising an accelerator agent for bottom-up copper electroplating,damascene,high,摘要含bottom-up effect填充cavities制铜互连
+TW-202405054-A,TW,2024-02-01,整平劑與填充通孔的電鍍組合物,pcb_via,high,整平劑填充印刷電路板通孔
+TW-202507088-A,TW,2025-02-16,Quantitation of unstable reaction product or breakdown product without usage of standard chemical,other,high,摘要提及酸铜镀液SPS分解产物定量
+TW-202511540-A,TW,2025-03-16,Compositions for the electrodeposition of nanotwinned copper,other,high,酸性硫酸铜含抑制剂/加速剂/整平剂，摘要称superfill铜于微电子基板features
+TW-202513897-A,TW,2025-04-01,Composition for copper electroplating on a metal seed,unknown,low,酸性銅電鍍添加劑，含胺添加劑，未提填充
+TW-202536243-A,TW,2025-09-16,Methods for processing silica-containing substrate for filling vias with metal,tsv,high,含矽石基板導孔電鍍金屬填充，雙面脈波電流，屬TSV填充
+TW-202546943-A,TW,2025-12-01,酸性電解銅鍍敷溶液,unknown,low,含唑類化合物與羧酸，屬酸性銅鍍液添加劑化學
+TW-202609119-A,TW,2026-03-01,用於金屬特徵部的無光阻形成的電流體動力噴射列印及電鍍,other,low,摘要提及电镀添加剂如accelerator或inhibitor，但未明确酸性硫酸铜或孔填充
+TW-202624556-A,TW,2026-06-16,金屬電鍍組合物,unknown,high,含加速剂抑制剂整平剂，铜填充无空洞
+TW-432127-B,TW,2001-05-01,Alkoxylated dimercaptans as copper additives,unknown,low,摘要涉及酸性硫酸铜电镀添加剂（烷氧基二硫醇），但未明确孔/沟槽填充应用
+TW-492078-B,TW,2002-06-21,Method and apparatus to overcome anomalies in copper seed layers and to tune for feature size and aspect ratio,unknown,high,摘要提到“high aspect ratio structure”“fill the feature”，铜种子层电沉积填充相关
+TW-507506-B,TW,2002-10-21,Method for filling through hole,unknown,high,酸性铜镀液含PEG及整平剂，填充盲孔
+TW-518691-B,TW,2003-01-21,Process window for electrochemical deposition of high aspect ratio structures,unknown,low,高深宽比孔无空洞填充，含抑制剂/加速剂
+TW-521338-B,TW,2003-02-21,Process to minimize and/or eliminate conductive material coating over the top surface of a patterned substrate and layer structure made thereby,damascene,high,图案化衬底电镀填充特征，去除场区，属大马士革
+TW-529090-B,TW,2003-04-21,Back-end metallisation process,damascene,high,后端金属化凹槽填铜，涉及镀基底与改性剂修复
+TW-561808-B,TW,2003-11-11,Method of copper plating small hole,unknown,high,硫酸铜镀液小孔电镀，含硫化合物和表面活性剂
+TW-562878-B,TW,2003-11-21,"Copper-plating liquid, plating method and plating apparatus",damascene,high,摘要提及高深宽比细凹槽填铜，属大马士革填充
+TW-I228156-B,TW,2005-02-21,"Copper-plating bath, method for electroplating substrate by using the same, and additives for the bath",pcb_via,low,铜电镀浴添加剂，用于盲孔/通孔填充
+TW-I235630-B,TW,2005-07-01,Printed circuit boards and the methods of their production,pcb_via,high,铜电镀PCB通孔，含via-hole filling及添加剂盐
+TW-I241639-B,TW,2005-10-11,Plating method and apparatus for controlling deposition on predetermined portions of a workpiece,damascene,low,摘要提及cavity表面与top表面添加剂差异，用于半导体结构填充
+TW-I245816-B,TW,2005-12-21,Electrolytic copper plating solutions,pcb_via,high,含提高的brightener浓度，用于高深宽比微孔
+TW-I255873-B,TW,2006-06-01,Methods for forming copper interconnect structures by co-plating of noble metals and structures formed thereby,damascene,high,摘要提及在介质层开口中电镀铜-贵金属合金形成互连
+TW-I314592-B,TW,2009-09-11,Copper plating of semiconductor devices using intermediate immersion step,damascene,low,标题含半导体器件铜电镀，摘要缺失，倾向大马士革填充
+TW-I341554-B,TW,2011-05-01,Copper metallization of through silicon via,tsv,low,标题含'through silicon via'，铜金属化
+TW-I380982-B,TW,2013-01-01,Acidic bath for electrolytically depositing a copper deposit containing halogenated or pseudohalogenated monomeric phenazinium compounds,other,high,含phenazinium化合物，酸性铜电镀光亮整平添加剂
+TW-I474436-B,TW,2015-02-21,直通矽穿孔之填充製程,tsv,high,标题明确为直通矽穿孔(TSV)填充制程
+TW-I487813-B,TW,2015-06-11,包含供無空隙次微米結構特徵填充之抑制劑的金屬電鍍用組合物,damascene,low,标题提及无空隙次微米结构特征填充及抑制剂，属添加剂化学
+TW-I507570-B,TW,2015-11-11,使用以聯吡啶爲主之平整劑在微電子裝置中進行電沉積銅之方法,unknown,high,标题含電沉積銅及聯吡啶平整劑，屬添加劑化學
+TW-I512149-B,TW,2015-12-11,Electrolytic copper plating solution and method of electrolytic copper plating,unknown,low,摘要缺失，仅标题提及硫酸铜电镀液，无法确认填孔用途
+TW-I513863-B,TW,2015-12-21,銅電鍍組合物及使用此組合物填充半導體基板中之凹洞之方法,damascene,low,标题含銅電鍍組合物及填充半導體基板凹洞，摘要缺失
+TW-I515341-B,TW,2016-01-01,包含供無空隙次微米結構特徵填充之抑制劑的金屬電鍍用組合物,damascene,low,标题提及无空隙次微米结构填充抑制剂，属填充添加剂
+TW-I573900-B,TW,2017-03-11,包含用於由下而上填充矽穿孔及內連線特徵之添加劑之金屬電鍍用組合物,tsv,high,标题含「由下而上填充矽穿孔」及添加劑
+TW-I583279-B,TW,2017-05-11,組合的通孔鍍覆和孔填充的方法,pcb_via,low,标题含「通孔鍍覆和孔填充」
+TW-I600804-B,TW,2017-10-01,自含有咪唑化合物、雙環氧化物及鹵基苄基化合物的反應產物的銅電鍍浴電鍍光致抗蝕劑限定的特徵之方法,unknown,low,标题含铜电镀浴咪唑/雙環氧化物反應產物添加劑，摘要空白
+TW-I608130-B,TW,2017-12-11,Copper Plating Additives and Copper Plating Baths,unknown,low,标题为铜电镀添加剂及镀液，属添加剂化学，但无摘要细节
+TW-I616561-B,TW,2018-03-01,含有胺、聚丙烯醯胺及雙環氧化物之反應產物的銅電鍍浴,unknown,high,銅電鍍浴含反應產物，充當調平劑
+TW-I619171-B,TW,2018-03-21,障壁層,damascene,high,積體電路溝或通孔中沉積銅，涉及障壁/晶種層
+TW-I630856-B,TW,2018-07-21,配線用基板之製造方法,pcb_via,high,绝缘基板贯通孔内电镀形成金属层，属PCB微孔填充
+TW-I631107-B,TW,2018-08-01,Additives for electroplating baths,pcb_via,high,摘要提及填充穿孔及通孔，用于PCB及半导体镀铜
+TW-I654186-B,TW,2019-03-21,二胺與單胺及雙酸酐之反應產物的反應產物作爲電鍍浴用添加劑,other,low,摘要提及通孔及通道填充，但未明确酸性硫酸铜
+TW-I656246-B,TW,2019-04-11,電鍍用鹼前處理,tsv,high,摘要提及TSV、酸性電鍍溶液沉積銅填充凹陷特徵部
+TW-I666347-B,TW,2019-07-21,Plating method,unknown,high,基板有凹部，含添加劑硫酸銅鍍覆液
+TW-I673394-B,TW,2019-10-01,Copper electrodeposition in microelectronics,damascene,high,半導體超填次微米特徵，含抑制劑與PO/EO嵌段共聚物
+TW-I692555-B,TW,2020-05-01,Bottom-up fill in damascene features,damascene,high,銅由下而上填充大馬士革特徵部
+TW-I697589-B,TW,2020-07-01,Bottom-up fill in damascene features,damascene,high,标题含damascene，摘要称铜bottom-up fill机制填特征
+TW-I703148-B,TW,2020-09-01,銅電鍍組合物及在基板上電鍍銅之方法,pcb_via,low,含二咪唑化合物铜电镀组合物，光阻限定特征填充
+TW-I703177-B,TW,2020-09-01,咪唑脲聚合物及彼等於金屬或金屬合金鍍浴組合物之用途,other,high,酸性镀铜浴加咪唑脲聚合物，用于filling recessed structures
+TW-I710671-B,TW,2020-11-21,Levelers for copper deposition in microelectronics,unknown,high,摘要含“銅沉積”“平整劑”，屬微電子電鍍添加劑化學
+TW-I718090-B,TW,2021-02-11,銅之高速填充方法,unknown,high,酸性銅鍍敷液填充孔或溝，含硫酸離子
+TW-I720679-B,TW,2021-03-01,包含溴離子的銅電沉積用電解質溶液及利用該溶液的銅電沉積方法,tsv,high,铜电沉积液含溴离子、加速剂减速剂，无缺陷填充TSV和微孔
+TW-I722016-B,TW,2021-03-21,Copper plating bath composition and method for deposition of copper,pcb_via,high,酸性电镀浴含添加剂，用于填充凹入结构及PCB
+TW-I737880-B,TW,2021-09-01,用於高縱橫比模式之銅電沉積溶液及方法,damascene,high,铜填充高纵横比空穴，含聯吡啶、咪唑添加剂
+TW-I739279-B,TW,2021-09-11,半導體用鍍銅添加劑及其製備方法和應用,damascene,high,半導體鍍銅添加劑，提高微孔填充效率
+TW-I746746-B,TW,2021-11-21,包含用於無空隙填充的抑制劑之用於金屬電鍍的組成物,unknown,high,摘要提及抑制劑、superfilling、填充小孔徑高深寬比特徵
+TW-I768761-B,TW,2022-06-21,在印刷電路板上優化填孔及製作細線路的方法,pcb_via,high,摘要提及印刷电路板填孔及电镀填孔
+TW-I769131-B,TW,2022-07-01,用於將銅電性沉積進入矽穿孔之鎳及鈷襯墊的預處理,tsv,high,摘要提及TSV填充及酸性电镀液、抑制剂
+TW-I816388-B,TW,2023-09-21,Single step electrolytic method of filling through holes in printed circuit boards and other substrates,pcb_via,high,PCB通孔/微孔填充，酸性铜电解质
+TW-I835422-B,TW,2024-03-11,包含含有鋶基之醚化合物之鍍敷液,pcb_via,high,摘要提及通孔填充特性及含銅鹽鍍敷液
+TW-I835769-B,TW,2024-03-21,Metal or metal alloy deposition composition and plating compound,other,high,铜沉积含咪唑类化合物，用于填充凹陷结构
+TW-I850331-B,TW,2024-08-01,"Electrodeposition of a cobalt or copper alloy, and use in microelectronics",damascene,low,摘要提及铜互连件及电镀液添加剂，但未明确孔/沟槽填充
+TW-I857054-B,TW,2024-10-01,鍍覆方法、用於鍍覆之不溶性陽極、及鍍覆裝置,tsv,high,摘要提及貫穿電極導孔(Via)鍍覆及添加劑消耗
+TW-I858370-B,TW,2024-10-11,Methods for the electrodeposition of nanotwinned copper,unknown,high,铜电解液含整平剂季铵氮和加速剂有机硫
+TW-I874955-B,TW,2025-03-01,Electrolyte comprising an accelerator agent for bottom-up copper electroplating and electrochemical copper deposition process on a substrate comprising at least one conductive exposed surface,damascene,high,含加速剂，铜填充腔体改善bottom-up效应
+TW-I876386-B,TW,2025-03-11,Leveler and electroplating composition for filling via hole,pcb_via,high,PCB via hole填充用leveler，减少voids
+TW-I883333-B,TW,2025-05-11,"A method of plating a metal on an electronic substrate, an apparatus for electroplating a metal on an electronic subtrate, an electronic substrate and a printed circuit board",pcb_via,high,填充through-holes和blind micro-vias，酸铜电解液
+TW-I886142-B,TW,2025-06-11,Method of preparing a high density interconnect printed circuit board including microvias filled with copper and printed circuit board,pcb_via,high,HDI PCB中microvias filled with copper，电沉积铜填充
+TW-I886143-B,TW,2025-06-11,Manufacturing sequences for high density interconnect printed circuit boards and a high density interconnect printed circuit board,pcb_via,high,HDI PCB通孔/栅格结构铜填充
+TW-I889859-B,TW,2025-07-11,Copper electroplating bath,pcb_via,high,酸性铜电镀液含脲撑聚合物，用于填充凹槽结构
+TW-I901613-B,TW,2025-10-21,"Copper electroplating liquid, preparation method thereof and copper electroplating method",unknown,low,(JSON截断，靠正则兜底)
+TW-I906272-B,TW,2025-12-01,"Method of processing a plating solution, and tangible computer-readable storage medium and plating apparatus using the same",damascene,high,涉及抑制剂/整平剂浓度调整及半导体基板电镀
+TW-I907381-B,TW,2025-12-11,Electrohydrodynamic ejection printing and electroplating for photoresist-free formation of metal features,other,low,摘要提及电镀添加剂如accelerator或inhibitor，但未明确孔/沟槽填充
+US-10008391-B2,US,2018-06-26,Method of forming copper interconnects,damascene,high,摘要提及vias/trenches铜互连填充，属大马士革工艺
+US-10100420-B2,US,2018-10-16,Plating leveler for electrodeposition of copper pillar,other,low,铜柱电镀整平剂，摘要提孔填充均匀性
+US-10103029-B2,US,2018-10-16,Process for filling vias in the microelectronics,tsv,high,摘要明确“through silicon via”铜填充并涉及“leveler”解吸
+US-10190228-B2,US,2019-01-29,Copper electroplating baths and electroplating methods capable of electroplating megasized photoresist defined features,other,low,铜电镀液含杂环氮共聚物，用于光刻胶大特征填充
+US-10201097-B2,US,2019-02-05,Polymers containing benzimidazole moieties as levelers,other,low,含苯并咪唑聚合物作整平剂用于金属电镀
+US-10214826-B2,US,2019-02-26,Low copper electroplating solutions for fill and defect control,damascene,high,摘要明确电镀铜填充damascene features，低铜电解液
+US-10294574-B2,US,2019-05-21,Levelers for copper deposition in microelectronics,unknown,high,含leveler，用于微电子铜沉积添加剂化学
+US-10347530-B2,US,2019-07-09,Method of forming interconnect structure with partial copper plating,damascene,high,标题铜电镀，摘要开口填充介电层并平坦化，属大马士革互连
+US-10347564-B2,US,2019-07-09,Method of integrating a copper plating process in a through-substrate-via (TSV) on CMOS wafer,tsv,high,标题含copper plating process与TSV，摘要述TSV互连形成
+US-10487411-B1,US,2019-11-26,Method for synchronous electroplating filling of differential vias and electroplating device implementing same,other,high,摘要提及电镀填充铜、微孔、不同尺寸同步填充
+US-10604858-B2,US,2020-03-31,"Copper electroplating baths containing compounds of reaction products of amines, polyacrylamides and sultones",unknown,high,反应产物作levelers，属铜电镀添加剂化学
+US-10609823-B2,US,2020-03-31,Method for manufacturing multilayer wiring board,pcb_via,low,摘要提及通孔用电解填充镀层填塞，属孔填充
+US-10633755-B2,US,2020-04-28,Copper plating bath composition and method for deposition of copper,pcb_via,high,摘要提及印刷电路板铜沉积及填充凹陷结构
+US-10662541-B2,US,2020-05-26,"Copper electroplating baths containing reaction products of aminex, polyacrylamides and bisepoxides",other,high,铜电镀液含胺/聚丙烯酰胺/双环氧化物反应产物作整平剂
+US-10760174-B2,US,2020-09-01,Leveling agent and electroplating composition comprising the same,unknown,low,整平剂及电镀组合物，摘要未明确酸性硫酸铜或填充
+US-10840101-B2,US,2020-11-17,Wetting pretreatment for enhanced damascene metal filling,damascene,high,标题含damascene metal filling，摘要提improve filling rates
+US-10883185-B2,US,2021-01-05,Copper electrodeposition solution and process for high aspect ratio patterns,damascene,low,铜互连填充空腔，含添加剂组合，用于高深宽比图形
+US-10927468-B2,US,2021-02-23,Copper electroplating compositions and methods of electroplating copper on substrates,other,low,含咪唑化合物的酸性铜电镀组合物，用于光刻胶限定特征填充
+US-10941504-B2,US,2021-03-09,Plating method and plating apparatus,pcb_via,high,摘要提及via-hole填充及添加剂浓度控制
+US-10982343-B2,US,2021-04-20,"Plating compositions for electrolytic copper deposition, its use and a method for electrolytically depositing a copper or copper alloy layer onto at least one surface of a substrate",unknown,high,酸性硫酸铜电镀添加剂配方（苯并噻唑、吩嗪染料）
+US-10988852-B2,US,2021-04-27,Method of electroplating copper into a via on a substrate from an acid copper electroplating bath,unknown,high,摘要称酸铜浴用于“filling vias with copper”且无空洞
+US-11124888-B2,US,2021-09-21,Copper deposition in wafer level packaging of integrated circuits,other,high,含suppressor、leveler的铜电镀添加剂配方
+US-11133218-B1,US,2021-09-28,Semiconductor apparatus having through silicon via structure and manufacturing method thereof,unknown,low,(JSON截断，靠正则兜底)
+US-11174566-B2,US,2021-11-16,Aqueous acidic copper electroplating bath and method for electrolytically depositing of a copper coating,unknown,high,摘要为酸性铜电镀浴及含硫化合物等添加剂配方，未提填充应用
+US-11486050-B1,US,2022-11-01,Liquid mixture for filling blind holes in copper foil,pcb_via,low,电镀填孔，含加速剂、整平剂、抑制剂
+US-11566339-B2,US,2023-01-31,Plating method and plating apparatus,pcb_via,high,摘要提及via-hole填充及添加剂浓度控制
+US-11634830-B2,US,2023-04-25,Electrochemical depositions of nanotwin copper materials,other,high,摘要提及在开口中电镀金属，涉及孔填充，但未明确酸性硫酸铜
+US-11697884-B2,US,2023-07-11,Copper deposition in wafer level packaging of integrated circuits,other,high,酸性铜电镀含suppressor和leveler添加剂配方
+US-11699590-B2,US,2023-07-11,Copper electrodeposition sequence for the filling of cobalt lined features,damascene,low,摘要提及酸性铜电镀液填充钴衬底特征，但未明确孔/沟槽
+US-11729917-B2,US,2023-08-15,Method for optimized filling hole and manufacturing fine line on printed circuit board,pcb_via,high,PCB填孔电镀铜，rGO金属化后铜填充
+US-11926918-B2,US,2024-03-12,Composition for metal plating comprising suppressing agent for void free filing,unknown,high,抑制劑具superfilling，用于小孔径高深宽比填充
+US-12063751-B2,US,2024-08-13,Manufacturing sequences for high density interconnect printed circuit boards and a high density interconnect printed circuit board,pcb_via,low,HDI PCB微孔电沉积铜填充
+US-12071702-B2,US,2024-08-27,Acidic aqueous composition for electrolytic copper plating,unknown,low,酸性铜电镀添加剂喹啉-PEG化合物
+US-12305307-B2,US,2025-05-20,TSV process window and fill performance enhancement by long pulsing and ramping,tsv,high,标题含TSV，摘要涉及电镀填充与脉冲电流
+US-12398479-B2,US,2025-08-26,"Copper electroplating baths containing reaction products of amines, polyacrylamides and bisepoxoides",unknown,high,摘要明确反应产物用作levelers，属铜电镀添加剂化学
+US-12404597-B2,US,2025-09-02,Electrochemical depositions of nanotwin copper materials,unknown,low,(JSON截断，靠正则兜底)
+US-12439528-B2,US,2025-10-07,Method of preparing a high density interconnect printed circuit board including microvias filled with copper,pcb_via,high,HDI PCB微孔铜填充，涉及电沉积铜填充步骤
+US-12522559-B2,US,2026-01-13,Leveling agent and electrolytic composition for filling via hole,pcb_via,high,整平剂及电解组合物用于填充通孔，减少凹陷空洞
+US-12535454-B2,US,2026-01-27,Leveling compound control,damascene,high,摘要提及suppressor、leveler及半导体衬底电镀，属添加剂化学
+US-12557666-B2,US,2026-02-17,"Method of manufacturing conductive structure, method of manufacturing redistribution circuit structure and method of manufacturing semiconductor package",other,high,摘要提及电解镀铜组合物含加速剂和抑制剂，属添加剂化学
+US-12559853-B2,US,2026-02-24,Differential contrast plating for advanced packaging applications,other,high,电镀填充不同深度特征，涉及加速剂和整平剂
+US-12606925-B2,US,2026-04-21,Composition for copper bump electrodeposition comprising a leveling agent,other,high,铜凸块电镀整平剂配方，属添加剂化学
+US-12635082-B2,US,2026-05-19,Single step electrolytic method of filling through-holes in printed circuit boards and other substrates,pcb_via,high,摘要明确填充through-holes/micro-vias，使用acid copper electrolyte
+US-2002027081-A1,US,2002-03-07,"Copper-plating liquid, plating method and plating apparatus",other,low,摘要提及高深宽比细凹槽填铜，但未明确酸性硫酸铜体系
+US-2002074230-A1,US,2002-06-20,Plating method and apparatus that creates a differential between additive disposed on a top surface and a cavity surface of a workpiece using an external influence,other,low,摘要提及cavity填充与添加剂吸附，但未明确酸性硫酸铜
+US-2002102837-A1,US,2002-08-01,Method for filling recessed micro-structures with metallization in the production of a microelectronic device,damascene,high,摘要提及电镀填充凹陷微结构及退火，属大马士革填充
+US-2002112964-A1,US,2002-08-22,Process window for gap-fill on very high aspect ratio structures using additives in low acid copper baths,unknown,high,低酸铜浴含抑制剂/加速剂/整平剂，高深宽比无空洞填充
+US-2002134686-A1,US,2002-09-26,Method for the formation of copper wiring films,damascene,high,摘要提及在凹槽中形成铜膜并电镀填充，属铜互连填充
+US-2003010646-A1,US,2003-01-16,Electrolytic copper plating solutions,pcb_via,high,提高brightener浓度，用于高深宽比microvias孔壁
+US-2003015433-A1,US,2003-01-23,Electrolytic copper plating method,pcb_via,high,摘要提及via-filling及电镀液维护
+US-2003085133-A1,US,2003-05-08,"Copper plating solution for embedding fine wiring, and copper plating method using the same",damascene,high,硫酸铜镀液用于亚微米间隙填充，含加速剂整平剂
+US-2003085467-A1,US,2003-05-08,"Plating method, plating solution, semiconductor device and process for producing the same",damascene,high,摘要提及沟槽/孔填充、铜布线层及添加剂参数
+US-2003094376-A1,US,2003-05-22,Electrolytic copper plating solution and method for controlling the same,unknown,high,含硫添加剂，摘要称可实现via-filling无空洞
+US-2003111346-A1,US,2003-06-19,Micro structured electrode and method for monitoring wafer electroplating baths,damascene,high,摘要提及铜互连电镀液、添加剂浓度监测及模拟互连和通孔尺寸
+US-2003155247-A1,US,2003-08-21,Process for electroplating silicon wafers,damascene,high,摘要提及填充硅片沟槽/通孔形成铜布线
+US-2003159941-A1,US,2003-08-28,Additives for electroplating solution,unknown,low,摘要提及铜离子和有机电镀添加剂，但未明确填充应用
+US-2003168343-A1,US,2003-09-11,Defect reduction in electrodeposited copper for semiconductor applications,damascene,high,半导体亚微米特征填充，含缺陷减少剂
+US-2003178315-A1,US,2003-09-25,Method for electrochemical metallization and planarization of semiconductor substrates having features of different sizes,damascene,high,半导体不同尺寸凹槽电镀填充，属大马士革
+US-2003221966-A1,US,2003-12-04,Method of electroplating copper over a patterned dielectric layer,damascene,high,铜电镀填充小直径vias和大直径trenches，双组分化学
+US-2004009659-A1,US,2004-01-15,Method of forming copper wiring in a semiconductor device,damascene,high,摘要称damascene patterns经铜电镀充分填充
+US-2004011654-A1,US,2004-01-22,Method of copper plating small diameter hole,other,high,硫酸铜镀液含硫化合物和表面活性剂，用于小直径孔内电镀
+US-2004012090-A1,US,2004-01-22,Defect-free thin and planar film processing,damascene,high,半导体晶圆铜互连，电化学沉积完全填充特征
+US-2004022940-A1,US,2004-02-05,"Cooper-plating solution, plating method and plating apparatus",other,high,摘要提及填充高深宽比细凹槽，含有机硫添加剂
+US-2004045832-A1,US,2004-03-11,Electrolytic copper plating solutions,pcb_via,high,摘要提及trenches、vias、through-holes、microvias金属化
+US-2004149584-A1,US,2004-08-05,Plating method,damascene,high,摘要提及高深宽比凹槽填充、窄沟槽与宽沟槽共存，属大马士革填充
+US-2004168926-A1,US,2004-09-02,Method and apparatus to deposit layers with uniform properties,other,low,摘要提及features/cavities填充及电镀液，但未明确酸性硫酸铜
+US-2004171269-A1,US,2004-09-02,Substrate processing method,unknown,low,(JSON截断，靠正则兜底)
+US-2004178078-A1,US,2004-09-16,"Electroplated copper interconnection structure, process for making and electroplating bath",damascene,high,摘要含copper damascene及via openings填充
+US-2004262165-A1,US,2004-12-30,Plating method,damascene,high,摘要提及填充窄/宽凹槽，铜镀覆无空洞
+US-2004265562-A1,US,2004-12-30,Method of electroplating copper layers with flat topography,damascene,high,wafer表面电化学填充特征，形成平坦铜层
+US-2005045488-A1,US,2005-03-03,Copper electrodeposition in microelectronics,unknown,high,含取代吡啶基聚合物用于leveling，属铜电镀整平剂化学
+US-2005081744-A1,US,2005-04-21,Electroplating compositions and methods for electroplating,damascene,high,铜与硫酸电镀液填充半导体凹槽，含加速剂抑制剂整平剂
+US-2005087447-A1,US,2005-04-28,Electric copper plating liquid and process for manufacturing semiconductor integrated circuit device using same,damascene,high,铜填充高深宽比特征，cyanine dyes使bottoms优先
+US-2005109624-A1,US,2005-05-26,On-wafer electrochemical deposition plating metrology process and apparatus,damascene,low,摘要提及铜电镀有机添加剂浓度控制，但未明确孔/沟槽填充
+US-2005164498-A1,US,2005-07-28,Plating method and plating apparatus,damascene,high,摘要提及fine damascene structures及embeddability
+US-2005211561-A1,US,2005-09-29,"Electroplating solution, method for manufacturing multilayer printed circuit board using the same solution, and multilayer printed circuit board",pcb_via,high,多层PCB通孔与导体电路同平面，含整平剂光亮剂
+US-2005279641-A1,US,2005-12-22,Plating method and apparatus that creates a differential between additive disposed on a top surface and a cavity surface of a workpiece using an external influence,damascene,low,涉及添加剂在工件顶面与腔体差异分布以促进腔体填充
+US-2006003566-A1,US,2006-01-05,Methods and apparatuses for semiconductor fabrication utilizing through-wafer interconnects,tsv,low,through-wafer via电沉积填充导电材料
+US-2006027460-A1,US,2006-02-09,Metal interconnect features with a doping gradient,damascene,low,涉及damascene开口及ECD沉积金属与掺杂剂填充
+US-2006065536-A1,US,2006-03-30,Copper electroplating bath composition and a method of copper electroplating to improve gapfill,unknown,high,铜电镀改善gapfill，含加速剂、抑制剂添加剂
+US-2006102475-A1,US,2006-05-18,Methods and apparatus for determining organic component concentrations in an electrolytic solution,other,low,摘要提及铜电镀液有机添加剂浓度检测，但未明确孔/沟槽填充
+US-2006118422-A1,US,2006-06-08,Electro chemical plating addictives for improving stress and leveling effect,unknown,low,电镀添加剂含聚合物，涉及整平效果，但未明确酸性硫酸铜或填充
+US-2006118425-A1,US,2006-06-08,Process to minimize and/or eliminate conductive material coating over the top surface of a patterned substrate,damascene,high,图案化衬底电镀填充特征并去除场区，属大马士革工艺
+US-2006141784-A1,US,2006-06-29,Copper electrodeposition in microelectronics,damascene,high,摘要含superfilling bottom-up deposition及互连特征填充
+US-2006144714-A1,US,2006-07-06,Substrate plating method and apparatus,damascene,high,摘要提及填充半导体布线凹槽，属大马士革填充
+US-2006226021-A1,US,2006-10-12,Mixture of oligomeric phenazinium compounds and acid bath for electrolytically depositing a copper deposit,unknown,high,铜电镀浴含哌嗪鎓添加剂，涉及光亮整平剂化学
+US-2006243599-A1,US,2006-11-02,Electroplating additive for improved reliability,damascene,high,摘要提及半导体互连电镀铜及含氮添加剂，表面平滑无凹坑凸起
+US-2006266655-A1,US,2006-11-30,Multiple chemistry electrochemical plating method,damascene,high,摘要称填充features，含抑制剂/加速剂/整平剂
+US-2007089995-A1,US,2007-04-26,Damascene copper plating for coils in thin film heads,damascene,high,摘要含Damascene铜电镀浴及accelerator/suppressor
+US-2007108062-A1,US,2007-05-17,Acidic bath for electrolytically depositing a copper deposit containing halogenated or pseudohalogenated monomeric phenazinium compounds,unknown,high,含卤化吩嗪鎓化合物，属酸性铜电镀光亮整平添加剂
+US-2007125657-A1,US,2007-06-07,Method of direct plating of copper on a substrate structure,damascene,high,摘要提及gapfill层、overfill及酸性浴ECP填充工艺
+US-2007178697-A1,US,2007-08-02,Copper electrodeposition in microelectronics,damascene,high,半导体亚微米互连特征，bottom-up superfill，含polyether抑制剂
+US-2007215479-A1,US,2007-09-20,Method for monitoring the filling performance of copper plating formula for microvia filling,pcb_via,high,铜电镀配方用于microvia filling，测Cu-RDE电位差
+US-2007215490-A1,US,2007-09-20,Method of analyzing accelerator for copper electroplating,other,high,分析铜电镀加速剂（含硫加速剂、PEG、氯离子），属添加剂化学
+US-2007235343-A1,US,2007-10-11,Process for electrolytically plating copper,unknown,low,摘要提及酸性硫酸铜电镀两步法及含硫添加剂，但未明确孔/沟槽填充
+US-2007272560-A1,US,2007-11-29,Method and compositions for direct copper plating and filing to form interconnects in the fabrication of semiconductor devices,damascene,high,摘要提及半导体互连铜填充及电解铜浴添加剂
+US-2008023218-A1,US,2008-01-31,Electrolytic plating method,other,high,摘要提及填充非通孔，使用表面活性剂、光亮剂、整平剂及脉冲电镀
+US-2008217182-A1,US,2008-09-11,Electroplating process,damascene,high,选择性电镀金属至凹陷特征，创建铜互连
+US-2008264798-A1,US,2008-10-30,Copper Plating Bath and Plating Method,damascene,high,酸性硫酸铜电镀液含抑制剂加速剂，用于半导体凹槽填充
+US-2008314757-A1,US,2008-12-25,Acid copper electroplating bath composition,pcb_via,high,酸性铜电镀添加剂体系，用于印制电路板通孔
+US-2009057151-A1,US,2009-03-05,Detection of additive breakdown products in acid copper plating baths,unknown,high,酸性铜电镀液整平剂分解产物检测，属添加剂化学
+US-2009057156-A1,US,2009-03-05,Production method for wiring and vias,damascene,high,摘要提及电镀添加剂抑制能力、沟槽和过孔选择性沉积金属
+US-2009065365-A1,US,2009-03-12,Method and apparatus for copper electroplating,unknown,high,添加剂优先吸附场区/凹陷区，使凹陷填充更快
+US-2009139873-A1,US,2009-06-04,Leveler compounds,unknown,high,含整平剂混合物电镀铜，用于小孔径平坦铜层
+US-2009269925-A1,US,2009-10-29,Semiconductor device manufacturing method,damascene,high,电解镀铜形成铜布线层并抛光，属大马士革工艺
+US-2009301889-A1,US,2009-12-10,Electrolytic Method For Filling Holes and Cavities With Metals,pcb_via,high,摘要提及填充盲孔/微盲孔，属孔填充电镀
+US-2010126872-A1,US,2010-05-27,Electrodeposition of copper in microelectronics with dipyridyl-based levelers,tsv,high,摘要提及via feature填充及dipyridyl整平剂
+US-2010206737-A1,US,2010-08-19,"Process for electrodeposition of copper chip to chip, chip to wafer and wafer to wafer interconnects in through-silicon vias (tsv)",tsv,high,摘要明确电镀铜填充TSV，含酸、铜离子及添加剂
+US-2010314766-A1,US,2010-12-16,Ulsi micro-interconnect member having ruthenium electroplating layer on barrier layer,damascene,high,ULSI微互连，摘要提及vias and trenches及铜电镀填充
+US-2011011746-A1,US,2011-01-20,"Aqueous, Acid Bath and Method for the Electrolytic Deposition of Copper",unknown,low,(JSON截断，靠正则兜底)
+US-2011083965-A1,US,2011-04-14,Electrolyte Concentration Control System for High Rate Electroplating,tsv,high,填充半导体凹陷特征，明确用于through-silicon vias
+US-2011220512-A1,US,2011-09-15,Plating bath and method,unknown,high,铜电镀浴含咪唑环氧化物反应物整平剂，沉积基本平坦铜层
+US-2011220513-A1,US,2011-09-15,Plating bath and method,unknown,high,含整平剂苯并咪唑环氧化物反应产物
+US-2011284386-A1,US,2011-11-24,Through silicon via filling using an electrolyte with a dual state inhibitor,tsv,high,涉及TSVs填充与dual state inhibitor
+US-2011290660-A1,US,2011-12-01,Plating bath and method,damascene,high,铜电镀液含咪唑整平剂，沉积基本平坦铜层
+US-2012031768-A1,US,2012-02-09,Process for through silicon via filling,tsv,high,标题为TSV填孔，摘要称填铜无空洞
+US-2012056325-A1,US,2012-03-08,Methods of fabricating electronic devices using direct copper plating,damascene,high,摘要提及gapfill copper电镀填充，属大马士革铜互连
+US-2012097547-A1,US,2012-04-26,Method for Copper Electrodeposition,damascene,high,摘要提及亚100nm特征半导体IC铜电镀，属大马士革填充
+US-2012175744-A1,US,2012-07-12,Copper electroplating composition,other,high,含抑制剂/加速剂/整平剂，用于微沟槽/通孔金属化
+US-2012193808-A1,US,2012-08-02,Bonded stacked wafers and methods of electroplating bonded stacked wafers,unknown,low,(JSON截断，靠正则兜底)
+US-2012211369-A1,US,2012-08-23,Copper electroplating method,unknown,low,摘要提及铜电镀液含第一添加剂化合物，属添加剂化学，但未明确填充应用
+US-2012261254-A1,US,2012-10-18,Method and apparatus for filling interconnect structures,damascene,low,铜镀入晶圆特征实现无空洞bottom-up fill
+US-2012279864-A1,US,2012-11-08,Process for electroplating metals into microscopic recessed features,damascene,high,摘要提及bottom-up filling trenches and vias，属大马士革填充
+US-2013043137-A1,US,2013-02-21,Novel compound and use thereof,tsv,low,高深宽比通孔填充，含铜电镀添加剂
+US-2013098770-A1,US,2013-04-25,Plating bath and method,damascene,high,铜电镀液含整平剂，沉积基本平坦铜层
+US-2013147005-A1,US,2013-06-13,Electroplating methods for fabricating integrated circuit devices and devices fabricated thereby,damascene,high,摘要提及抑制剂的浓度梯度与镀层填充无空洞，属大马士革填充
+US-2013168255-A1,US,2013-07-04,Copper-electroplating composition and process for filling a cavity in a semiconductor substrate using this composition,tsv,high,摘要明确through-via铜电镀填充空腔
+US-2013319867-A1,US,2013-12-05,Electrolytic copper plating solution and method of electrolytic copper plating,unknown,high,摘要称优异via filling，含—X—S—Y—化合物，属孔填充添加剂化学
+US-2013341794-A1,US,2013-12-26,Ultra-thin copper seed layer for electroplating into small features,damascene,high,摘要提及电镀填充亚微米高深宽比特征，底部向上填充，属大马士革
+US-2014027297-A1,US,2014-01-30,Plating bath and method,unknown,high,铜电镀液含整平剂，属添加剂化学；未明确孔槽填充
+US-2014097092-A1,US,2014-04-10,Composition for metal electroplating comprising an additive for bottom-up filling of though silicon vias and interconnect features,tsv,high,标题称bottom-up filling TSV/interconnect，含polyaminoamide添加剂
+US-2014103538-A1,US,2014-04-17,Enhanced electrochemical deposition filling,other,high,摘要提及开口内无空洞金属电填充及抑制剂添加剂
+US-2014120722-A1,US,2014-05-01,Process for filling vias in the microelectronics,tsv,high,摘要含through silicon via、copper filled via及leveler
+US-2014124361-A1,US,2014-05-08,Method and apparatus for filling interconnect structures,damascene,high,摘要提及铜镀层填充晶圆特征、无空洞自下而上填充
+US-2014138239-A1,US,2014-05-22,Method and apparatus for filling interconnect structures,damascene,low,铜电镀实现特征无空洞bottom-up填充，属互连结构
+US-2014138252-A1,US,2014-05-22,Aqueous Acidic Bath for Electrolytic Deposition of Copper,pcb_via,high,含brightener、leveler，用于填充blind micro VIA
+US-2014209476-A1,US,2014-07-31,Low copper electroplating solutions for fill and defect control,damascene,high,摘要明确用于damascene填充
+US-2014252619-A1,US,2014-09-11,Interconnect structure that avoids insulating layer damage and methods of making the same,damascene,high,摘要提及damascene opening及填充导电层
+US-2014262800-A1,US,2014-09-18,Electroplating Chemical Leveler,unknown,high,摘要含leveler整平剂及recess填充无voids，属添加剂化学
+US-2014284772-A1,US,2014-09-25,Semiconductor device manufacturing method and semiconductor device thereof,tsv,high,通孔内铜种子层及铜自底向上填充
+US-2014370703-A1,US,2014-12-18,TSV Front-top Interconnection Process,tsv,high,摘要提及TSV铜柱电镀及退火工艺
+US-2015167195-A1,US,2015-06-18,Apparatus and Method for Fast Evaluation of Electroplating Formulation Performance in Microvia Filling,pcb_via,high,评估microvia filling电镀配方，计算filling performance
+US-2015179458-A1,US,2015-06-25,Wetting pretreatment for enhanced damascene metal filling,damascene,high,标题含damascene，摘要提improve filling rates of features
+US-2015218724-A1,US,2015-08-06,Electrolyte and process for electroplating copper onto a barrier layer,damascene,high,铜电镀添加剂实现trenches底部填充，属大马士革
+US-2015233005-A1,US,2015-08-20,Electroplated Metallic Conductors,damascene,high,摘要提及无空洞填充开口、抑制剂添加剂、电镀金属离子
+US-2015259814-A1,US,2015-09-17,Additive for Electrodeposition,unknown,high,摘要称用作铜电镀整平剂(leveler)
+US-2015376807-A1,US,2015-12-31,Plating method,unknown,low,铜电镀液用于填充过孔，无空洞
+US-2016050769-A1,US,2016-02-18,Method for manufacturing multilayer wiring substrate,pcb_via,high,涉及via hole填充电解填充镀层
+US-2016076160-A1,US,2016-03-17,Levelers for copper deposition in microelectronics,unknown,high,摘要明确铜沉积用leveler添加剂化学
+US-2016097141-A1,US,2016-04-07,Plating method,unknown,high,铜硫酸镀液含添加剂，用于晶圆recess填充
+US-2016114870-A1,US,2016-04-28,"Surface Anti-Fouling Structure, Composition, and Method",other,low,含硫酸铜、硫酸、光亮剂/整平剂电镀液，但目的为防污表面处理
+US-2016133515-A1,US,2016-05-12,Method for copper plating through silicon vias using wet wafer back contact,unknown,low,(JSON截断，靠正则兜底)
+US-2016186350-A1,US,2016-06-30,Amino sulfonic acid based polymers for copper electroplating,unknown,high,摘要称聚合物用作铜电镀浴整平剂
+US-2016190007-A1,US,2016-06-30,A method for microvia filling by copper electroplating with tsv technology for 3d copper interconnection at high aspect ratio,tsv,high,摘要明确TSV微孔铜电镀填充及添加剂分布
+US-2016240434-A1,US,2016-08-18,Method for Via Plating with Seed Layer,damascene,high,摘要提及via/trench开口、种子层及电镀液填充，属大马士革填充
+US-2016260635-A1,US,2016-09-08,Semiconductor devices and methods of manufacturing the same,damascene,high,摘要提及铜填充沟槽及阻挡层金属
+US-2016270241-A1,US,2016-09-15,"Galvanic process for filling through-holes with metals, in particular of printed circuit boards with copper",pcb_via,low,铜填充印刷电路板通孔，属孔填充
+US-2016276169-A1,US,2016-09-22,Method of forming copper interconnects,damascene,high,摘要含vias/trenches、铜seed层及抛光形成copper interconnects，属大马士革填充
+US-2016281251-A1,US,2016-09-29,Electrodeposition of Copper,unknown,low,(JSON截断，靠正则兜底)
+US-2016307761-A1,US,2016-10-20,Method of manufacturing semiconductor device with recess,damascene,high,摘要提及recess填充金属、电镀液金属离子，属孔填充
+US-2016319447-A1,US,2016-11-03,Reaction products of heterocyclic nitrogen compounds polyepoxides and polyhalogens,unknown,high,摘要称反应产物可用作铜电镀浴整平剂，属添加剂化学
+US-2017037527-A1,US,2017-02-09,Method of electroplating photoresist defined features from copper electroplating baths containing reaction products of alpha amino acids and bisepoxides,other,high,铜电镀液含α-氨基酸与双环氧化物反应产物，用于光刻胶限定特征
+US-2017037528-A1,US,2017-02-09,"Method of electroplating photoresist defined features from copper electroplating baths containing reaction products of imidazole compounds, bisepoxides and halobenzyl compounds",other,high,铜电镀液含咪唑、双环氧化物、卤苄反应产物添加剂
+US-2017067173-A1,US,2017-03-09,Acid copper electroplating bath and method for electroplating low internal stress and good ductility copper deposits,other,high,含多烯丙胺及含硫加速剂，属铜电镀添加剂化学
+US-2017101389-A1,US,2017-04-13,Leveling composition and method for electrodeposition of metals in microelectronics,unknown,high,摘要为金属电沉积用整平组合物，属添加剂化学
+US-2017114469-A1,US,2017-04-27,Method of electroplating copper into a via on a substrate from an acid copper electroplating bath,unknown,high,摘要称用于filling vias with copper且无空洞
+US-2017183791-A1,US,2017-06-29,Plating leveler for electrodeposition of copper pillar,other,low,铜柱电镀整平剂，摘要提及孔填充均匀性
+US-2017213762-A1,US,2017-07-27,Process and chemistry of plating of through silicon vias,unknown,low,(JSON截断，靠正则兜底)
+US-2017233883-A1,US,2017-08-17,Leveler Compositions for Use in Copper Deposition in Manufacture of Microelectronics,unknown,high,铜电镀整平剂组合物，含抑制剂及季铵化聚环氧卤丙烷
+US-2017236750-A1,US,2017-08-17,Method for Via Plating with Seed Layer,damascene,high,摘要提及via/trench开口、种子层及电镀液填充，属大马士革填充
+US-2017370014-A1,US,2017-12-28,Method of electroplating photoresist defined features from copper electroplating baths containing reaction products of pyrazole compounds and bisepoxides,other,high,铜电镀液含吡唑与双环氧化物反应产物，用于光刻胶限定特征
+US-2018019187-A1,US,2018-01-18,Method of integrating a copper plating process in a through-substrate-via (tsv) on cmos wafer,tsv,high,标题含铜电镀工艺与TSV互连，摘要提TSV
+US-2018051014-A1,US,2018-02-22,New metal plating compositions,pcb_via,high,摘要提及through-holes和vias填充，添加剂为二胺反应产物
+US-2018171502-A1,US,2018-06-21,Methods of electrochemical deposition for void-free gap fill,damascene,high,摘要提及sub-30 nm feature填充、抑制剂极化及电流波形，属酸性铜电镀添加剂与填充
+US-2018223442-A1,US,2018-08-09,Aqueous copper plating baths and a method for deposition of copper or copper alloy onto a substrate,pcb_via,high,摘要提及填充凹陷结构及PCB制造，含铜电镀浴添加剂
+US-2018237931-A1,US,2018-08-23,"Copper electroplating baths containing compounds of reaction products of amines, polyacrylamides and sultones",unknown,high,反应产物作leveler，属铜电镀浴添加剂化学
+US-2018245228-A1,US,2018-08-30,"Copper electroplating baths containing reaction products of aminex, polyacrylamides and bisepoxides",unknown,high,反应产物作为levelers，属铜电镀整平剂配方
+US-2019003068-A9,US,2019-01-03,Copper filling of through silicon vias,tsv,high,摘要明确涉及through silicon via的铜bottom-up filling及添加剂
+US-2019100848-A1,US,2019-04-04,Copper Electroplating Solution and Copper Electroplating Process,pcb_via,high,柔性板通孔电镀，含光亮剂、抑制剂
+US-2019109389-A1,US,2019-04-11,Method of electroplating metal into recessed feature and electroplating layer in recessed feature,other,high,摘要提及凹陷特征电镀及加速剂/抑制剂/整平剂配比
+US-2019136396-A1,US,2019-05-09,Copper electroplating compositions and methods of electroplating copper on substrates,other,low,含二咪唑化合物的铜电镀组合物，用于光刻胶限定特征如凸块、焊盘、线空
+US-2019145017-A1,US,2019-05-16,Low copper electroplating solutions for fill and defect control,damascene,high,摘要明确铜填充damascene features，低铜电解液
+US-2019233967-A1,US,2019-08-01,Plating method and plating apparatus,pcb_via,high,摘要提及via-hole填充及添加剂浓度控制
+US-2019263773-A1,US,2019-08-29,"Leveler, leveler composition and method for electrodeposition of metals in microelectronics",unknown,high,摘要公开金属电沉积用整平剂化合物，属添加剂化学
+US-2019284714-A9,US,2019-09-19,Process for forming a transition zone terminated superconformal filling,damascene,high,超共形填充凹槽，电沉积金属电解质含抑制剂
+US-2019368064-A1,US,2019-12-05,Copper Deposition in Wafer Level Packaging of Integrated Circuits,other,high,酸性铜电镀添加剂整平剂配方，用于晶圆级封装铜凸块
+US-2020149176-A1,US,2020-05-14,"Copper electroplating baths containing compounds of reaction products of amines, polyacrylamides and sultones",unknown,high,摘要称反应产物作levelers，属铜电镀添加剂化学
+US-2020231565-A1,US,2020-07-23,"Pyridinium compounds, a synthesis method therefor, metal or metal alloy plating baths containing said pyridinium compounds and a method for use of said metal or metal alloy plating baths",damascene,high,摘要提及dual damascene填充，属酸性铜电镀添加剂化学
+US-2020413548-A1,US,2020-12-31,Method for plating printed circuit board and printed circuit board using the same,pcb_via,high,PCB通孔电镀，脉冲电流填充
+US-2021151322-A1,US,2021-05-20,Copper electrodeposition sequence for the filling of cobalt lined features,damascene,high,摘要提及酸性铜电镀液填充钴衬里特征
+US-2021164125-A1,US,2021-06-03,Plating method and plating apparatus,pcb_via,high,摘要提及via-hole填充及添加剂浓度控制
+US-2021205052-A9,US,2021-07-08,"Copper electroplating baths containing reaction products of amines, polyacrylamides and and bisepoxoides",unknown,high,反应产物作levelers，属铜电镀添加剂化学
+US-2021310141-A1,US,2021-10-07,Leveler Compositions for use in Copper Deposition in Manufacture of Microelectronics,damascene,high,摘要含整平剂quaternized poly(epihalohydrin)及铜电沉积，用于微电子制造
+US-2021317582-A1,US,2021-10-14,Composition for metal plating comprising suppressing agent for void free submicron feature filling,unknown,high,含铜离子源和抑制剂，用于无空洞亚微米特征填充
+US-2022064813-A1,US,2022-03-03,Method of electroplating stress-free copper film,unknown,high,摘要含铜盐、酸、leveler、accelerator、suppressor，属铜电镀添加剂化学
+US-2022279662-A1,US,2022-09-01,Method of preparing a high density interconnect printed circuit board including microvias filled with copper,pcb_via,high,HDI PCB微孔铜填充，摘要含electrodepositing copper filling
+US-2023025950-A1,US,2023-01-26,"Copper electroplating solution, method of producing same, and copper electroplating method",unknown,low,硫酸铜电镀液含添加剂化合物，但摘要未提填充
+US-2023084019-A1,US,2023-03-16,Method for manufacturing semiconductor device,damascene,low,摘要提及凹槽内金属电镀，但未明确酸性硫酸铜
+US-2023144437-A1,US,2023-05-11,Leveling compound control,damascene,high,摘要提及抑制剂/整平剂浓度调整及半导体衬底电镀
+US-2023212773-A1,US,2023-07-06,Surface pretreatment for electroplating nanotwinned copper,other,low,摘要提及电镀铜填充recess及via结构，但未明确酸性硫酸铜体系
+US-2023247774-A1,US,2023-08-03,Semi-Additive Process for Printed Circuit Boards,pcb_via,high,PCB半加成工艺，激光钻孔后电镀形成微孔
+US-2023257896-A1,US,2023-08-17,Method for electroplating nanograined copper,unknown,low,摘要含酸性铜电镀添加剂（整平剂/加速剂/抑制剂），但未提孔填充
+US-2023298894-A1,US,2023-09-21,Copper electrodeposition sequence for the filling of cobalt lined features,damascene,low,摘要提及酸性铜镀液填充钴衬里特征，但未明确孔/沟槽
+US-2023313401-A1,US,2023-10-05,Copper electroplating bath,pcb_via,high,摘要提及填充凹陷结构及PCB制造，酸性铜电镀液含脲撑聚合物
+US-2024140905-A1,US,2024-05-02,Leveler and electroplating composition for filling via hole,pcb_via,high,涉及PCB通孔填充的leveler电镀组合物，减少dimples/voids
+US-2024254277-A1,US,2024-08-01,"Polymer, leveling agent and preparation method thereof, electroplating solution, and electroplating method",unknown,low,摘要提及整平剂用于电镀液，但未明确酸性硫酸铜或孔填充
+US-2024254645-A1,US,2024-08-01,Low temperature hybrid bonding metallization,tsv,high,摘要提及via内铜电镀及nanotwin copper层
+US-2024271307-A1,US,2024-08-15,Complex waveform for electrolytic plating,pcb_via,high,用于PCB通孔/盲微孔填铜，酸铜电解液
+US-2024318342-A1,US,2024-09-26,Compositions and methods for the eletrodeposition of nanotwinned copper,other,low,铜电解液含整平剂/加速剂，但摘要未提孔填充
+US-2024337039-A1,US,2024-10-10,Method for coarsening copper crystal grains in objects to be plated and copper-plated membrane having coarsened copper crystal grains in copper-plated membrane,other,low,酸性硫酸铜电镀含光亮剂整平剂，但未提孔填充
+US-2025137157-A1,US,2025-05-01,Electrolyte comprising an accelerator agent for bottom-up copper electroplating,damascene,high,铜互连沟槽底部向上填充，含加速剂
+US-2025198036-A1,US,2025-06-19,"Composition and application thereof, and leveling agent and preparation method thereof",unknown,low,(JSON截断，靠正则兜底)
+US-2025215598-A1,US,2025-07-03,"Leveling agent, composition, and application thereof",unknown,high,摘要公开整平剂聚吡啶化合物，属添加剂化学
+US-2025263862-A1,US,2025-08-21,Tsv process window and fill performance enhancement by long pulsing and ramping,tsv,high,标题含TSV，摘要为features电镀填充与脉冲电流
+US-2025369146-A1,US,2025-12-04,"Ammonium salt compound, additive for electrolytic copper plating, electrolytic copper plating solution composition and electrolytic copper plating method",unknown,low,铵盐化合物用作电解铜电镀添加剂，但摘要未提填充
+US-2026206611-A1,US,2026-07-16,Method for fabricating glass interposer with through glass via,tgv,low,TGV通孔电镀金属并完全填充
+US-6107186-A,US,2000-08-22,High planarity high-density in-laid metallization patterns by damascene-CMP processing,damascene,high,摘要提及damascene-CMP工艺及电镀填充凹陷
+US-6197664-B1,US,2001-03-06,Method for electroplating vias or through holes in substrates having conductors on both sides,pcb_via,high,摘要提及through apertures/blind apertures填充，属PCB微孔
+US-6224737-B1,US,2001-05-01,Method for improvement of gap filling capability of electrochemical deposition of copper,damascene,high,沟槽铜电沉积，亮铜剂/整平剂，bottom-up填充后CMP
+US-6258717-B1,US,2001-07-10,Method to produce high quality metal fill in deep submicron vias and lines,damascene,high,亚微米通孔和线填充，涉及电镀金属
+US-6297157-B1,US,2001-10-02,Time ramped method for plating of high aspect ratio semiconductor vias and channels,other,high,半导体通孔/沟槽电镀，脉冲填充减少空洞
+US-6309528-B1,US,2001-10-30,Sequential electrodeposition of metals using modulated electric fields for manufacture of circuit boards having features of different sizes,pcb_via,high,电路板不同尺寸凹槽金属电沉积，涉及脉冲电流填充
+US-6350364-B1,US,2002-02-26,Method for improvement of planarity of electroplated copper,damascene,high,沟槽内铜电镀，用brighteners/levelers浓度比改善平坦性
+US-6350366-B1,US,2002-02-26,Electro deposition chemistry,other,high,摘要提及铜镀液、添加剂及小特征无缺陷填充
+US-6375823-B1,US,2002-04-23,Plating method and plating apparatus,other,low,摘要提及沟槽或孔内优先镀膜，但未明确酸性硫酸铜
+US-6379522-B1,US,2002-04-30,Electrodeposition chemistry for filling of apertures with reflective metal,unknown,high,摘要载“载体”“加速剂”填充小特征，含铜镀液
+US-6440289-B1,US,2002-08-27,Method for improving seed layer electroplating for semiconductor,damascene,high,摘要提及feature底部侧壁种子层电镀及有机添加剂
+US-6518182-B1,US,2003-02-11,Via-filling process,pcb_via,high,酸性硫酸铜镀液填充blind via-holes，含抑制剂/载体/整平剂
+US-6544399-B1,US,2003-04-08,Electrodeposition chemistry for filling apertures with reflective metal,unknown,high,铜镀液含carrier与accelerator，填充small features/vias
+US-6596151-B2,US,2003-07-22,Electrodeposition chemistry for filling of apertures with reflective metal,unknown,high,铜镀液含carrier、accelerator填充vias
+US-6652727-B2,US,2003-11-25,Sequential electrodeposition of metals using modulated electric fields for manufacture of circuit boards having features of different sizes,pcb_via,high,电路板不同尺寸凹槽的铜电沉积填充
+US-6709562-B1,US,2004-03-23,Method of making electroplated interconnection structures on integrated circuit chips,damascene,high,IC互连Cu电镀，添加剂浴超填充特征，无空洞缝隙
+US-6746591-B2,US,2004-06-08,ECP gap fill by modulating the voltate on the seed layer to increase copper concentration inside feature,damascene,low,标题含ECP gap fill及seed layer，摘要提电镀装置与波形
+US-6776893-B1,US,2004-08-17,Electroplating chemistry for the CU filling of submicron features of VLSI/ULSI interconnect,damascene,high,摘要称用于互连沟槽/过孔void-free fill
+US-6808612-B2,US,2004-10-26,Method and apparatus to overcome anomalies in copper seed layers and to tune for feature size and aspect ratio,unknown,high,高深宽比结构填充、铜种子层
+US-6835294-B2,US,2004-12-28,Electrolytic copper plating method,pcb_via,low,摘要提及via-filling与镀液维护
+US-6867136-B2,US,2005-03-15,Method for electrochemically processing a workpiece,damascene,low,摘要称在半导体features/cavities上镀铜形成平面层
+US-6893550-B2,US,2005-05-17,Electroplating bath composition and method of using,damascene,high,半导体互连结构铜电镀，减少voids
+US-6921551-B2,US,2005-07-26,Plating method and apparatus for controlling deposition on predetermined portions of a workpiece,damascene,low,摘要提及cavity surface与top surface选择性去除添加剂，涉及孔填充
+US-6936925-B1,US,2005-08-30,Semiconductor device having copper lines with reduced electromigration using an electroplated interim copper-zinc alloy film on a copper surface,damascene,high,摘要提及via填充、Cu互连电镀及Cu-Zn合金镀液添加剂
+US-6977035-B2,US,2005-12-20,Method for electrolytic copper plating,unknown,low,电解铜电镀液含—X—S—Y—结构化合物，属添加剂化学
+US-7022212-B2,US,2006-04-04,Micro structured electrode and method for monitoring wafer electroplating baths,damascene,high,摘要提及铜互连电镀液、模拟互连和通孔尺寸、添加剂浓度监测
+US-7128822-B2,US,2006-10-31,Leveler compounds,damascene,low,leveler化合物用于铜填充小孔并减少void
+US-7144805-B2,US,2006-12-05,Method of submicron metallization using electrochemical deposition of recesses including a first deposition at a first current density and a second deposition at an increased current density,damascene,high,微凹槽金属填充，两步电流密度电镀
+US-7169700-B2,US,2007-01-30,Metal interconnect features with a doping gradient,damascene,high,摘要含damascene openings与ECD沉积金属及掺杂剂
+US-7186326-B2,US,2007-03-06,Efficient analysis of organic additives in an acid copper plating bath,unknown,high,分析酸性硫酸铜镀液suppressor等添加剂
+US-7189647-B2,US,2007-03-13,Sequential station tool for wet processing of semiconductor wafers,damascene,low,摘要提及铜电镀模块含填充工位，但未明确酸性硫酸铜或孔填充
+US-7189650-B2,US,2007-03-13,Method and apparatus for copper film quality enhancement with two-step deposition,damascene,low,电化学镀铜膜两步沉积与退火去杂，涉及添加剂
+US-7195700-B2,US,2007-03-27,Method of electroplating copper layers with flat topography,damascene,high,摘要提及晶圆表面填充特征形成planar铜层
+US-7214305-B2,US,2007-05-08,Method of manufacturing electronic device,damascene,high,凹部填充电镀，加速剂在凹部富集
+US-7220347-B2,US,2007-05-22,Electrolytic copper plating bath and plating process therewith,pcb_via,high,盲孔填孔电镀，含整平剂
+US-7247563-B2,US,2007-07-24,Filling high aspect ratio openings by enhanced electrochemical deposition (ECD),other,high,ECD填充高深宽比开口，含抑制剂添加剂
+US-7316772-B2,US,2008-01-08,Defect reduction in electrodeposited copper for semiconductor applications,damascene,high,半导体亚微米特征铜电镀填充，摘要提及superfilling与reliefs
+US-7335288-B2,US,2008-02-26,Methods for depositing copper on a noble metal layer of a work piece,other,low,含抑制剂加速剂电镀铜，但未提孔填充
+US-7338585-B2,US,2008-03-04,Electroplating chemistries and methods of forming interconnections,damascene,high,介质中互连开口填铜，含烷氧基磺丙基烷基胺添加剂
+US-7374652-B2,US,2008-05-20,Plating method,other,high,含leveling agent，apertures内镀铜且表面planar
+US-7435320-B2,US,2008-10-14,Methods and apparatuses for monitoring organic additives in electrochemical deposition solutions,unknown,low,摘要提及ECD镀液中有机添加剂（抑制剂、加速剂、整平剂）浓度分析，属添加剂化学范畴，但未明确孔/沟槽填充应用
+US-7510639-B2,US,2009-03-31,Leveler compounds,unknown,high,含整平剂混合物，沉积铜层并用于小孔
+US-7517444-B2,US,2009-04-14,Plating method and apparatus for controlling deposition on predetermined portions of a workpiece,damascene,low,摘要提及添加剂在腔体表面吸附及半导体结构，涉及填充
+US-7575666-B2,US,2009-08-18,Process for electrolytically plating copper,unknown,high,涉及铜电镀两步法及anti-suppressor含硫添加剂化学
+US-7579274-B2,US,2009-08-25,Method and compositions for direct copper plating and filing to form interconnects in the fabrication of semiconductor devices,damascene,low,半导体互连直接铜电镀填充，但未明示酸性硫酸铜
+US-7670465-B2,US,2010-03-02,Anolyte for copper plating,unknown,low,摘要称铜镀入半导体features
+US-7670950-B2,US,2010-03-02,Copper metallization of through silicon via,tsv,high,摘要为TSV铜电解沉积，含polarizers/depolarizers
+US-7786303-B2,US,2010-08-31,Acidic bath for electrolytically depositing a copper deposit containing halogenated or pseudohalogenated monomeric phenazinium compounds,unknown,low,(JSON截断，靠正则兜底)
+US-7812262-B2,US,2010-10-12,Multilayer printed circuit board,pcb_via,high,多层PCB via-hole填充，含leveling agent和brightener
+US-7815786-B2,US,2010-10-19,Copper electrodeposition in microelectronics,damascene,high,摘要含亚微米互连特征、超填充、抑制剂化合物，属大马士革铜填充添加剂
+US-7850836-B2,US,2010-12-14,Method of electro-depositing a conductive material in at least one through-hole via of a semiconductor substrate,tsv,high,半导体through-hole via内电沉积，填充并降低深宽比
+US-7964506-B1,US,2011-06-21,Two step copper electroplating process with anneal for uniform across wafer deposition and void free filling on ruthenium coated wafers,damascene,high,摘要称void free filling、fills features及copper interconnect
+US-8053355-B2,US,2011-11-08,Methods and systems for low interfacial oxide contact between barrier and copper metallization,damascene,low,摘要提及gapfill copper层，但未明确酸性硫酸铜电镀
+US-8058164-B2,US,2011-11-15,Methods of fabricating electronic devices using direct copper plating,damascene,high,摘要提及gapfill copper电镀填充及种子层，属大马士革铜填充
+US-8114263-B2,US,2012-02-14,"Polyvinylammonium compound, method of manufacturing same, acidic solution containing said compound and method of electrolytically depositing a copper deposit",unknown,low,摘要提及酸性溶液电沉积铜及聚乙烯铵化合物，属添加剂化学
+US-8268155-B1,US,2012-09-18,Copper electroplating solutions with halides,damascene,high,半导体衬底铜电镀液含抑制剂、氯离子及溴/碘离子添加剂
+US-8268158-B2,US,2012-09-18,Plating bath and method,unknown,high,铜电镀浴含整平剂咪唑环氧化物反应产物
+US-8454815-B2,US,2013-06-04,Plating bath and method,damascene,high,铜电镀液含整平剂，沉积基本平坦铜层
+US-8747643-B2,US,2014-06-10,Plating bath and method,unknown,high,铜镀液含整平剂，沉积铜层基本平坦
+US-8771495-B2,US,2014-07-08,Method and composition for electrodeposition of copper in microelectronics with dipyridyl-based levelers,damascene,high,铜电镀via填充，使用dipyridyl leveler
+US-8779547-B2,US,2014-07-15,Electroplating methods for fabricating integrated circuit devices and devices fabricated thereby,damascene,high,摘要提及suppressor浓度梯度与recess填充均匀性
+US-8784636-B2,US,2014-07-22,Plating apparatus and plating method,tsv,high,摘要提及via holes填充及电镀，属TSV填充
+US-9109295-B2,US,2015-08-18,Electrolyte concentration control system for high rate electroplating,tsv,high,摘要明确填充TSV等高深宽比凹槽
+US-9435045-B2,US,2016-09-06,"Reaction products of guanidine compounds or salts thereof, polyepoxides and polyhalogens",other,high,摘要提及用作铜电镀整平剂，属添加剂化学
+US-9506158-B2,US,2016-11-29,Method for copper plating,pcb_via,high,摘要提及leveller添加剂及填充recessed structures，用于PCB和半导体基板
+US-9512534-B2,US,2016-12-06,Copper filling-up method,other,high,酸性硫酸铜电镀填充高深宽比非通孔，含光亮剂与共聚物添加剂
+US-9598787-B2,US,2017-03-21,Method of filling through-holes,pcb_via,high,PCB通孔填充，酸铜浴含光亮剂、整平剂
+US-9611560-B2,US,2017-04-04,Sulfonamide based polymers for copper electroplating,unknown,high,摘要称聚合物用作铜电镀浴整平剂，属添加剂化学
+US-9617647-B2,US,2017-04-11,Composition for metal plating comprising suppressing agent for void free submicron feature filling,unknown,high,suppressing agent用于void free submicron feature filling
+US-9631292-B2,US,2017-04-25,Composition for metal electroplating comprising an additive for bottom-up filling of though silicon vias and interconnect features,tsv,high,标题明确bottom-up filling of through silicon vias，摘要为电镀添加剂
+US-9637833-B2,US,2017-05-02,Copper electroplating solution and method of copper electroplating,unknown,high,含—X—S—Y—化合物，可形成good filled vias
+US-9640431-B2,US,2017-05-02,Method for via plating with seed layer,damascene,high,摘要提及via/trench开口、种子层及电镀填充，属大马士革填充
+US-9704784-B1,US,2017-07-11,Method of integrating a copper plating process in a through-substrate-via (TSV) on CMOS wafer,tsv,high,标题含copper plating process与TSV，摘要为TSV互连形成
+US-9809891-B2,US,2017-11-07,Plating method,unknown,low,铜电镀浴填充vias，无空洞；未明确酸性硫酸铜及孔型
+US-9816193-B2,US,2017-11-14,Configuration and method of operation of an electrodeposition system for improved process stability and performance,damascene,low,摘要提及accelerator和wafer电镀，但未明确孔填充
+US-9856572-B2,US,2018-01-02,Additive for reducing voids after annealing of copper plating with through silicon via,tsv,high,TSV铜电镀添加剂，减少退火后微空洞
+US-9869029-B2,US,2018-01-16,Composition for metal plating comprising suppressing agent for void free submicron feature filling,damascene,high,摘要提及无空洞亚微米特征填充及抑制剂添加剂
+US-RE49202-E,US,2022-09-06,Copper electrodeposition in microelectronics,damascene,high,半导体亚微米互连Cu超填充，含抑制剂聚醚
+WO-0111932-A1,WO,2001-02-15,"Electroplating solution, method for fabricating multilayer printed wiring board using the solution, and multilayer printed wiring board",pcb_via,high,摘要提及via hole顶面齐平，电镀液含整平剂和光亮剂
+WO-0121294-A2,WO,2001-03-29,Pattern dependent surface profile evolution of electrochemically deposited metal,damascene,high,铜互连凹槽填充，含有机添加剂与反向电镀抑制凸起
+WO-0129878-A3,WO,2001-12-06,Sequential electrodeposition of metals using modulated electric fields for manufacture of circuit boards having features of different sizes,pcb_via,high,电路板凹槽金属电沉积，脉冲反向电流填充
+WO-0181043-A1,WO,2001-11-01,Process to minimize and/or eliminate conductive material coating over the top surface of a patterned substrate and layer structure made thereby,unknown,low,(JSON截断，靠正则兜底)
+WO-02063069-A2,WO,2002-08-15,Methods and systems for electro-or electroless-plating of metal in high-aspect ratio features,other,high,高深宽比特征超填充，涉及电沉积金属
+WO-02068727-A2,WO,2002-09-06,"Copper-plating solution, plating method and plating apparatus",other,high,摘要提及填充高深宽比细凹槽，属酸性硫酸铜电镀填充
+WO-02069380-A2,WO,2002-09-06,Atomically thin highly resistive barrier layer in a copper via,damascene,high,铜电镀填充通孔，涉及dual-damascene结构
+WO-03029779-A2,WO,2003-04-10,Improved method for analysis of three organic additives in an acid copper plating bath,damascene,high,酸性铜电镀添加剂分析，用于半导体芯片超细线路
+WO-03029779-A3,WO,2003-10-30,Improved method for analysis of three organic additives in an acid copper plating bath,damascene,high,酸性硫酸铜电镀添加剂分析，用于半导体芯片超细线路
+WO-03033775-A1,WO,2003-04-24,Method of copper-plating small-diameter holes,unknown,high,铜硫酸盐镀液含硫化合物和表面活性剂，镀小孔内部
+WO-03058696-A1,WO,2003-07-17,Method of producing metal film,damascene,high,铜镀膜添加剂实现bottom-up fill/over-fill，涉及布线沟槽
+WO-03083182-A2,WO,2003-10-09,Process window for gap-fill on very high aspect ratio structures using additives in low acid copper baths,other,high,低酸铜镀液含抑制剂/加速剂/整平剂，用于高深宽比无空洞填充
+WO-2004003935-A3,WO,2004-04-01,Cu ecp planarization by insertion of polymer treatment step between gap fill and bulk fill steps,unknown,high,Cu ECP gap fill及suppressor处理，属填充/添加剂
+WO-2004016829-A2,WO,2004-02-26,Electrolytic copper plating solutions,pcb_via,high,摘要提及trenches、vias、through-holes、microvias金属化
+WO-2004053202-A1,WO,2004-06-24,Methods for forming copper interconnect structures by co-plating of noble metals and structures formed thereby,damascene,high,摘要提及在介质层开口中电镀铜-贵金属合金形成互连
+WO-2004061162-A1,WO,2004-07-22,Plating solutions for electrochemical or chemical deposition of copper interconnects and methods therefor,damascene,high,铜互连电镀液，涉及互连沉积
+WO-2005040459-A2,WO,2005-05-06,Electroplating compositions and methods for electroplating,unknown,high,填充半导体沟槽/接触孔，铜硫酸组合物含加速剂/抑制剂/整平剂
+WO-2005066391-A1,WO,2005-07-21,Copper electrodeposition in microelectronics,unknown,high,含取代吡啶聚合物整平剂，属添加剂化学
+WO-2005108650-A1,WO,2005-11-17,Methods and apparatus for determining organic component concentrations in an electrolytic solution,other,low,铜电镀液有机添加剂浓度检测，与添加剂化学相关
+WO-2005118918-A2,WO,2005-12-15,Efficient analysis of organic additives in an acid copper plating bath,unknown,high,酸铜镀液抑制剂/加速剂CVS分析，属添加剂化学
+WO-2006032346-A1,WO,2006-03-30,"Galvanic process for filling through-holes with metals, in particular of printed circuit boards with copper",pcb_via,high,摘要明确PCB通孔以铜电镀填充
+WO-2006060520-A2,WO,2006-06-08,Membrane-limited selective electroplating of a conductive surface,damascene,high,摘要提及铜互连填入凹陷形貌，用于半导体介质层
+WO-2006069369-A2,WO,2006-06-29,A method for constructing contact formations,unknown,high,含SPS/MPS加速剂与PEG、硫酸，属酸性铜添加剂化学
+WO-2006069369-A3,WO,2007-04-12,A method for constructing contact formations,other,high,电解液含硫酸、SPS加速剂、PEG抑制剂，用于接触孔填充
+WO-2007034116-A2,WO,2007-03-29,Electroplating composition for coating a substrate surface with a metal,damascene,high,摘要提及集成电路互连制造中铜扩散阻挡层，属大马士革工艺
+WO-2007130710-B1,WO,2008-02-07,Copper electrodeposition in microelectronics,damascene,high,亚微米互连特征，suppressor聚醚，bottom-up沉积
+WO-2008049019-A2,WO,2008-04-24,Copper deposition for filling features in manufacture of microelectronic devices,damascene,high,摘要提及填充半导体集成电路特征，铜电镀填充
+WO-2008049019-A3,WO,2008-07-03,Copper deposition for filling features in manufacture of microelectronic devices,damascene,high,摘要提及填充半导体集成电路特征，铜电镀填充
+WO-2008112086-A2,WO,2008-09-18,Electroplating process,damascene,high,铜互连填入介质凹槽，对应大马士革填充
+WO-2009018581-A1,WO,2009-02-05,Copper metallization of through silicon via,tsv,high,标题为through silicon via，摘要电解铜沉积组合物
+WO-2009020792-A2,WO,2009-02-12,Electroplating aqueous solution and method of making and using same,unknown,high,摘要含铜、加速剂、抑制剂，属添加剂化学
+WO-2009020792-A3,WO,2009-04-02,Electroplating aqueous solution and method of making and using same,unknown,high,含铜、加速剂与抑制剂配方，属添加剂化学
+WO-2009029268-A1,WO,2009-03-05,Detection of additive breakdown products in acid copper plating baths,unknown,high,酸性铜电镀液整平剂分解产物检测
+WO-2009132861-A2,WO,2009-11-05,"Aqueous, acid bath and method for the electrolytic deposition of copper",pcb_via,high,摘要提及盲微孔和沟槽填充，含光亮剂和整平剂
+WO-2009141551-A2,WO,2009-11-26,Electroplating composition and process for coating a semiconductor substrate using said composition,tsv,high,摘要提及through-via铜填充及电镀液成分
+WO-2010062822-A2,WO,2010-06-03,Electrodeposition of copper in microelectronics with dipyridyl-based levelers,tsv,high,摘要提及via feature填充及dipyridyl整平剂
+WO-2010062822-A3,WO,2011-08-11,Electrodeposition of copper in microelectronics with dipyridyl-based levelers,tsv,high,摘要提及via feature填充及dipyridyl整平剂
+WO-2010115757-A1,WO,2010-10-14,Composition for metal plating comprising suppressing agent for void free submicron feature filling,damascene,high,金属电镀组合物含抑制剂用于亚微米无空洞填充
+WO-2010138465-A2,WO,2010-12-02,Pulse sequence for plating on thin seed layers,damascene,high,摘要提及bottom up fill inside features，属孔填充
+WO-2010138465-A3,WO,2011-02-24,Pulse sequence for plating on thin seed layers,damascene,high,摘要提及bottom up fill inside features，涉及孔填充
+WO-2011012462-A2,WO,2011-02-03,Composition for metal plating comprising suppressing agent for void free submicron feature filling,unknown,low,含suppressing agent用于void free submicron feature filling
+WO-2011018478-A1,WO,2011-02-17,"Electrolyte and method for the electroplating of copper on a barrier layer, and semiconductor substrate obtained with said method",damascene,high,铜电镀电解质含抑制剂，用于半导体阻挡层
+WO-2011036158-A2,WO,2011-03-31,Wafer pretreatment for copper electroplating,damascene,high,wafer上via/trench铜电镀预处理
+WO-2011135673-A1,WO,2011-11-03,Novel compound and use thereof,tsv,high,摘要提及填充高深宽比通孔，含镀铜添加剂叔胺化合物
+WO-2011135716-A1,WO,2011-11-03,Novel compound and use thereof,tsv,high,摘要提及填充高深宽比通孔及镀铜添加剂
+WO-2011151785-A1,WO,2011-12-08,Composition for metal electroplating comprising leveling agent,unknown,low,金属电镀组合物含整平剂，但摘要未明确酸性硫酸铜或孔填充
+WO-2011154493-A1,WO,2011-12-15,Copper-electroplating composition and process for filling a cavity in a semiconductor substrate using this composition,tsv,high,填充半导体through-via，含thiodiglycolic acid
+WO-2012040734-A2,WO,2012-03-29,Barrier layers,damascene,high,摘要提及trench或via填充铜互连，属大马士革
+WO-2012146591-A1,WO,2012-11-01,Aqueous acidic bath for electrolytic deposition of copper,pcb_via,high,摘要明确用于填充盲微孔、通孔和沟槽
+WO-2012175249-A1,WO,2012-12-27,Method for copper plating,pcb_via,high,摘要提及leveller添加剂及填充recessed structures，用于PCB
+WO-2013092131-A1,WO,2013-06-27,Method for combined through-hole plating and via filling,pcb_via,high,铜电镀填充盲微孔和通孔，用于PCB制造
+WO-2014044942-A1,WO,2014-03-27,Electrolyte and method for electrodepositing copper onto a barrier layer,damascene,high,抑制剂/加速剂实现窄沟槽bottom-up filling
+WO-2014157206-A1,WO,2014-10-02,Method for manufacturing multilayer wiring substrate,pcb_via,high,摘要提及via hole填充用电解填充镀层
+WO-2014162875-A1,WO,2014-10-09,"Additive for copper electroplating bath, copper electroplating bath containing said additive, and copper electroplating method using said copper electroplating bath",damascene,low,铜电镀添加剂用于填充细沟槽/孔并抑制空洞，属填充添加剂化学
+WO-2015017957-A1,WO,2015-02-12,一种用于3d铜互连高深宽比硅通孔技术微孔电镀填铜方法,tsv,high,硅通孔微孔电镀填铜，高深宽比TSV填充
+WO-2015017960-A1,WO,2015-02-12,一种用于减少硅通孔技术镀铜退火后空洞的添加剂,tsv,high,涉及硅通孔技术镀铜添加剂及整平剂抑制剂
+WO-2015096347-A1,WO,2015-07-02,Leveling composition and method for electrodeposition of metals in microelectronics,unknown,low,摘要为微电子金属电镀用“leveling composition”，属添加剂化学但未提铜或填充
+WO-2016042485-A1,WO,2016-03-24,Levelers for copper deposition in microelectronics,unknown,high,铜沉积整平剂化学，摘要含leveler/copper
+WO-2016073658-A1,WO,2016-05-12,Bottom-up electrolytic via plating method,tsv,high,涉及through-via底部填充电镀方法
+WO-2016163049-A1,WO,2016-10-13,Multilayer wiring board manufacturing method,pcb_via,high,多层线路板通孔电解填充镀，属PCB微孔填充
+WO-2016169952-A1,WO,2016-10-27,Electrolytic copper plating bath compositions and a method for their use,pcb_via,high,酸性铜电镀液含胍基化合物，用于PCB凹槽填充
+WO-2017042334-A1,WO,2017-03-16,Copper plating bath composition and method for deposition of copper,other,high,酸性铜电镀液添加剂，用于填充凹陷结构及铜柱
+WO-2017059562-A1,WO,2017-04-13,Copper electroplating baths containing compounds of reaction products of amines and polyacrylamides,unknown,high,摘要称反应产物作levelers，属铜电镀添加剂化学
+WO-2017090563-A1,WO,2017-06-01,"Acidic copper plating solution, acidic copper plated product, and method for producing semiconductor device",unknown,high,酸性铜镀液含阳离子聚合物及含硫添加剂
+WO-2017127197-A1,WO,2017-07-27,Process and chemistry of plating of through silicon vias,tsv,high,标题含through silicon vias，摘要涉及电镀填充硅通孔
+WO-2017159965-A1,WO,2017-09-21,Organic additive for electrolytic copper plating for forming high-flatness copper-plated film and electrolytic copper plating solution containing same,unknown,high,含至少两种整平剂，用于图案铜膜平坦化
+WO-2017217234-A1,WO,2017-12-21,Halogen-free or low-halogen electrolytic hole-filling copper plating bath,pcb_via,high,用于盲孔填充，含抑制剂、整平剂和加速剂
+WO-2018057590-A1,WO,2018-03-29,Copper deposition in wafer level packaging of integrated circuits,other,high,摘要提及铜电沉积组合物含抑制剂和整平剂，用于晶圆级封装铜凸块/柱
+WO-2018057707-A1,WO,2018-03-29,Copper electrodeposition in microelectronics,damascene,high,摘要称用于半导体集成电路超填充亚微米特征，含抑制剂添加剂
+WO-2018095133-A1,WO,2018-05-31,Method for preparing electroplating copper layer with preferred growth orientation,other,high,含湿润剂、光亮剂、非染料整平剂配方
+WO-2018145919-A1,WO,2018-08-16,"Pyridinium compounds, a synthesis method therefor, metal or metal alloy plating baths containing said pyridinium compounds and a method for use of said metal or metal alloy plating baths",damascene,high,吡啶鎓镀液用于dual damascene填充
+WO-2018228821-A1,WO,2018-12-20,Aqueous acidic copper electroplating bath and method for electrolytically depositing of a copper coating,unknown,high,酸性铜电镀液含SPS类硫化物及胺类添加剂
+WO-2019026578-A1,WO,2019-02-07,Positive electrode for electrolytic copper plating and electrolytic copper plating apparatus using same,pcb_via,high,摘要提及via-filling特性及酸性镀铜液含二硫化物
+WO-2019075898-A1,WO,2019-04-25,Three-step pre-wetting method in through-silicon-via electroplating,tsv,high,TSV电镀预润湿，含种子铜层
+WO-2019091721-A1,WO,2019-05-16,"Plating compositions for electrolytic copper deposition, its use and a method for electrolytically depositing a copper or copper alloy layer onto at least one surface of a substrate",unknown,high,含苯并噻唑、吩嗪染料等铜电镀添加剂配方
+WO-2019191523-A1,WO,2019-10-03,Copper electrodeposition on cobalt lined features,damascene,low,摘要提及晶圆特征覆盖钴层并电镀铜层，涉及填充
+WO-2020181875-A1,WO,2020-09-17,"Heterocyclic pyrrolo-pyrrole-dione quaternary ammonium salt compound, and preparation method therefor and use thereof",unknown,high,摘要称其用作酸铜电镀整平剂，属添加剂化学
+WO-2020235406-A1,WO,2020-11-26,"Plating method, insoluble anode for plating, and plating device",unknown,low,(JSON截断，靠正则兜底)
+WO-2021022292-A1,WO,2021-02-04,Differential contrast plating for advanced packaging applications,other,high,电镀填充不同深度特征，涉及加速剂、整平剂
+WO-2021032776-A1,WO,2021-02-25,Method of preparing a high density interconnect printed circuit board including microvias filled with copper,pcb_via,high,摘要含microvias filled with copper及电沉积铜填充
+WO-2021066412-A1,WO,2021-04-08,Method for measuring concentration of additive breakdown products included in plating solution,other,low,电镀液添加剂分解产物MPS/Cu+测量，属添加剂化学
+WO-2021066415-A1,WO,2021-04-08,Cell for measuring concentration of additive breakdown production in plating solution,unknown,low,测量铜电镀液中MPS分解产物
+WO-2021202392-A1,WO,2021-10-07,Leveling compound control,damascene,high,摘要提及抑制剂/整平剂浓度调整及半导体衬底电镀
+WO-2021214255-A1,WO,2021-10-28,Acidic aqueous composition for electrolytically depositing a copper deposit,unknown,high,酸性铜电镀组合物，含suppressor添加剂化学
+WO-2021236398-A1,WO,2021-11-25,Electroplating nanotwinned and non-nanotwinned copper features,damascene,high,电镀铜部分填充介电层凹槽，形成via/RDL结构
+WO-2022002899-A1,WO,2022-01-06,Copper electroplating bath,unknown,high,酸性铜镀液含ureylene聚合物，用于填充凹槽结构
+WO-2022012932-A1,WO,2022-01-20,Composition for copper electroplating on a cobalt seed,unknown,low,(JSON截断，靠正则兜底)
+WO-2022245576-A9,WO,2023-10-12,Single step electrolytic method of filling through holes in printed circuit boards and other substrates,pcb_via,high,酸铜电解液填充through-holes和blind micro-vias
+WO-2022265047-A1,WO,2022-12-22,Method for manufacturing wiring board and layered plate,pcb_via,high,铜电镀填充第一及第二开口，属PCB微孔填充
+WO-2023028015-A1,WO,2023-03-02,Electrochemical depositions of nanotwin copper materials,other,high,摘要提及在开口中电镀金属，涉及孔填充，但未明确酸性硫酸铜
+WO-2023052254-A1,WO,2023-04-06,Composition for copper electrodeposition comprising a polyaminoamide type leveling agent,unknown,high,铜电镀组合物含polyaminoamide整平剂，属添加剂化学
+WO-2023080250-A1,WO,2023-05-11,"Acidic electrolytic copper plating liquid, method for forming preform layer, method for producing joining sheet, method for producing joining substrate, and method for producing joined body",other,high,酸性电解铜液含唑类铜离子电沉积抑制剂，属添加剂化学
+WO-2023166552-A1,WO,2023-09-07,Plating solution containing sulfonio group-containing ether compound,unknown,high,摘要称via filling且含铜盐与磺鎓醚添加剂
+WO-2024061290-A1,WO,2024-03-28,"Leveling agent, electroplating composition, and use thereof",other,high,整平剂用于孔槽无缺陷高平整度填充
+WO-2024081584-A1,WO,2024-04-18,Composition and method for nanotwinned copper formation,unknown,high,铜电解液含整平剂/加速剂等添加剂化学，未提填充
+WO-2024158677-A1,WO,2024-08-02,Low temperature hybrid bonding metallization,tsv,high,摘要提及via内铜电镀及nanotwin copper层
+WO-2024211148-A1,WO,2024-10-10,Quantitation of unstable reaction product or breakdown product without usage of standard chemical,other,high,SPS为酸性铜电镀添加剂，涉及其定量分析
+WO-2025026863-A1,WO,2025-02-06,Composition for copper electroplating on a metal seed,unknown,low,酸性铜电镀含环氧丙烷取代胺添加剂
+WO-2025106211-A3,WO,2025-06-19,Methods for processing silica-containing substrate for filling vias with metal,tgv,high,摘要提及含硅基板通孔金属填充电镀，对应TGV
+WO-2025173986-A1,WO,2025-08-21,Organic additive for electrolytic copper plating comprising two types of levelers and electrolytic copper plating solution comprising same,unknown,high,含两类levelers的电解铜镀液添加剂配方，属添加剂化学
+WO-2025260533-A1,WO,2025-12-26,"Additive for plating solution and preparation method therefor, and nanotwinned copper electroplating solution and use thereof",unknown,low,摘要提及填充效果与镀液添加剂，但未明确孔/沟槽填充类型
+WO-2026004409-A1,WO,2026-01-02,Copper sulfate plating solution,other,high,摘要含recess-filling及整平剂添加剂，属酸性铜填充化学

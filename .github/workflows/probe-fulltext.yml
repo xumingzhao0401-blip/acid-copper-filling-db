@@ -1,0 +1,25 @@
+name: probe-fulltext
+
+# One-off probe: check full-text availability in the BigQuery public
+# dataset for already-screened relevant records. Prints to log only.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: google-github-actions/auth@v2
+        with:
+          credentials_json: ${{ secrets.GCP_SA_KEY }}
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install deps
+        run: pip install google-cloud-bigquery
+      - name: Probe full text availability
+        run: python scripts/probe_fulltext.py
