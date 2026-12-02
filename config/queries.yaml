@@ -1,0 +1,50 @@
+# 检索口径 v0.1 — 改口径只改本文件，不改代码
+# 用法：CPC 分类号（粗筛） × 关键词（细筛） 双保险；中英文各一组
+
+scope:
+  description: 酸性硫酸盐镀铜填充（大马士革 / TSV / TGV / PCB 微孔）
+  countries: [CN, US, WO, EP, JP, KR, TW]
+  # 首跑全量年份，后续增量按 publication_date > watermark
+  year_from: 2000
+
+cpc_include:
+  # C25D 电镀主类（子号首跑后按实际命中再增删）
+  - C25D3/38    # 电镀铜及铜合金
+  - C25D5/18    # 脉冲电镀
+  - C25D7/12    # 电镀半导体器件
+  - C25D5/02    # 选择性/局部电镀
+  # 半导体互连电镀成形
+  - H01L21/288  # 用电镀形成互连/电极
+keywords_en:
+  - acid copper electroplating
+  - copper superfilling
+  - bottom-up filling
+  - damascene copper
+  - TSV copper filling
+  - through glass via electroplating
+  - copper electroplating additive
+  - suppressor accelerator leveler
+  - SPS PEG chloride
+keywords_cn:
+  - 酸性镀铜
+  - 电镀铜填充
+  - 超填充
+  - 自下而上填充
+  - 硅通孔 电镀
+  - 玻璃通孔 电镀
+  - 电镀铜添加剂
+  - 抑制剂 加速剂 整平剂
+  - 通孔电镀 分散能力
+
+exclude_keywords:
+  # 砍掉明显离题的大头（首跑后按误杀/漏网情况调整）
+  - electroless   # 化学镀另成体系，不混入（TGV 种子层相关条目在人工复核时捞回）
+  - electroforming jewelry
+  - wastewater
+
+funnel_targets:
+  # 漏斗各层预期量级（首跑实测后回填真实值）
+  harvest: null
+  after_family_dedup: null
+  after_classify: null
+  after_extract: null

@@ -1,2 +1,46 @@
-# acid-copper-filling-db
-酸铜填充电镀信息库：大马士革/TSV/TGV/PCB微孔的公开论文与专利数据，按统一字段结构化 | Structured dataset of acid copper filling (damascene/TSV/TGV/PCB vias) from public papers &amp; patents
+# Acid Copper Filling DB — 酸铜填充电镀信息库
+
+把散落在论文和专利里的酸性镀铜填充数据，按统一字段整理成可查、可比、可建模的结构化数据集。
+
+覆盖同属「酸铜填充」家族的四类应用：
+
+- **大马士革（Damascene）**：晶圆沟槽/通孔超填充
+- **TSV**：硅通孔填充
+- **TGV**：玻璃通孔填充
+- **PCB 微孔/通孔**：盲孔、通孔电镀填充
+
+四者共用同一套化学（硫酸铜–硫酸–Cl⁻ + 抑制剂/加速剂/整平剂三组分），差异在尺度、基底与传质条件。字段设计因此分两层：公共层共用、应用层分开（见 `SCHEMA.md`）。
+
+## 原则
+
+1. **每条数据必须有出处**：专利号或 DOI + 原文定位（页/实施例/表）。无出处不入库。
+2. **只收公开发表的数据**：论文、专利。不收任何未公开的内部数据。
+3. **缺失如实标空**：原文没写的参数留空并打缺失标记，不推测、不补全。
+4. **添加剂分两个口径**：浓缩液配制配方与工作液添加量分开记录，严禁混淆。
+5. **商品名/代号映射化学身份**：映射不出的标 `unknown`，不猜（例：只写代号而成分未公开者）。
+6. **不存论文/专利 PDF 原文**：只存元数据、抽取的事实数据与链接。
+
+## 数据流水线
+
+```
+定义查询 (config/queries.yaml)
+  → 批量收割 (scripts/harvest_bigquery.py，Google Patents 公共数据集)
+  → 专利族去重
+  → 规则 + DeepSeek 初筛 (scripts/classify.py)
+  → DeepSeek 按字段表抽取 (scripts/extract.py，强制附原文句)
+  → 自动质检 (scripts/validate.py：单位/范围/数字回查原文)
+  → 人工审核后合并入 data/
+```
+
+## 目录
+
+- `SCHEMA.md` — 字段表 v0.1（本项目的核心文件，先改它再改数据）
+- `config/queries.yaml` — 检索口径：CPC 分类号 + 中英文关键词
+- `data/` — 结构化数据（CSV，一行 = 一条实验/实施例记录）
+- `papers/` — 每篇文献/专利一篇笔记（Markdown，带出处定位）
+- `scripts/` — 收割、初筛、抽取、校验脚本
+- `docs/` — GitHub Pages 前台（后续）
+
+## 状态
+
+v0.1 骨架（2026-12-02）。字段表与流水线边用边改：先小样验证抽取质量，再放大批量。
