@@ -1,0 +1,44 @@
+name: weekly-harvest
+on:
+  schedule:
+    - cron: '17 3 * * 1'   # 每周一 03:17 UTC
+  workflow_dispatch: {}
+permissions:
+  contents: write
+  pull-requests: write
+jobs:
+  harvest:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - id: auth
+        uses: google-github-actions/auth@v2
+        with:
+          credentials_json: ${{ secrets.GCP_SA_KEY }}
+      - uses: google-github-actions/setup-gcloud@v2
+      - name: Incremental harvest since watermark
+        run: |
+          WM=$(cat data/watermark.txt)
+          TODAY=$(date -u +%F)
+          echo "watermark=$WM today=$TODAY"
+          bq query --use_legacy_sql=false --format=csv --max_rows=100000 \
+            "SELECT publication_number, country_code, publication_date, filing_date, family_id,
+                    (SELECT t.text FROM UNNEST(title_localized) t WHERE t.language IN ('en','zh') LIMIT 1) AS title,
+                    ARRAY_TO_STRING(ARRAY(SELECT c.code FROM UNNEST(cpc) c), ';') AS cpc_codes
+             FROM \`patents-public-data.patents.publications\`
+             WHERE publication_date > CAST(REPLACE('$WM','-','') AS INT64)
+               AND publication_date <= CAST(REPLACE('$TODAY','-','') AS INT64)
+               AND country_code IN ('CN','US','WO','EP','JP','KR','TW')
+               AND EXISTS (SELECT 1 FROM UNNEST(cpc) c
+                           WHERE c.code LIKE 'C25D3/38%' OR c.code LIKE 'C25D5/18%'
+                              OR c.code LIKE 'C25D7/12%' OR c.code LIKE 'H01L21/288%')" \
+            > data/incremental/inc_${TODAY}.csv
+          wc -l data/incremental/inc_${TODAY}.csv
+          echo "$TODAY" > data/watermark.txt
+      - name: Open PR with new rows
+        uses: peter-evans/create-pull-request@v6
+        with:
+          commit-message: 'weekly incremental harvest'
+          title: '每周增量收割'
+          body: '自动收割水位日之后的新公开题录，等待人工审阅合并。'
+          branch: auto-harvest
