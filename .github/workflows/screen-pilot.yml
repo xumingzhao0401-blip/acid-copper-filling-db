@@ -9,6 +9,10 @@ on:
         description: 'How many random records to screen'
         default: '1000'
         required: true
+      tag:
+        description: 'Suffix to keep runs separate, e.g. -r2'
+        default: ''
+        required: false
 
 permissions:
   contents: write
@@ -31,19 +35,19 @@ jobs:
         env:
           DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
           PILOT_LIMIT: ${{ inputs.limit }}
-          SCREEN_OUT: data/screening/screen_${{ inputs.limit }}.csv
+          SCREEN_OUT: data/screening/screen_${{ inputs.limit }}${{ inputs.tag }}.csv
         run: python scripts/screen_pilot.py
       - name: Remove credentials file before PR
         run: rm -f gha-creds-*.json
       - name: Open PR with screening results
         uses: peter-evans/create-pull-request@v6
         with:
-          branch: auto-screen-${{ inputs.limit }}
-          title: 初筛 ${{ inputs.limit }} 条
+          branch: auto-screen-${{ inputs.limit }}${{ inputs.tag }}
+          title: 初筛 ${{ inputs.limit }} 条${{ inputs.tag }}
           commit-message: 'screening: ${{ inputs.limit }} random records classified'
           body: |
             DeepSeek 初筛：从 34,836 条题录中随机抽 ${{ inputs.limit }} 条，
             按标题+摘要判断是否酸铜填充相关。结果见 data/screening/ 目录。
             人工抽查误判后再决定是否放量。
           add-paths: |
-            data/screening/screen_${{ inputs.limit }}.csv
+            data/screening/screen_${{ inputs.limit }}${{ inputs.tag }}.csv
