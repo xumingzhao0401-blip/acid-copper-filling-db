@@ -18,24 +18,8 @@ jobs:
       - uses: google-github-actions/setup-gcloud@v2
       - name: Incremental harvest since watermark
         run: |
-          WM=$(cat data/watermark.txt)
-          mkdir -p data/incremental
-          TODAY=$(date -u +%F)
-          echo "watermark=$WM today=$TODAY"
-          bq query --use_legacy_sql=false --format=csv --max_rows=100000 \
-            "SELECT publication_number, country_code, publication_date, filing_date, family_id,
-                    (SELECT t.text FROM UNNEST(title_localized) t WHERE t.language IN ('en','zh') LIMIT 1) AS title,
-                    ARRAY_TO_STRING(ARRAY(SELECT c.code FROM UNNEST(cpc) c), ';') AS cpc_codes
-             FROM \`patents-public-data.patents.publications\`
-             WHERE publication_date > CAST(REPLACE('$WM','-','') AS INT64)
-               AND publication_date <= CAST(REPLACE('$TODAY','-','') AS INT64)
-               AND country_code IN ('CN','US','WO','EP','JP','KR','TW')
-               AND EXISTS (SELECT 1 FROM UNNEST(cpc) c
-                           WHERE c.code LIKE 'C25D3/38%' OR c.code LIKE 'C25D5/18%'
-                              OR c.code LIKE 'C25D7/12%' OR c.code LIKE 'H01L21/288%')" \
-            > data/incremental/inc_${TODAY}.csv
-          wc -l data/incremental/inc_${TODAY}.csv
-          echo "$TODAY" > data/watermark.txt
+          pip install -q google-cloud-bigquery
+          python3 scripts/bq_incremental.py
       - name: Open PR with new rows
         uses: peter-evans/create-pull-request@v6
         with:
