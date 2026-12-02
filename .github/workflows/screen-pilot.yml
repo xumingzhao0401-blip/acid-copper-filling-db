@@ -1,9 +1,14 @@
 name: screen-pilot
 
-# Manual pilot: classify a random 100-record sample from the BigQuery
-# harvest table with DeepSeek, commit results as a PR for human review.
+# Manual screening: classify a random sample from the BigQuery harvest
+# table with DeepSeek, commit results as a PR for human review.
 on:
   workflow_dispatch:
+    inputs:
+      limit:
+        description: 'How many random records to screen'
+        default: '1000'
+        required: true
 
 permissions:
   contents: write
@@ -22,21 +27,23 @@ jobs:
           python-version: '3.12'
       - name: Install deps
         run: pip install google-cloud-bigquery
-      - name: Run pilot screening (100 records)
+      - name: Run screening
         env:
           DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
+          PILOT_LIMIT: ${{ inputs.limit }}
+          SCREEN_OUT: data/screening/screen_${{ inputs.limit }}.csv
         run: python scripts/screen_pilot.py
       - name: Remove credentials file before PR
         run: rm -f gha-creds-*.json
       - name: Open PR with screening results
         uses: peter-evans/create-pull-request@v6
         with:
-          branch: auto-screen-pilot
-          title: 初筛试点 100 条
-          commit-message: 'screening pilot: 100 random records classified'
+          branch: auto-screen-${{ inputs.limit }}
+          title: 初筛 ${{ inputs.limit }} 条
+          commit-message: 'screening: ${{ inputs.limit }} random records classified'
           body: |
-            DeepSeek 初筛试点：从 34,836 条题录中随机抽 100 条，
-            按标题+摘要判断是否酸铜填充相关。结果见 data/screening/pilot_100.csv。
+            DeepSeek 初筛：从 34,836 条题录中随机抽 ${{ inputs.limit }} 条，
+            按标题+摘要判断是否酸铜填充相关。结果见 data/screening/ 目录。
             人工抽查误判后再决定是否放量。
           add-paths: |
-            data/screening/pilot_100.csv
+            data/screening/screen_${{ inputs.limit }}.csv

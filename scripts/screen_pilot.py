@@ -17,7 +17,8 @@ import urllib.error
 PROJECT = "nimble-album-516507-u4"
 TABLE = f"`{PROJECT}.harvest.raw_20261202`"
 LIMIT = int(os.environ.get("PILOT_LIMIT", "100"))
-OUT = "data/screening/pilot_100.csv"
+OUT = os.environ.get("SCREEN_OUT", "data/screening/pilot_100.csv")
+WORKERS = int(os.environ.get("SCREEN_WORKERS", "5"))
 API = "https://api.deepseek.com/chat/completions"
 
 SYSTEM = (
@@ -85,31 +86,33 @@ def main():
     rows = fetch_rows()
     print(f"fetched {len(rows)} rows")
     os.makedirs(os.path.dirname(OUT), exist_ok=True)
-    tot_in = tot_out = 0
+
+    def judge(row):
+        for m in models:
+            try:
+                verdict, usage = classify(api_key, m, row["title"], row["abstract"])
+                return verdict, usage
+            except urllib.error.HTTPError as e:
+                if e.code in (400, 404) and m != models[-1]:
+                    continue
+                raise
+            except Exception:
+                if m == models[-1]:
+                    return ({"relevant": "", "application": "",
+                             "confidence": "", "reason": "(调用失败，待重跑)"}, {})
+                continue
+
+    from concurrent.futures import ThreadPoolExecutor
+    with ThreadPoolExecutor(max_workers=WORKERS) as ex:
+        results = list(ex.map(judge, rows))
+    tot_in = sum(u.get("prompt_tokens", 0) for _, u in results)
+    tot_out = sum(u.get("completion_tokens", 0) for _, u in results)
     n_rel = 0
-    model_used = None
     with open(OUT, "w", newline="", encoding="utf-8") as f:
         w = csv.writer(f)
         w.writerow(["publication_number", "country", "pub_date", "title",
                     "relevant", "application", "confidence", "reason"])
-        for i, row in enumerate(rows):
-            verdict, usage = None, {}
-            for m in models:
-                try:
-                    verdict, usage = classify(api_key, m, row["title"], row["abstract"])
-                    model_used = m
-                    break
-                except urllib.error.HTTPError as e:
-                    if e.code in (400, 404) and m != models[-1]:
-                        continue
-                    raise
-                except Exception:
-                    if m == models[-1]:
-                        verdict = {"relevant": "", "application": "",
-                                   "confidence": "", "reason": "(调用失败，待重跑)"}
-                    continue
-            tot_in += usage.get("prompt_tokens", 0)
-            tot_out += usage.get("completion_tokens", 0)
+        for row, (verdict, usage) in zip(rows, results):
             raw_rel = verdict.get("relevant")
             rel = raw_rel if isinstance(raw_rel, bool) else ""
             if rel is True:
@@ -119,9 +122,6 @@ def main():
                         verdict.get("application", ""),
                         verdict.get("confidence", ""),
                         verdict.get("reason", "")])
-            if (i + 1) % 20 == 0:
-                print(f"  {i+1}/{len(rows)} done, relevant so far {n_rel}")
-    print(f"model: {model_used}")
     print(f"relevant: {n_rel}/{len(rows)}")
     print(f"tokens: prompt {tot_in}, completion {tot_out}, total {tot_in+tot_out}")
     if len(rows):
