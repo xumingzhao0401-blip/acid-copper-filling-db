@@ -1,0 +1,41 @@
+name: export-unscreened
+
+# One-off export: all harvest records NOT in screened_ids.txt, chunked
+# for external (manual/other-Muse) screening. Opens a PR with the
+# chunk files under data/screening/unscreened/.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  export:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: google-github-actions/auth@v2
+        with:
+          credentials_json: ${{ secrets.GCP_SA_KEY }}
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install deps
+        run: pip install google-cloud-bigquery
+      - name: Export unscreened chunks
+        run: python scripts/export_unscreened.py
+      - name: Remove credentials file before PR
+        run: rm -f gha-creds-*.json
+      - name: Open PR with unscreened chunks
+        uses: peter-evans/create-pull-request@v6
+        with:
+          branch: auto-export-unscreened
+          title: 未筛题录导出（供外部初筛）
+          commit-message: 'export: unscreened harvest records chunked for external screening'
+          body: |
+            data/screening/unscreened/ 下为全部未初筛题录（标题+摘要），
+            按专利号排序、每 250 条一个 chunk，manifest.csv 为清单。
+            排除名单 data/screening/screened_ids.txt 已更新为 12,451 条并集口径。
+          add-paths: |
+            data/screening/unscreened/
