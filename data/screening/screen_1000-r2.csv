@@ -1,0 +1,1001 @@
+publication_number,country,pub_date,title,relevant,application,confidence,reason
+JP-2011521105-A,JP,2011-07-21,,False,unknown,low,标题摘要均无内容，无法判断
+US-2023080331-A1,US,2023-03-16,Photodefined aperture plate and method for producing the same,False,other,high,摘要为aperture plate及aerosolizing液体，非孔填充
+US-2002134686-A1,US,2002-09-26,Method for the formation of copper wiring films,True,damascene,high,摘要提及在凹槽中形成铜膜并电镀填充，属铜互连填充
+US-2016072462-A1,US,2016-03-10,Traveling-wave amplifier,False,other,high,行波放大器，摘要无电镀或孔填充内容
+TW-201908530-A,TW,2019-03-01,Pollution-free electroplating solution for electroplating and preparation method thereof,False,other,high,摘要为离子液体电镀液，未提酸性硫酸铜或孔/沟槽填充
+TW-I686513-B,TW,2020-03-01,晶圓電鍍夾頭組件,False,other,high,電鍍夾頭組件屬設備結構，非孔填充或添加劑
+US-2018030599-A1,US,2018-02-01,"Method and device for producing metal patterns on a substrate for decorative and/or functional purposes, manufacture of objects incorporating said production and set of consumables used",False,other,high,仅提金属图案沉积，未提酸性硫酸铜或孔填充
+US-2010077547-A1,US,2010-04-01,Stainless Steel Plumbing Fixtures With Resistant Coatings,False,other,high,不锈钢水槽镀铬，与铜孔填充无关
+EP-4628626-A1,EP,2025-10-08,"Method for the manufacture of a corrosion-inhibiting coating for metals, coating thus obtainable and use thereof as a corrosion inhibitor for metals",False,other,high,摘要为金属防腐蚀涂层，非酸性硫酸铜电镀孔填充或添加剂
+CN-118284856-A,CN,2024-07-02,光阻剂的图案化方法和相关的图案化系统,False,unknown,high,光阻剂图案化，非酸性硫酸铜电镀填充
+KR-100890819-B1,KR,2009-04-06,"Process for electroplating metallic and metall matrix composite foils, coatings and microcomponents",False,other,high,涉及纳米晶金属箔/涂层微组件，非酸性硫酸铜孔填充
+US-2022316845-A1,US,2022-10-06,Plated Bismuth Shot,False,other,high,摘要为镀铋弹丸，非酸性硫酸铜孔填充
+CN-109056018-B,CN,2020-05-12,Ultrasonic wave reinforcing electroplating device,False,other,high,摘要为超声波强化电镀装置结构，未涉及酸性硫酸铜孔填充或添加剂
+KR-102929523-B1,KR,2026-02-20,,False,unknown,high,标题为None、摘要为空，无内容可判断
+US-2013098770-A1,US,2013-04-25,Plating bath and method,True,damascene,high,铜电镀液含整平剂，沉积基本平坦铜层
+CN-104024483-B,CN,2017-02-22,"Electrolytic Copper Foil, And Negative Electrode Collector For Secondary Battery",False,other,high,电解铜箔抗拉强度，非孔填充
+CN-110760881-B,CN,2021-03-26,Organic photocathode taking copper nanosheet as supporting framework and preparation method thereof,False,other,high,制备铜纳米片有机光阴极，非孔沟槽填充
+KR-101214421-B1,KR,2012-12-21,Reflow sn plated member,False,other,high,标题为锡镀件回流，未涉及酸性硫酸铜孔填充
+KR-20220109438-A,KR,2022-08-04,,False,unknown,low,标题为None、摘要为空，无内容可判断
+CN-120533360-A,CN,2025-08-26,一种冲孔镀锡铜带及其制备方法,False,other,high,涉及镀锡铜带及钝化层，非酸性硫酸铜填充
+KR-20140063854-A,KR,2014-05-27,"Electrolytic copper foil, and negative electrode collector for secondary battery",False,other,high,标题为电解铜箔及负极集流体，非孔填充
+US-8486234-B2,US,2013-07-16,Plating apparatus and plating method,False,other,high,电镀设备结构，涉及paddle搅拌，非孔填充或添加剂
+KR-20100020776-A,KR,2010-02-23,Method for fabrication of copper foam by electrodeposition,False,other,high,制备铜泡沫，非孔/沟槽填充
+EP-1225972-A4,EP,2006-08-30,Pattern dependent surface profile evolution of electrochemically deposited metal,True,unknown,low,无摘要；标题称pattern dependent surface profile evolution，疑涉图形填充形貌
+US-11655554-B2,US,2023-05-23,Method for preparing electrode of inductive component,False,other,high,电感元件电极电镀铜镍锡，非孔填充
+KR-20160084442-A,KR,2016-07-13,Electrochemical deposition apparatus with remote catholyte fluid management,False,other,high,标题为电沉积设备结构，非孔填充或添加剂
+CN-111373078-B,CN,2022-10-04,Plating apparatus and plating method,False,other,high,涉及电镀装置结构，非孔填充或添加剂
+CN-102083921-B,CN,2013-06-26,Method of preparing an electrical insulation film and application for the metallization of through-vias,False,tsv,high,摘要为绝缘膜制备，非酸性硫酸铜电镀填充
+EP-2682263-A3,EP,2016-10-26,Tin-plated copper-alloy material for terminal and method for producing the same,False,other,high,锡镀铜合金端子材料，非酸性硫酸铜孔填充
+KR-100469084-B1,KR,2005-02-02,METHOD FOR PLATING Ni-Fe-P ALLOY BY SULFAMATE BATH,False,other,high,Ni-Fe-P合金镀层，非酸性铜填充
+EP-2483454-A2,EP,2012-08-08,Copper electroplating composition,True,other,high,摘要提及抑制剂/加速剂/整平剂及微沟槽/通孔金属化
+KR-101736291-B1,KR,2017-05-16,Accessory and plating method of accessory,False,other,high,摘要为饰品装饰图案铜电镀，非孔填充
+JP-2016104897-A,JP,2016-06-09,"Photoelectrode, method of manufacturing the same, and photoelectrochemical reactor using the same",False,other,high,光电电极催化剂层电沉积，非铜互连孔填充
+US-2021156042-A1,US,2021-05-27,Method and apparatus for uniformly metallization on substrate,False,other,high,仅金属膜均匀沉积，非孔填充或添加剂
+US-9732433-B2,US,2017-08-15,Material and process for electrochemical deposition of nanolaminated brass alloys,False,other,high,摘要为纳米层状黄铜涂层，非酸性硫酸铜填充
+CN-114335257-B,CN,2022-08-19,"Preparation method of solar cell, solar cell module and power generation system",False,other,high,太阳能电池电极水平电镀，非孔填充
+JP-3257667-B2,JP,2002-02-18,,False,unknown,low,标题与摘要为空，无填充或添加剂信息
+KR-20230085200-A,KR,2023-06-13,,False,unknown,low,无标题与摘要内容，无法判断
+CN-118019879-A,CN,2024-05-10,具有含有颗粒的磨损保护层的活塞环、制造方法和用途,False,other,high,活塞环铁基磨损保护层，非酸性硫酸铜电镀填充
+US-9702044-B2,US,2017-07-11,"Method for regenerating plating liquid, plating method, and plating apparatus",False,other,high,摘要为铜镀钢废液再生，非孔填充或添加剂
+CN-110241445-A,CN,2019-09-17,A kind of efficient filling perforation acid copper plating solution and electronic chemical product additive,True,pcb_via,high,摘要提及PCB板盲孔填充及整平剂添加剂
+EP-2718483-A1,EP,2014-04-16,"Method for the treatment, by percolation, of a felt element by means of electrodeposition",False,other,high,摘要为毡件渗流电沉积金属化，非孔/沟槽填充
+CN-114799052-A,CN,2022-07-29,Manufacturing process of corrosion-resistant pressure-bearing steering gear casting,False,other,high,转向机铸件表面电镀，非孔填充
+KR-101961521-B1,KR,2019-03-22,Edgeless pulse plating and metal cleaning methods for solar cells,False,other,high,标题为太阳能电池脉冲电镀与金属清洗，非孔填充
+KR-102661578-B1,KR,2024-04-29,,False,unknown,low,标题与摘要均为空，无法判断
+CN-114686946-A,CN,2022-07-01,Copper-nano copper modified carbon nano tube composite coating and preparation method thereof,False,other,high,摘要为超疏水复合镀层，非孔/沟槽填充或添加剂化学
+US-2013216855-A1,US,2013-08-22,Carrier-attached copper foil,False,other,high,载体附铜箔及Ni/Cr中间层，属铜箔制造，非孔填充
+JP-7569202-B2,JP,2024-10-17,,False,unknown,low,标题为None，摘要为空，无法判断
+CN-113445115-A,CN,2021-09-28,Automatic calculation current-striking method for composite film electroplating,False,other,high,铜膜生产电镀电流计算，非孔填充
+CN-113614858-A,CN,2021-11-05,Oxide superconducting wire,False,other,high,Cu镀层用于超导线材稳定化层，非孔沟槽填充
+WO-2013087455-A1,WO,2013-06-20,Coating unit and method for coating workpieces,False,other,high,摘要仅涉及dip tank和电极供电设备结构，未提酸性硫酸铜或孔填充
+CN-102939339-A,CN,2013-02-20,Composition for metal electroplating comprising leveling agent,False,unknown,high,仅称金属电镀整平剂，未提酸性铜或孔填充
+CN-116427000-B,CN,2025-10-28,一种石墨烯-纳米孪晶铜复合材料的制备方法,False,other,high,制备复合材料提硬度热导率，非孔填充
+CN-110230078-A,CN,2019-09-13,The micro- increasing material manufacturing method of constrained electric field dynamic regulation electrochemistry,False,other,high,摘要为电化学微增材制造，调控电流密度提高微结构精度，未提孔槽填充或添加剂
+US-2005184369-A1,US,2005-08-25,"Tin-silver-copper plating solution, plating film containing the same, and method for forming the plating film",False,other,high,锡银铜镀液，非酸性硫酸铜孔填充
+US-2012118745-A1,US,2012-05-17,Low stress property modulated materials and methods of their preparation,False,other,high,摘要仅提低应力电沉积涂层，未涉酸性硫酸铜或孔填充
+KR-20260032617-A,KR,2026-03-09,,False,unknown,low,标题与摘要均为空，无法判断
+JP-4828672-B2,JP,2011-11-30,,False,unknown,low,标题为None、摘要为空，无内容可判断
+CN-120149424-A,CN,2025-06-13,一种功能集流体及其制备方法与应用,False,other,high,湿法电镀第二金属层，非孔填充
+JP-4842698-B2,JP,2011-12-21,,False,unknown,high,标题为None且摘要为空，无填充或添加剂信息
+WO-0048758-A1,WO,2000-08-24,Copper wire and a process for making same,False,other,high,电沉积铜箔后切割成铜线，非孔/沟槽填充
+CN-106244934-B,CN,2017-12-22,A kind of hinge,False,other,high,铰链合金及镀覆钝化，非铜互连填充
+EP-2212451-A2,EP,2010-08-04,System and method of plating metal alloys by using galvanic technology,False,other,high,摘要为金属合金电镀系统，未提酸性硫酸铜或孔填充
+JP-2005005462-A,JP,2005-01-06,Plating electrode forming method,False,other,high,摘要为“plating electrode forming method”，形成电镀电极，未涉及孔填充或添加剂
+JP-7168781-B2,JP,2022-11-09,,False,unknown,low,标题与摘要均为空，无内容可判
+US-2023386824-A1,US,2023-11-30,Apparatus for electro-chemical plating,False,other,high,摘要为边缘斜角去除设备结构，非孔沟槽填充或添加剂
+CN-122105552-A,CN,2026-05-29,Electrolytic copper foil and roughening treatment method thereof,False,other,high,电解铜箔粗化处理，属铜箔制造，非孔填充
+JP-2004090450-A,JP,2004-03-25,"Micro lens piece, method for molding the same, micro lens stamper, method for manufacturing micro lens stamper, micro lens molded body, plastic lens sheet, and projector",False,other,high,微透镜电沉积成形，非孔/沟槽铜填充或添加剂
+US-11773502-B2,US,2023-10-03,Iron tungsten coating formulations and processes,False,other,high,铁钨电镀，非酸性硫酸铜孔填充
+CN-108701807-A,CN,2018-10-23,Method for the roller anode that alkalizes,False,other,high,涉及电池阳极防止锂电镀或枝晶，非铜电镀填充
+CN-107447242-A,CN,2017-12-08,Electroplanting device and method,False,other,high,摘要为电镀设备结构，未涉及孔填充或添加剂
+JP-2026090354-A,JP,2026-06-02,,False,unknown,low,无标题无摘要，无法判断
+CN-107502928-A,CN,2017-12-22,It is a kind of that the method for setting copper prime coat is plated on steel rider,False,other,high,钢辊上镀铜底层，非孔/沟槽填充
+US-2008213995-A1,US,2008-09-04,Ultrasonic electropolishing of conductive material,False,other,high,摘要为electropolishing，非酸性硫酸铜电镀填充
+KR-102454558-B1,KR,2022-10-13,Plating bath and method,False,unknown,low,摘要为空，标题仅“Plating bath and method”，无法判断酸性硫酸铜填充
+US-2024093373-A1,US,2024-03-21,Method for preparing antibacterial stainless steel by surface alloying,False,other,high,抗菌不锈钢表面合金化，非酸性硫酸铜电镀填充
+US-2024026559-A1,US,2024-01-25,Articles comprising heterogeneous and thermally stable grain-refined alloys,False,other,high,摘要为Co/Cu/Fe/Ni/Zn合金电沉积，非孔填充
+CN-108221019-A,CN,2018-06-29,"Substrate handler and its control device, plater, storage medium",False,other,high,基板装卸装置夹持基板，非孔填充
+CN-106555220-A,CN,2017-04-05,Semiconductor wafer electroplating clamp and clamping method,False,other,high,电镀夹具结构，未涉及孔填充或添加剂
+US-2018350604-A1,US,2018-12-06,Selective Deposition And Etching Of Metal Pillars Using AACVD And An Electrical Bias,False,other,high,AACVD选择性沉积/蚀刻金属柱，非酸性硫酸铜填充
+KR-101880077-B1,KR,2018-07-20,Embedded meta-structure manufacturing method,False,unknown,low,标题未涉及酸性硫酸铜电镀或孔填充
+US-6768194-B2,US,2004-07-27,Electrode for electroplating planar structures,False,other,high,电镀设备结构，摘要未提孔/沟槽填充或添加剂
+EP-1815045-A2,EP,2007-08-08,Article of manufacturing and process for anodically coating aluminum and/or titanium with ceramic oxides,False,other,high,摘要为铝/钛阳极陶瓷氧化物涂层，非酸性硫酸铜填充
+US-2017271363-A1,US,2017-09-21,Semiconductor memory device and method for manufacturing same,False,unknown,high,摘要为存储器件互连结构，未提电镀填充
+EP-1826294-A1,EP,2007-08-29,Process for electroplating metallic and metal matrix composite foils and microcomponents,False,other,high,涉及纳米晶金属/复合箔及微组件电镀，非孔槽填充
+EP-2905356-A4,EP,2016-06-01,"Metal material for use in electronic component, and method for producing same",False,unknown,high,标题仅泛称电子部件金属材料，未提电镀填充
+CN-116575095-B,CN,2026-08-07,阴阳极独立的晶圆电镀设备,False,unknown,high,晶圆电镀设备结构，未提孔填充或添加剂
+EP-3485069-B1,EP,2021-04-28,Composition for cobalt plating comprising additive for void-free submicron feature filling,False,other,high,标题为钴电镀添加剂，非酸性硫酸铜体系
+EP-1896634-A2,EP,2008-03-12,Enhanced transparent conductive coatings and methods for making them,False,other,high,透明导电涂层，非酸性硫酸铜孔填充或添加剂
+JP-6484844-B2,JP,2019-03-20,,False,unknown,low,标题为空、摘要缺失，无内容可判断
+US-2019145015-A1,US,2019-05-16,Method for preparing porous copper alloy wick and product prepared by the same,False,other,high,多孔铜合金吸液芯制备，非孔/沟槽填充
+US-2021225690-A1,US,2021-07-22,"Methods of Forming Material Within Openings Extending into a Semiconductor Construction, and Semiconductor Constructions Having Fluorocarbon Material",False,unknown,high,摘要为氟碳材料填充开口，非酸性硫酸铜电镀
+CN-112981470-B,CN,2022-03-08,"Electroforming copper solution, preparation method and application thereof, and copper electrode",False,other,high,摘要为电铸铜液及铜电极，未涉及孔/沟槽填充
+TW-I683931-B,TW,2020-02-01,電解鍍銅用陽極及使用其之電解鍍銅裝置,False,pcb_via,high,主題為陽極及電鍍裝置結構，屬設備結構
+KR-102687755-B1,KR,2024-07-24,The method of embedded package structure comprising air resonant cavity,False,other,high,标题为嵌入封装空气谐振腔，未涉及电镀填充
+WO-2004016829-A2,WO,2004-02-26,Electrolytic copper plating solutions,True,pcb_via,high,摘要提及trenches、vias、through-holes、microvias金属化
+KR-20110135219-A,KR,2011-12-16,Electrolyte for manufacturing electrolytic copper foil of secondary battery and method for manufacturing electrolytic copper foil therewith,False,other,high,摘要为电解铜箔制造，非孔/沟槽填充
+US-9783908-B2,US,2017-10-10,Plating bath metrology,False,unknown,high,仅提电镀液计量与CVS，未提铜填充或添加剂
+EP-2199315-B1,EP,2013-12-11,Composition for metal electroplating comprising leveling agent,False,unknown,low,仅提metal electroplating和leveling agent，未提酸性硫酸铜或孔填充
+US-2023135424-A1,US,2023-05-04,Method of manufacturing semiconductor device,False,unknown,high,摘要为封装中浸金保护导线，非酸性硫酸铜填孔
+CN-113089060-A,CN,2021-07-09,Reel-to-reel copper plating device and method for superconducting strips,False,other,high,超导带材铜镀，非孔沟槽填充
+CN-108588800-B,CN,2020-07-07,电镀装置及电镀方法,False,other,high,摘要为电镀装置及搅拌器控制，形成bumps/金属膜，非孔填充或添加剂化学
+US-2016002813-A1,US,2016-01-07,Method and Apparatus for Continuously Applying Nanolaminate Metal Coatings,False,other,high,摘要仅提nanolaminate metal coatings电沉积，非铜孔填充
+WO-2011151785-A1,WO,2011-12-08,Composition for metal electroplating comprising leveling agent,False,unknown,high,仅称金属电镀整平剂，未提铜或孔填充
+US-2014138252-A1,US,2014-05-22,Aqueous Acidic Bath for Electrolytic Deposition of Copper,True,pcb_via,high,含brightener、leveler，用于填充blind micro VIA
+EP-3281218-A1,EP,2018-02-14,"Method for electrically contacting a component by means of galvanic connection of an open-pored contact piece, and corresponding component module",False,other,high,涉及元件触点电化学连接，非孔/沟槽填充
+TW-202242202-A,TW,2022-11-01,電鍍設備,False,other,high,電鍍設備結構，量測基板傾斜，與填充無關
+CN-110512242-A,CN,2019-11-29,A kind of device reducing burnt copper electrolyte copper ion,False,other,high,焦铜镀液调铜离子装置，非酸性硫酸铜孔填充
+JP-6423383-B2,JP,2018-11-14,,False,unknown,low,标题为None、摘要为空，无内容可判断
+KR-102196945-B1,KR,2020-12-30,Substrate processing method and template,False,unknown,high,标题仅提Substrate processing method and template，未涉及酸性硫酸铜电镀或孔填充
+US-8908274-B2,US,2014-12-09,Microstructure manufacturing method and microstructure,False,other,high,摘要为应力弯曲模具的微结构制造，未提酸性硫酸铜或孔填充
+CN-118932439-A,CN,2024-11-12,一种酸性硫酸盐电子电镀铜电镀液及其在高深宽比硅通孔金属致密填充中的应用,True,tsv,high,摘要明确TSVs高深宽比铜致密填充及添加剂
+EP-3606758-A4,EP,2021-01-20,Process for producing three dimensional structures,False,unknown,low,摘要为空，标题仅提三维结构，未提酸性硫酸铜电镀或填充
+KR-101565355-B1,KR,2015-11-03,Electroplating apparatus and processing method thereof,False,other,high,标题为电镀装置，属设备结构，非孔填充或添加剂
+CN-120457243-A,CN,2025-08-08,用于制造金属用腐蚀抑制涂层的方法、可由此获得的涂层及其作为金属用腐蚀抑制剂的用途,False,other,high,摘要为金属腐蚀抑制涂层，非酸性硫酸铜电镀填充
+WO-2019236311-A1,WO,2019-12-12,Metal liner passivation and adhesion enhancement by zinc doping,False,unknown,high,摘要讲掺杂衬里层钝化与粘合，非孔填充或添加剂化学
+CN-118957584-B,CN,2025-02-14,电沉积-磁控溅射制备加速器中子源锂靶过渡层的方法,False,other,high,铜基体电沉积粗糙铜层用于锂靶过渡层，非孔填充
+US-2003183308-A1,US,2003-10-02,Method for electroplated metal annealing process,False,unknown,high,仅提电镀金属退火与填孔，未涉及酸性硫酸铜
+WO-2020093375-A1,WO,2020-05-14,Film and preparation process,False,other,high,复合铜层用于储能膜材料，非孔填充电镀
+TW-201732033-A,TW,2017-09-16,細胞捕捉過濾器、細胞捕捉裝置、細胞捕捉方法、細胞觀察方法及細胞培養方法,False,other,high,細胞捕捉過濾器，非孔洞填充或酸性硫酸銅電鍍添加劑
+WO-2011103214-A1,WO,2011-08-25,Integrated shielding for wafer plating,False,other,high,摘要为晶圆电镀载具与屏蔽结构，属设备结构非填充化学
+JP-2020050941-A,JP,2020-04-02,"Surface-treated copper foil, copper-clad laminate plate using the same, and circuit substrate",False,other,high,表面处理铜箔粗糙度，非孔填充
+US-2021054516-A1,US,2021-02-25,Electrochemical additive manufacturing method using deposition feedback control,False,other,high,摘要为电化学增材制造及反馈控制，非孔/沟槽填充或添加剂化学
+WO-2012101975-A1,WO,2012-08-02,METHOD FOR MANUFACTURING Sn ALLOY BUMP,False,other,high,Sn合金凸块电镀，非酸性硫酸铜孔填充
+JP-2018162512-A,JP,2018-10-18,Plating solution,False,other,high,锡盐镀液用于焊料凸块，非酸性硫酸铜孔填充
+EP-3483967-B1,EP,2020-06-17,Metal sheet for separators of polymer electrolyte fuel cells,False,other,high,标题为燃料电池隔板金属片，与酸性硫酸铜填孔无关
+JP-2012097319-A,JP,2012-05-24,Method for producing polyelectrolyte complex,False,other,high,摘要为聚电解质复合物电镀金属层，非铜填充或添加剂
+US-2006081475-A1,US,2006-04-20,Reverse pulse plating composition and method,False,unknown,high,仅提metal和brightener，未明确酸性硫酸铜或孔填充
+JP-2025034865-A,JP,2025-03-13,"Surface-treated copper foil, copper-clad laminate, and method for manufacturing printed wiring board",False,other,high,铜箔表面处理抑制软蚀刻底切，非孔填充
+US-10655240-B2,US,2020-05-19,Removing bubbles from plating cells,False,other,high,摘要为去除气泡的电镀设备结构，未涉及孔填充或添加剂
+JP-2024528422-A,JP,2024-07-30,,False,unknown,low,标题与摘要均为空，无内容可判断
+KR-102109207-B1,KR,2020-05-12,Method and apparatus for dynamic current distribution control during electroplating,False,unknown,high,摘要为空，无法判断与酸性硫酸铜填充相关
+JP-2007527948-A,JP,2007-10-04,,False,unknown,low,标题与摘要均为空，无法判断
+CN-118880402-A,CN,2024-11-01,一种工业回收废旧电池制备铜箔生产原料电解液的方法,False,other,high,铜箔生产原料电解液，非孔填充
+CN-106011960-B,CN,2018-02-16,A kind of electroplating technology of automobile middle control,False,other,high,汽车中控装饰性多层电镀，非孔/沟槽填充
+US-2008241525-A1,US,2008-10-02,"Stamper for optical information recording medium, master for magnetic transfer, and manufacturing methods thereof",False,other,high,镍磺酸盐电镀制作压模，非酸性硫酸铜填充
+JP-7336170-B1,JP,2023-08-31,,False,unknown,low,标题为None、摘要为空，无内容可判
+CN-120280404-B,CN,2025-10-17,ALD deposition method of seed layer in high-aspect-ratio through silicon via,False,tsv,high,ALD沉积TSV种子层，非电镀填充或添加剂
+TW-201800623-A,TW,2018-01-01,基板處理系統及基板處理方法,False,other,high,僅述鍍覆裝置與搬運時序，未提填充或添加劑
+EP-1524335-A1,EP,2005-04-20,Copper electrolyte comprising amine compound having specific skeleton and organic sulfur compound and electrolytic copper foil prepared using the same,False,other,high,电解铜箔制造，非孔/沟槽填充
+CN-113913879-A,CN,2022-01-11,"Cyanide-free electrogilding solution, use thereof, method for producing gold bumps by electrogilding, gold bumps and electronic components",False,other,high,摘要为无氰电镀金镀液制金凸块，非酸性硫酸铜填充
+KR-101078627-B1,KR,2011-11-01,Methods and systems for barrier layer surface passivation,False,other,low,摘要为空；标题仅提阻挡层表面钝化，未涉及铜填充或添加剂
+CN-117286364-B,CN,2024-04-12,一种三维网络结构石墨烯增强金属基复合材料及制备方法,False,unknown,high,摘要为石墨烯增强金属基复合材料及电沉积致密化，与孔/沟槽填充无关
+WO-2022129230-A1,WO,2022-06-23,Method for joining nanolaminates by means of electrodeposition,False,other,high,电沉积连接纳米层压板，未涉及酸性硫酸铜孔填充
+JP-5352542-B2,JP,2013-11-27,,False,unknown,low,标题与摘要均为空，无法判断
+WO-2015108004-A1,WO,2015-07-23,Electrical contact material for connectors and method for producing same,False,other,high,连接器电接触材料，Sn合金层，非铜电镀填充
+US-6350366-B1,US,2002-02-26,Electro deposition chemistry,True,other,high,摘要提及铜镀液、添加剂及小特征无缺陷填充
+US-2022187216-A1,US,2022-06-16,Method and apparatus for monitoring edge bevel removal area in semiconductor apparatus and electroplating system,False,other,high,监测边缘斜面去除区图像，属电镀设备结构，非孔填充或添加剂
+WO-2019151078-A1,WO,2019-08-08,"Method for forming multilayer wiring, and storage medium",False,unknown,high,摘要为化学镀从via底部成膜，非酸性硫酸铜电镀
+KR-101738701-B1,KR,2017-05-22,Composition for metal electroplating comprising leveling agent,False,unknown,high,仅称金属电镀含整平剂，未提酸性硫酸铜或填充
+TW-I639735-B,TW,2018-11-01,Indium electroplating compositions and methods for electroplating indium,False,other,high,摘要为銦電鍍，非酸性硫酸铜填充
+CN-102021616-B,CN,2016-04-27,Copper electroplating bath and use the electro-plating method of this copper electroplating bath,True,pcb_via,high,硫酸铜浴含整平剂，改善通孔包覆与盲孔封埋
+KR-101157284-B1,KR,2012-07-06,Copper electrodeposition in microelectronics,False,unknown,low,摘要为空，标题仅泛称微电子铜电沉积，未提孔槽填充或添加剂
+KR-20220130205-A,KR,2022-09-26,,False,unknown,low,标题摘要为空，无法判断
+KR-20210049154-A,KR,2021-05-04,,False,unknown,low,标题为None、摘要为空，无法判断
+US-6261433-B1,US,2001-07-17,Electro-chemical deposition system and method of electroplating on substrates,False,other,high,摘要描述电化学沉积池设备结构，非酸性硫酸铜填充或添加剂化学
+WO-0129878-A9,WO,2002-08-01,Sequential electrodeposition of metals using modulated electric fields for manufacture of circuit boards having features of different sizes,False,other,high,摘要仅提金属电沉积与电路板凹槽，未提酸性硫酸铜
+CN-113089038-A,CN,2021-07-09,"Method for preplating superconducting tape with copper, method for plating copper, and copper plating apparatus",False,other,high,超导带铜预镀及亮铜/砂铜镀覆装置，非孔沟槽填充
+CN-112410833-A,CN,2021-02-26,Cyanide-free copper plating brightener and preparation method and application thereof,False,unknown,high,无氰铜光亮剂配方，摘要未提孔/沟槽填充
+WO-2022012932-A1,WO,2022-01-20,Composition for copper electroplating on a cobalt seed,True,unknown,low,(JSON截断，靠正则兜底)
+TW-201934815-A,TW,2019-09-01,Electroplating dynamic edge control,False,other,high,摘要为电镀系统取样电极与电流控制，非孔填充或添加剂
+CN-109183081-B,CN,2020-03-31,Additive for electrolytic copper foil and preparation method of double-sided photoelectrolytic copper foil,False,other,high,摘要为电解铜箔生产添加剂，非孔/沟槽填充
+TW-201538755-A,TW,2015-10-16,"Copper alloy for electronic/electric device, plastically-worked copper alloy material for electronic/electric device, part for electronic/electric device, and terminal",False,other,high,铜合金材料，涉及Mg含量与拉伸强度比，非电镀填充
+US-2004217005-A1,US,2004-11-04,Method for electroplating bath chemistry control,False,unknown,high,仅电镀浴化学控制，未提铜填充或添加剂配方
+US-8465858-B2,US,2013-06-18,Development of a novel method for preparation of PEMFC electrodes,False,other,high,铂脉冲电沉积制备燃料电池电极，非酸性硫酸铜填充
+CN-103238204-A,CN,2013-08-07,Electrolytic gold or gold palladium surface finish application in coreless substrate processing,False,other,high,金/钯表面处理，非酸性硫酸铜孔填充
+KR-102197508-B1,KR,2020-12-31,,False,unknown,high,无标题无摘要，无法判断
+EP-3483307-B1,EP,2020-04-01,"Plating compositions for electrolytic copper deposition, its use and a method for electrolytically depositing a copper or copper alloy layer onto at least one surface of a substrate",False,other,low,仅提铜电镀组合物沉积于表面，未提填充或添加剂
+KR-102479088-B1,KR,2022-12-16,Fluid recovery in semiconductor processing,False,unknown,high,摘要为空，标题仅流体回收
+US-2006151328-A1,US,2006-07-13,Method of electroplating a workpiece having high-aspect ratio holes,False,unknown,high,仅提金属电镀液，未提酸性硫酸铜
+US-2006204669-A1,US,2006-09-14,Apparatus and method for discharge surface treatment,False,other,high,放电表面处理，非酸性硫酸铜孔填充
+CN-121038114-A,CN,2025-11-28,挠性铜箔基板,False,other,high,挠性铜箔基板，化学镀镍铜合金层，非孔填充或添加剂
+JP-2019167628-A,JP,2019-10-03,Distribution system for at least one of chemical and electrolytic surface treatment,False,other,high,摘要为表面处理分配系统及喷嘴阵列，属电镀设备结构，未提填充或酸性硫酸铜
+WO-2006023933-A1,WO,2006-03-02,Electrodeposition process,False,other,high,涂覆液体涂层、耐腐蚀，非铜互连填充
+EP-4214727-A1,EP,2023-07-26,Transformer helix winding production,False,other,high,变压器螺旋绕组生产，非酸性硫酸铜电镀填充
+WO-2017056370-A1,WO,2017-04-06,Solar cell and method for producing solar cell,False,other,high,太阳能电池 plating layer，未涉及酸性硫酸铜或孔填充
+JP-2016117946-A,JP,2016-06-30,Environmentally friendly gold electroplating compositions and methods,False,other,high,金电镀组合物，非酸性硫酸铜孔填充
+TW-202441036-A,TW,2024-10-16,電鍍裝置,False,other,high,電鍍裝置結構，僅提升均勻性，未涉及孔填充或添加劑
+CN-107034498-B,CN,2019-05-17,一种石墨烯钢基合金的制备方法,False,other,high,copper plating用于石墨烯合金耐蚀，非孔填充
+WO-2005064044-A1,WO,2005-07-14,"Bronzing-surface-treated copper foil, process for producing the same, and electromagnetic wave shielding conductive mesh for front panel of plasma display utilizing the bronzing-surface-treated copper foil",False,other,high,铜箔bronzing表面处理，非孔填充
+US-2016168740-A1,US,2016-06-16,"Method for coating surfaces of a device, and device so made",False,other,high,阀门组件镀铜后镀铬，非孔填充
+CN-114774995-A,CN,2022-07-22,Cyanide-free electroforming solution capable of remarkably improving 3D hard gold electroforming efficiency and electroforming method,False,other,high,摘要为3D硬金电铸液，非酸性硫酸铜孔填充
+KR-20210082528-A,KR,2021-07-05,,False,unknown,low,标题与摘要均为空，无内容可判断
+EP-3205750-A1,EP,2017-08-16,Method of filling through-holes to reduce voids and other defects,True,pcb_via,high,摘要提及电镀铜填充通孔，减少空洞，属孔填充
+CN-113026068-B,CN,2021-09-10,Cyanide-free electroless gold plating solution applied to advanced wafer packaging field and gold plating process thereof,False,other,high,摘要为无氰化学镀金，非酸性硫酸铜电镀填充
+JP-2020011438-A,JP,2020-01-23,Copper-clad laminate,False,other,high,铜包覆层压板，涉氯浓度层防针孔，非孔填充
+US-2017246853-A1,US,2017-08-31,Printing apparatus and printing method,False,other,high,摘要为印刷装置及油墨转印，非酸性硫酸铜电镀填充
+KR-20130130860-A,KR,2013-12-02,Electrolytic copper foil for secondary battery anode collector and method for producing same,False,other,high,电解铜箔用于电池阳极集流体，非孔填充
+KR-20170029648-A,KR,2017-03-15,Copper foil for printed wiring board and method for producing same,False,other,high,标题为铜箔制造，非孔/沟槽填充
+CN-110656363-B,CN,2020-09-01,一种半导体电镀设备,False,other,high,摘要为电镀设备结构，夹持晶圆滚动电镀，未提孔填充或添加剂
+US-9852979-B2,US,2017-12-26,Conductive through-polymer vias for capacitative structures integrated with packaged semiconductor chips,False,other,high,仅述金属填充via孔，未涉及酸性硫酸铜电镀
+US-2010200411-A1,US,2010-08-12,Method and apparatus for the solution deposition of oxide,False,other,high,摘要为氧化物电沉积，用于光伏背反射层，非铜填充
+KR-101734840-B1,KR,2017-05-15,Electrolytic copper foil of secondary battery enhanced for flexibility resistance and manufacturing method thereof,False,other,high,电解铜箔用于二次电池，非孔填充
+CN-107771227-A,CN,2018-03-06,Electrolytic copper plating bath composition and usage thereof,True,pcb_via,high,摘要提及PCB、sunk structure铜填充及胍类添加剂
+KR-102771367-B1,KR,2025-02-21,Method of manufacturing semiconductor device,False,unknown,low,"摘要为空，标题仅""半导体器件制造""，无填充或添加剂信息"
+CN-119433221-A,CN,2025-02-14,一种铅冰铜、锌铜渣和碳铜渣联合处理工艺,False,other,high,铜渣处理及电沉积铜，非孔/沟槽填充
+JP-2017095799-A,JP,2017-06-01,Method of electroplating copper-precipitate having low internal stress onto a thin film substrate for suppressing strain,False,other,high,摘要目的为抑制薄膜基板应变，非孔/沟槽填充
+EP-3026764-A1,EP,2016-06-01,Method for fabrication of anisotropic conductive member and method for fabrication of anisotropic conductive bonding package,False,other,high,阳极氧化膜微孔填充导电件，非酸性铜电镀填孔
+EP-4101580-A4,EP,2023-09-27,Thermal spray wire,False,other,high,标题为热喷涂丝材，摘要为空，与酸性硫酸铜电镀填充无关
+KR-101317133-B1,KR,2013-10-08,Wafer substrate carrier apparatus for electroplating solar cells,False,other,high,太阳能电池电镀载具装置，非孔填充
+US-2017342590-A1,US,2017-11-30,Modulation of applied current during sealed rotational electroplating,False,other,high,摘要讲电镀设备密封状态与电流调节，未涉及孔填充或添加剂
+US-2016265126-A1,US,2016-09-15,Film forming apparatus and film forming method,False,other,high,固体电解质膜接触基板并振荡阳极，属设备结构
+TW-I503058-B,TW,2015-10-01,Attached copper foil,False,other,high,摘要为附載體銅箔及極薄銅層剝離，屬銅箔制造，非孔填充
+WO-2024042700-A1,WO,2024-02-29,"Substrate state measurement device, plating device, and substrate state measurement method",False,other,high,测量基板状态及供电接触区，非孔填充
+US-2006068543-A1,US,2006-03-30,Electro-and electroless plating of metal in the manufacture of PCRAM Devices,False,other,high,电镀用于形成upper electrode，非孔填充
+KR-20260103932-A,KR,2026-07-03,Copper foil manufacturing apparatus,False,other,high,标题为铜箔制造设备，非孔填充或添加剂化学
+CN-110424036-A,CN,2019-11-08,一种含银笼状体镀层及其制备方法,False,other,high,摘要为含银笼状体镀层，非酸性硫酸铜孔填充
+US-2002102837-A1,US,2002-08-01,Method for filling recessed micro-structures with metallization in the production of a microelectronic device,False,unknown,low,(JSON截断，靠正则兜底)
+US-2020063256-A1,US,2020-02-27,Electrochemical doping of thin metal layers employing underpotential deposition and thermal treatment,False,other,high,锌单层热处理粘附阻挡层，非铜填充
+TW-202138628-A,TW,2021-10-16,"Metal foil and production method therefor, and method for processing electrodeposition drum to be used for said production method",False,other,high,摘要讲金属箔和电沉积鼓表面处理，非孔填充或添加剂
+KR-20240025040-A,KR,2024-02-26,,False,unknown,low,无标题摘要可判断
+CN-120400937-A,CN,2025-08-01,一种超薄载体铜箔的制备工艺,False,other,high,超薄载体铜箔制备，非孔/沟槽填充
+US-2002130046-A1,US,2002-09-19,Method of forming copper interconnects,False,other,high,仅提掺杂铜电镀，未提孔填充或添加剂
+KR-101805779-B1,KR,2017-12-07,Electroplating method,False,unknown,low,摘要为空，标题仅“Electroplating method”，无法判断
+US-7332068-B2,US,2008-02-19,Selective removal of dielectric materials and plating process using same,False,other,high,摘要讲聚合物与金属边界蚀刻及覆盖金属镀覆，非孔填充
+KR-20160147133-A,KR,2016-12-22,Leveler for defect free filling trough silicon via and filling method,True,tsv,high,摘要明确through silicon via填充用flattening agent
+US-7517782-B2,US,2009-04-14,Method of forming a metal layer over a patterned dielectric by wet chemical deposition including an electroless and a powered phase,False,unknown,high,仅提seed/barrier湿法沉积，未提铜填充或添加剂
+JP-2004137588-A,JP,2004-05-13,"Copper electrolytic solution containing quaternary amine compound having specific skeleton and organic sulfur compound as additives, and electrolytic copper foil produced therefrom",False,other,high,摘要为电解铜箔低轮廓制造，非孔/沟槽填充
+EP-1070159-A4,EP,2004-06-09,Electrodeposition of metals in small recesses using modulated electric fields,False,unknown,low,标题仅称metals in small recesses，未明确酸性硫酸铜或铜填充
+EP-4048037-A1,EP,2022-08-24,Method for manufacturing wiring board,False,other,high,摘要形成金属层于种子层上，未提孔/沟槽填充或酸性硫酸铜
+KR-102378297-B1,KR,2022-03-23,"Electrodeposited copper foil, current collectors for negative electrode of lithium-ion secondary batteries and lithium-ion secondary batteries",False,other,high,铜箔用于锂离子电池集流体，非孔填充
+WO-2008041516-A1,WO,2008-04-10,Electroplating method,False,other,high,超临界态金属粉末复合电镀，非酸性硫酸铜孔填充
+US-6727579-B1,US,2004-04-27,"Electrical contact structures formed by configuring a flexible wire to have a springable shape and overcoating the wire with at least one layer of a resilient conductive material, methods of mounting the contact structures to electronic components, and applications for employing the contact structures",False,other,high,摘要为线材弹簧接触结构及overcoating by plating，非孔填充
+JP-2008504435-A,JP,2008-02-14,,False,unknown,low,摘要为空，无法判断是否酸性硫酸铜填充
+TW-I583279-B,TW,2017-05-11,組合的通孔鍍覆和孔填充的方法,False,unknown,low,摘要为空，标题未提酸性硫酸铜
+KR-20130132498-A,KR,2013-12-04,"Electrical aluminium or aluminium alloy fused salt plating bath having good throwing power, and electroplating method and pretreatment method using same",False,other,high,铝或铝合金熔盐镀浴，非酸性硫酸铜，与铜填充无关
+TW-200409177-A,TW,2004-06-01,Electrochemical processing cell,False,unknown,high,摘要描述电镀池结构（fluid basin、anode），非孔填充或添加剂化学
+CN-119522300-A,CN,2025-02-25,镀覆装置以及基板处理方法,False,other,high,摘要涉及基板支架清洁度检测，非孔填充或添加剂
+US-2018337161-A1,US,2018-11-22,Semiconductor device including conductive bump interconnections,False,other,high,摘要仅提导电凸块互连，未涉及酸性硫酸铜填充
+KR-100515099-B1,KR,2005-09-15,Plating apparatus for semiconductor package and its method,False,other,high,标题为电镀设备，摘要缺失，不涉及填充或添加剂
+KR-20170106666-A,KR,2017-09-22,"Surface treatment method of a copper foil, the copper foil surface-treated by the method and Laminate",False,other,high,铜箔表面处理，非孔/沟槽填充
+KR-102015810-B1,KR,2019-08-29,,False,unknown,high,标题为None，摘要为空，无内容可判
+CN-106470530-A,CN,2017-03-01,"Feature thread pattern, the base material with nesa coating and its manufacture method",False,other,high,摘要讲功能性细线图案与透明导电膜，非酸性硫酸铜电镀填孔
+US-2005006244-A1,US,2005-01-13,Electrode assembly for electrochemical processing of workpiece,False,other,high,电镀设备结构，未涉及孔填充或添加剂
+CN-109208064-A,CN,2019-01-15,A kind of electroplating pool and its electro-plating method of vinyl toy,False,other,high,玩具电镀池设备结构，非孔/沟槽填充或酸性铜添加剂
+EP-3808877-A2,EP,2021-04-21,Method of enhancing copper electroplating,False,unknown,high,仅晶面取向改性，未提孔填充或酸性硫酸铜
+WO-2019181905-A1,WO,2019-09-26,"Tin or tin-alloy plating liquid, bump forming method, and circuit board production method",False,other,high,锡或锡合金电镀液，非酸性硫酸铜填充
+KR-20200026206-A,KR,2020-03-10,,False,unknown,low,标题摘要均为空，无内容可判断
+US-10506722-B2,US,2019-12-10,Fusion bonded liquid crystal polymer electrical circuit structure,False,other,high,摘要为电镀导电迹线并LCP封装，非孔/沟槽填充
+EP-2494098-A1,EP,2012-09-05,Metal deposition,False,other,high,摘要为电压开关介电材料上沉积，非孔填充
+US-2007108062-A1,US,2007-05-17,Acidic bath for electrolytically depositing a copper deposit containing halogenated or pseudohalogenated monomeric phenazinium compounds,True,unknown,low,酸性铜电镀添加剂，含phenazinium化合物，但未提填充
+CN-1267341-A,CN,2000-09-20,Device and method for evening out thickness of metal layers on electrical contact points on items that are to be treated,False,other,high,电镀设备结构，屏蔽电场防夹具盗阴极，非孔填充
+US-2016240434-A1,US,2016-08-18,Method for Via Plating with Seed Layer,False,unknown,high,摘要仅提“plating solution”，未提酸性硫酸铜或填充添加剂
+US-2026002279-A1,US,2026-01-01,"Metal foil continuous plating apparatus, metal foil continuous plating method, and method for managing electrolyte solution of continuous plating apparatus",False,other,high,摘要为形成metal foil的连续电镀设备，非孔填充
+EP-3565915-B8,EP,2021-05-26,Surface activated polymers,False,unknown,high,标题仅涉及聚合物表面活化，无电镀填充内容
+EP-4319494-A1,EP,2024-02-07,Laminate for wiring board,False,other,high,涉及绝缘基板与铜布线层压板，非孔填充或添加剂
+TW-I460915-B,TW,2014-11-11,Electrolytic copper foil for secondary battery negative current collector and its manufacturing method,False,other,high,电解铜箔用于二次电池集电体，非孔填充
+CN-117447389-B,CN,2026-06-16,Wet electronic chemical based on phenyl azo naphthol quaternary ammonium salt compound and application thereof,True,other,low,摘要称电镀铜整平添加剂，属添加剂化学
+CN-117038513-A,CN,2023-11-10,一种用于半导体封装基板的高效湿制程药液循环摇摆结构,False,other,high,湿制程药液循环摇摆结构，属设备结构
+CN-119530934-A,CN,2025-02-28,一种垂直电镀用铜米粒结构,False,other,high,摘要讲铜米粒/钛网结构提高铜粒利用率，非孔填充或添加剂
+US-6107186-A,US,2000-08-22,High planarity high-density in-laid metallization patterns by damascene-CMP processing,True,damascene,high,摘要提及damascene-CMP工艺及电镀填充凹陷
+CN-107217282-B,CN,2020-10-16,一种高tp值软板电镀液及电镀方法,True,pcb_via,high,软板通孔铜电镀，含硫酸铜及磺酸盐添加剂
+US-2011127074-A1,US,2011-06-02,Method for roughening treatment of copper foil and copper foil for printed wiring boards obtained using the method for roughening treatment,False,other,high,铜箔粗化处理，非孔/沟槽填充
+WO-2017040054-A1,WO,2017-03-09,Electroplating processor with current thief electrode,False,unknown,high,电镀设备结构，含thief electrode assembly，非孔填充
+TW-201618630-A,TW,2016-05-16,Filling through-holes,True,pcb_via,high,摘要称铜电镀填充PCB通孔，减少凹陷和空洞
+JP-2016125087-A,JP,2016-07-11,Metal coating deposition apparatus and deposition method,False,other,high,沉积装置含阳极、固体电解质膜，未提孔填充
+KR-20200131868-A,KR,2020-11-24,,False,unknown,low,标题与摘要均为空，无法判断
+JP-WO2014119582-A1,JP,2017-01-26,,False,unknown,low,无标题无摘要，无法判断
+JP-6069364-B2,JP,2017-02-01,,False,unknown,low,标题为None、摘要为空，无内容可判
+KR-20220164496-A,KR,2022-12-13,,False,unknown,low,摘要为空，无法判断是否涉及酸性硫酸铜电镀填充
+KR-20260074795-A,KR,2026-05-26,,False,unknown,low,无标题与摘要内容，无法判断
+US-6351682-B1,US,2002-02-26,Semiconductor processing workpiece position sensing,False,other,high,涉及工件位置传感，非酸性硫酸铜电镀填充或添加剂
+US-7226531-B2,US,2007-06-05,Method of making an electroplated interconnection wire of a composite of metal and carbon nanotubes,False,other,high,电镀金属-碳纳米管复合互连线，非孔填充
+CN-111519218-A,CN,2020-08-11,Electroplating process for through hole of printed circuit board,True,pcb_via,high,印刷电路板通孔电镀工艺，涉及酸性除油、电镀液
+US-9721913-B2,US,2017-08-01,Semiconductor package and method of manufacturing thereof,False,other,high,摘要为电镀Au—Sn合金凸块封装，非酸性硫酸铜孔填充
+CN-106011803-A,CN,2016-10-12,Two-layer flexible copper-clad laminate substrate and process for producing same,False,other,high,FCCL铜层沉积，非孔/沟槽填充
+WO-2019023141-A1,WO,2019-01-31,Electro-oxidative metal removal in through mask interconnect fabrication,False,other,high,电化学去金属，未提硫酸铜电镀或添加剂
+KR-20110051040-A,KR,2011-05-17,Wafer plating apparatus,False,other,high,电镀设备结构，涉及电解液循环与靶材，未提孔填充或添加剂
+EP-2997180-B1,EP,2019-07-03,Method for depositing thick copper layers onto sintered materials,False,other,low,摘要为空，仅标题：烧结材料上沉积厚铜层，非孔填充
+KR-101256086-B1,KR,2013-04-23,"Metal foil, method for producing same, insulating substrate, and wiring board",False,other,high,标题为金属箔及布线板，非孔填充或添加剂
+TW-I652375-B,TW,2019-03-01,三維多孔複合材料的製備方法,False,other,high,電鍍惰性/活潑金屬並腐蝕成多孔，非銅填充
+EP-4400534-A1,EP,2024-07-17,"Polymer, leveler and preparation method therefor, electroplating solution and electroplating method",True,unknown,low,整平剂聚合物用于电镀液，摘要未明确孔填充
+WO-2020181875-A1,WO,2020-09-17,"Heterocyclic pyrrolo-pyrrole-dione quaternary ammonium salt compound, and preparation method therefor and use thereof",True,unknown,high,摘要称其用作酸铜电镀整平剂，属添加剂化学
+KR-20080052189-A,KR,2008-06-11,The electroplating device,False,unknown,high,电镀装置结构，靠超声排气，非孔填充或添加剂化学
+JP-2004307997-A,JP,2004-11-04,"Pure-metal or alloy plating layer having biaxial texture and formed by electroplating on surface of metal having single crystal or quasi-single crystal orientation, and its manufacturing method",False,other,high,电镀双轴织构镀层，未涉及孔/沟槽填充
+KR-20150119987-A,KR,2015-10-27,Cu plating solution for filling through silicon via and method for filling through silicon via using the same,True,tsv,high,摘要明确TSV填充，含加速剂/抑制剂/整平剂
+US-2012237823-A1,US,2012-09-20,"Porous three dimensional copper, tin, copper-tin, copper-tin-cobalt, and copper-tin-cobalt-titanium electrodes for batteries and ultra capacitors",False,other,high,摘要为电池/电容器多孔电极，非孔沟槽填充
+KR-20140047077-A,KR,2014-04-21,Printed circuit boards and related articles including electrodeposited coatings,False,unknown,high,仅提PCB及电沉积涂层，未提孔填充
+KR-102917419-B1,KR,2026-01-26,Electrolytic copper foil with high elongation and high strength characteristic,False,other,high,标题为电解铜箔，属铜箔制造，非孔填充
+EP-4335948-A1,EP,2024-03-13,Electrolytic copper foil and secondary battery comprising the same,False,other,high,涉及电解铜箔晶粒与电池，非孔填充
+US-10672822-B2,US,2020-06-02,"Semiconductor unit, method of manufacturing the semiconductor unit, solid-state image pickup unit, and electronic apparatus",False,tsv,high,仅提through-electrode，未涉酸性铜电镀填充
+WO-03071007-A1,WO,2003-08-28,Methods of and apparatus for making high aspect ratio microelectromechanical structures,False,other,high,摘要讲ELEX微机电结构，非孔填充或添加剂
+CN-108950639-A,CN,2018-12-07,A kind of hard anodized treatment process of cold extrusion shaped aluminum alloy part,False,other,high,铝合金硬质阳极氧化，非酸性硫酸铜电镀填充
+WO-2015071635-A1,WO,2015-05-21,Flexible electronic substrate,False,other,high,摘要未提酸性硫酸铜电镀或孔填充
+US-2016118358-A1,US,2016-04-28,Direct injection molded solder process for forming solder bumps on wafers,False,other,high,摘要讲焊料凸块注入成型，非酸性硫酸铜填孔
+WO-2017042334-A1,WO,2017-03-16,Copper plating bath composition and method for deposition of copper,True,other,high,酸性铜电镀液添加剂，用于填充凹陷结构及铜柱
+JP-7666668-B2,JP,2025-04-22,,False,unknown,low,标题为None且摘要为空，无内容可判断
+US-2024003041-A1,US,2024-01-04,Method and apparatus for a novel high-performance conductive metal-based material,False,other,high,摘要为多孔绝缘层填充金属的混合导电材料，用于高频导线，非酸性硫酸铜孔填充
+US-2012097547-A1,US,2012-04-26,Method for Copper Electrodeposition,True,damascene,high,摘要提及亚100nm特征半导体IC铜电镀，属大马士革填充
+KR-102378310-B1,KR,2022-03-25,,False,unknown,low,标题为None、摘要为空，无内容可判断
+WO-2025110190-A1,WO,2025-05-30,Copper-plated steel sheet,False,other,high,铜镀膜覆盖钢板表面，非孔/沟槽填充
+US-8551251-B2,US,2013-10-08,Ultrasonic treatment method and apparatus,False,other,high,摘要为基底清洗与增强扩散限制反应，非铜填充
+CN-117203372-A,CN,2023-12-08,用于固体氧化物电池(soc)的互连件,False,other,high,涉及SOC互连件、铁素体不锈钢及镍金属氧化物层，与酸性硫酸铜电镀填充无关
+EP-1111096-A3,EP,2004-02-11,Seed layer repair method,False,other,high,摘要仅提金属种子层修复，未提电镀填充
+CN-111560633-A,CN,2020-08-21,一种电沉积Ni-P-SiC复合镀层的方法,False,other,high,Ni-P-SiC复合镀层，非酸性硫酸铜孔填充
+US-12564086-B2,US,2026-02-24,Structures for low temperature bonding using nanoparticles,False,other,high,纳米颗粒低温键合形成冶金接头，非酸性硫酸铜孔填充
+CN-108754552-B,CN,2020-06-16,Preparation method of rolled copper shading ring sheet and rolled copper shading ring sheet,False,other,high,铜结节层增粗糙、发黑，非孔填充
+US-2018179643-A1,US,2018-06-28,Laminated film and method for manufacturing laminated film,False,other,high,量子点层压膜气阻隔封装，与铜电镀填充无关
+US-6235179-B1,US,2001-05-22,Electroplated structure for a flat panel display device,False,other,high,field emission display电镀结构，非孔填充
+KR-102056837-B1,KR,2019-12-17,Electroplating processor with geometric electrolyte flow path,False,other,high,摘要缺失，标题为设备结构，非填充相关
+EP-4400634-A1,EP,2024-07-17,Process for producing copper foil by electrolytic deposition of copper,False,other,high,铜箔电解沉积，非孔/沟槽填充
+WO-2021008635-A3,WO,2021-03-04,一种电感器件的电极制备方法,False,other,high,电感器件电极镀铜镍锡，非孔沟槽填充
+EP-3540835-A1,EP,2019-09-18,Electrolytic copper foil for secondary battery and method for producing same,False,other,high,电解铜箔制造，非孔填充或添加剂化学
+CN-114703519-A,CN,2022-07-05,Manufacturing process of additive for high-speed copper deposition,False,unknown,low,(JSON截断，靠正则兜底)
+CN-106567118-A,CN,2017-04-19,Method for preparing Ni-SiC composite coating on inner surface of hollow workpiece,False,other,high,Ni-SiC复合镀层，非酸性硫酸铜孔填充
+TW-202500807-A,TW,2025-01-01,Bonding copper wire plated with palladium and gold and electroplating process thereof,False,other,high,鍍鈀金鍵合銅線，非酸性硫酸銅填充或添加劑
+JP-7200436-B1,JP,2023-01-06,,False,unknown,low,标题与摘要均为空，无法判断
+WO-2018066007-A9,WO,2018-08-23,"A galvanic and thermal process to obtain the coloration of metals, in particular precious metals",False,other,high,摘要为金属着色，galvanic deposition与热处理，非酸性硫酸铜填充
+JP-5544456-B2,JP,2014-07-09,,False,unknown,low,无标题和摘要内容
+CN-113846369-A,CN,2021-12-28,Electrochemical deposition device,False,other,high,电化学沉积装置结构，未涉及孔填充或添加剂
+JP-2026069550-A,JP,2026-04-23,Dielectric film forming composition,False,other,high,介电膜组合物，非酸性硫酸铜电镀填充
+KR-20190126179-A,KR,2019-11-08,,False,unknown,low,未提供标题和摘要，无法判断
+US-2020058588-A1,US,2020-02-20,Formation of semiconductor devices including electrically programmable fuses,False,unknown,high,摘要仅涉及电可编程熔丝与空洞，未提酸性硫酸铜电镀填充
+JP-2022127486-A,JP,2022-08-31,Manufacturing method for wiring board,False,unknown,low,(JSON截断，靠正则兜底)
+CN-101821906-A,CN,2010-09-01,Electrical contact element and method for producing the same,False,other,high,涉及锡层与扩散阻挡层热处理，非酸性硫酸铜孔填充
+US-2016160353-A1,US,2016-06-09,Interlocked plated polymers,False,other,high,聚合物金属镀层互锁，非孔填充或添加剂
+US-2017345737-A1,US,2017-11-30,Advanced through substrate via metallization in three dimensional semiconductor integration,False,tsv,high,摘要为TSV金属化，未提酸性硫酸铜电镀
+TW-I718090-B,TW,2021-02-11,銅之高速填充方法,True,unknown,high,酸性銅鍍敷液填充孔或溝，含硫酸離子
+CN-106460213-A,CN,2017-02-22,Cyanide electrolytic gold plating bath and bump formation method using same,False,other,high,氰化物电解镀金浴及金凸块，非酸性硫酸铜填充
+US-2015285756-A1,US,2015-10-08,Pencil graphite electrode modified with porous copper for nitrophenol electrochemical detection,False,other,high,用于4-NP电化学检测，非孔/沟槽填充
+US-9524935-B2,US,2016-12-20,Filling cavities in an integrated circuit and resulting devices,False,other,high,仅提金属填充空腔，未提酸性硫酸铜电镀
+CN-104625941-B,CN,2018-09-04,Wafer processing apparatus,False,other,high,仅电镀设备结构，未提铜填充或添加剂
+US-2019229051-A1,US,2019-07-25,Interconnect via with grown graphitic material,False,other,high,graphitic via，非酸性硫酸铜填充
+CN-108486622-B,CN,2020-10-30,Nickel-chromium nanolaminate coating with high hardness,False,other,high,电沉积镍铬纳米层压涂层，非酸性硫酸铜填充
+JP-2009029776-A,JP,2009-02-12,Metal-plating composition and method,False,other,high,摘要含铜锡镍金等多种金属，未提孔/沟槽填充
+TW-I920604-B,TW,2026-04-01,基於從非臨場式計量的晶圓結果的電鍍製程參數的自動撥入,False,other,high,摘要仅提金属电镀与正反向电流，未提酸性硫酸铜或孔填充
+CN-116043265-A,CN,2023-05-02,Hierarchical NiO x Preparation method and application of/CoP self-supporting electrode,False,other,high,摘要为NiOx/CoP析氢电极，非酸性硫酸铜填充
+JP-6176235-B2,JP,2017-08-09,,False,unknown,low,标题与摘要均为空，无内容可判
+CN-112410839-A,CN,2021-02-26,Surface treatment method,False,other,high,仅回收电镀液，非孔填充或添加剂
+EP-2394322-A2,EP,2011-12-14,"Porous three dimensional copper, tin, copper-tin, copper-tin-cobalt, and copper-tin-cobalt-titanium electrodes for batteries and ultra capacitors",False,other,high,用于电池/电容器多孔电极，非孔填充
+EP-3510185-A1,EP,2019-07-17,"Processes for providing laminated coatings on workpieces, and articles made therefrom",False,other,high,摘要为滚镀等层状涂层，未涉及酸性硫酸铜孔填充
+US-2024254277-A1,US,2024-08-01,"Polymer, leveling agent and preparation method thereof, electroplating solution, and electroplating method",True,unknown,low,摘要提及整平剂用于电镀液，但未明确酸性硫酸铜或孔填充
+CN-110938848-A,CN,2020-03-31,Composition for electrolytic deposition of copper and acid copper electroplating solution,True,pcb_via,high,酸性铜电镀添加剂，具整平性，可填充微盲孔
+EP-3322268-B1,EP,2022-08-10,"Method for producing printed circuit board, and resin composition",False,unknown,low,摘要为空，标题仅涉及印制电路板及树脂组合物，无电镀填充内容
+US-10941500-B1,US,2021-03-09,Method and system for diamond electrodeposition,False,other,high,摘要为diamond/DLC电沉积，非酸性硫酸铜孔填充
+KR-20190101466-A,KR,2019-08-30,,False,unknown,low,标题摘要为空，无法判断
+CN-113748233-A,CN,2021-12-03,Anode holder and plating device,False,other,high,阳极保持器及镀覆装置结构，未涉及孔填充或添加剂化学
+TW-I836811-B,TW,2024-03-21,Method for manufacturing laminates,False,other,high,摘要为三嗪系矽烷耦合剂形成基底層，非孔填充
+US-2018171498-A1,US,2018-06-21,Leveling additives for electrodeposition,False,other,high,非水体系整平剂，未提酸性硫酸铜或孔填充
+US-2017012001-A1,US,2017-01-12,Self-aligned barrier and capping layers for interconnects,False,other,high,摘要为Mn/Cr/V阻挡与覆盖层，非孔填充
+CN-118685829-A,CN,2024-09-24,线路板整孔液及其复配工艺,True,pcb_via,high,线路板整孔液处理孔壁后电镀满孔，涉及PCB微孔填充
+US-2025226228-A1,US,2025-07-10,Substrate processing method and substrate processing system,False,other,high,Ru膜非电解镀，非酸性硫酸铜孔填充
+KR-102172625-B1,KR,2020-11-02,Copper pillars and methods of making the same,False,other,low,仅有标题“Copper pillars”，指铜柱凸点，非孔填充，摘要为空
+US-2019036126-A1,US,2019-01-31,"Electrolytic copper foil having high tensile strength, electrode including the same, secondary battery including the same, and method of manufacturing the same",False,other,high,电解铜箔制造，涉及拉伸强度，与孔填充无关
+JP-2001003191-A,JP,2001-01-09,Electrolytic copper plating solution,True,unknown,high,含光亮剂R'-S-R-SO3X，用于高深宽比开口填充
+TW-432124-B,TW,2001-05-01,Electrolytic copper foil with high post heat tensile strength and its manufacturing method,False,other,high,电解铜箔制造，非孔/沟槽填充
+CN-104105821-A,CN,2014-10-15,Method of manufacturing sliding bearing,False,other,high,滑动轴承复合镀层，非孔填充
+WO-2019075898-A1,WO,2019-04-25,Three-step pre-wetting method in through-silicon-via electroplating,True,tsv,high,TSV电镀预润湿，含种子铜层
+WO-2006095947-A1,WO,2006-09-14,Method of forming electron emitter tips using copper-carbon nanotube composite electroplating,False,other,high,铜-碳纳米管复合电镀用于电子发射尖端，非孔填充
+CN-101743639-B,CN,2011-11-30,用于半导体部件的接触结构及其制造方法,False,unknown,high,摘要仅提阻挡层防离子扩散，未涉及电镀填充
+CN-102549196-B,CN,2015-07-22,Process for applying a metal coating to a non-conductive substrate,False,other,high,摘要为基体金属化，未提孔/沟槽填充
+JP-WO2016208672-A1,JP,2017-10-05,,False,unknown,low,标题与摘要均为空，无法判断
+WO-2022145779-A1,WO,2022-07-07,Surface-treated copper foil and circuit board comprising same,False,other,high,铜箔表面处理及凸起层，非孔填充
+US-6309524-B1,US,2001-10-30,Methods and apparatus for processing the surface of a microelectronic workpiece,False,other,high,摘要描述电镀反应器、接触组件等设备结构，未提及孔填充或添加剂
+CN-109252206-B,CN,2024-03-29,Electroplating clamp capable of preventing reverse plating,False,other,high,电镀夹具结构，防反镀，非孔填充或添加剂
+US-6297157-B1,US,2001-10-02,Time ramped method for plating of high aspect ratio semiconductor vias and channels,True,tsv,high,半导体通孔电镀，正反向脉冲，减少空洞
+CN-111501072-B,CN,2021-01-05,一种电镀铜镀液去钝化剂及电镀铜镀液,False,other,high,去钝化剂缓解阳极钝化，非孔填充添加剂
+KR-20170037750-A,KR,2017-04-05,Surface-treated Copper Foil and Method of manufacturing of the same,False,other,high,电解铜箔粗化形成nodule，属铜箔制造非孔填充
+KR-20170017739-A,KR,2017-02-15,"Method of electroplating photoresist defined features from copper electroplating baths containing reaction products of imidazole compounds, bisepoxides and halobenzyl compounds",True,other,high,铜电镀液含咪唑反应产物，用于光刻胶限定特征
+EP-2063466-A2,EP,2009-05-27,Interconnection element and method of fabrication thereof,False,other,high,摘要为悬臂互连结构，沉积弹簧材料，未涉及酸性硫酸铜孔填充
+CN-109056002-A,CN,2018-12-21,A kind of through-hole isolation method acid copper plating process and its device,False,other,high,摘要为通孔隔离法酸铜电镀工艺及装置，未涉及孔填充或添加剂化学
+US-10794461-B2,US,2020-10-06,Method for forming a welded assembly and related welded assembly,False,other,high,齿轮焊接、切齿与热处理，非电镀填充
+CN-113913903-B,CN,2023-04-28,Electroplating device and electroplating method,False,other,high,电镀装置结构，未涉及孔填充或添加剂
+EP-2624266-A1,EP,2013-08-07,Method for forming electric copper plating film on surface of rare earth permanent magnet,False,other,high,稀土磁体表面电解铜镀膜，非孔沟槽填充
+US-2015299891-A1,US,2015-10-22,Methods and apparatuses for electroplating nickel using sulfur-free nickel anodes,False,other,high,摘要为镍电镀，非酸性硫酸铜孔填充
+US-10941504-B2,US,2021-03-09,Plating method and plating apparatus,False,unknown,high,摘要仅提via-hole填金属与添加剂，未提酸性硫酸铜
+US-2004076051-A1,US,2004-04-22,Electro- and electroless plating of metal in the manufacturing of PCRAM devices,False,other,high,电镀用于PCRAM上电极，非孔填充或酸性铜添加剂
+US-11152020-B1,US,2021-10-19,Electrodeposition of thermally stable alloys,False,other,high,软磁材料合金电镀，非酸性硫酸铜填充
+TW-200533789-A,TW,2005-10-16,Method and apparatus for electroplating,False,unknown,high,仅金属电镀装置与加热电解液，未提填充或添加剂
+US-2007272560-A1,US,2007-11-29,Method and compositions for direct copper plating and filing to form interconnects in the fabrication of semiconductor devices,True,damascene,high,摘要提及半导体互连铜填充及电解铜浴添加剂
+US-2017152607-A1,US,2017-06-01,High resistance virtual anode for electroplating cell,False,other,high,虚拟阳极电镀槽结构，属设备结构
+US-8741113-B2,US,2014-06-03,Method and electrode for defining and replicating structures in conducting materials,False,unknown,high,ECPR蚀刻/镀覆图案，未提孔填充或添加剂
+US-7736753-B2,US,2010-06-15,Formation of nanostructures comprising compositionally modulated ferromagnetic layers by pulsed ECD,False,other,high,铁磁层电镀，非酸性硫酸铜孔填充
+US-9435045-B2,US,2016-09-06,"Reaction products of guanidine compounds or salts thereof, polyepoxides and polyhalogens",True,other,high,摘要提及用作铜电镀整平剂，属添加剂化学
+WO-2006013735-A8,WO,2006-09-21,Composite copper foil and method for production thereof,False,other,high,复合铜箔制造，涉及支撑金属层剥离，非孔填充
+US-12158700-B2,US,2024-12-03,"Photosensitive resin composition, method for forming resist pattern, method for manufacturing plated molded article, and semiconductor apparatus",False,other,high,摘要仅涉及光敏树脂和光酸产生剂，未提铜电镀填充
+KR-20140110962-A,KR,2014-09-17,Method for combined through-hole plating and via filling,True,pcb_via,low,标题含through-hole plating与via filling，摘要为空
+CN-113355676-B,CN,2024-05-24,用于处理电路板和/或基板制造的含金属盐介质的方法,False,other,high,处理含金属盐介质，非孔填充或添加剂
+EP-3070185-A4,EP,2017-06-28,Conductive film-forming bath,False,unknown,low,摘要为空，仅标题无法判断酸性硫酸铜填充
+JP-7894429-B2,JP,2026-07-23,,False,unknown,low,未提供标题和摘要内容
+US-2016157356-A1,US,2016-06-02,"Surface-treated copper foil, copper foil with carrier, substrate, resin substrate, printed wiring board, copper clad laminate and method for producing printed wiring board",False,other,high,铜箔表面处理及覆铜板，非孔填充或添加剂化学
+WO-0204715-A2,WO,2002-01-17,"Deposition uniformity control for electroplating apparatus, and associated method",False,other,high,摘要仅涉及电镀装置均匀性及基板定位，未提酸性铜填充
+EP-2840623-B1,EP,2019-03-13,Method of manufacturing lighting tiles,False,other,high,标题为照明瓦片制造，未涉及铜电镀填充
+KR-100859899-B1,KR,2008-09-23,Electrochemical methods for polishing copper films on semiconductor substrates,False,other,high,标题为铜膜电化学抛光，非孔/沟槽填充
+CN-115466991-B,CN,2025-04-25,一种具有高稳定性能的加强大幅宽阴极辊结构,False,other,high,阴极辊结构属电镀设备，未涉及孔填充或添加剂
+CN-117512750-A,CN,2024-02-06,一种晶圆电镀机晶圆缺口校准挡片及校准方法,False,other,high,晶圆缺口校准挡片属设备结构，非孔填充或添加剂
+US-6299753-B1,US,2001-10-09,Double pressure vessel chemical dispenser unit,False,unknown,high,摘要为电镀液输送设备，未提孔填充或添加剂
+KR-100865448-B1,KR,2008-10-28,Electro chemical plating apparatus and method thereof,False,other,high,电镀设备结构，改变电接触件位置沉积铜种子层，非孔填充或添加剂
+EP-1262782-A2,EP,2002-12-04,"Mounting spring elements on semiconductor devices, and wafer-level testing methodology",False,other,high,摘要涉及半导体测试和弹性接触结构，与酸性硫酸铜电镀无关
+CN-103484902-A,CN,2014-01-01,Metal plating for ph sensitive applications,False,other,high,在导电轨迹上镀铜层，非孔/沟槽填充
+US-2009095515-A1,US,2009-04-16,"Electro-deposited copper foil, surface-treated copper foil using the electro-deposited copper foil and copper clad laminate using the surface-treated copper foil, and a method for manufacturing the electro-deposited copper foil",False,other,high,电沉积铜箔制造，非孔/沟槽填充
+CN-107046768-A,CN,2017-08-15,"Flexible printed board copper foil, copper clad layers stack, flexible printed board and electronic device using it",False,other,high,柔性印刷基板用铜箔，关注弯曲性和蚀刻性，非孔填充
+WO-2019234085-A1,WO,2019-12-12,Electroless copper or copper alloy plating bath and method for plating,False,other,high,化学镀铜浴，非酸性硫酸铜电镀填充
+US-2016309596-A1,US,2016-10-20,Methods for forming cobalt interconnects,False,other,high,钴/镍互连，非酸性硫酸铜孔填充
+CN-116516426-A,CN,2023-08-01,镀铜用组合物和使用该组合物制造含铜导体的方法,True,damascene,low,摘要提及整平剂和镀铜组合物，但未明确孔/沟槽填充
+CN-101535531-A,CN,2009-09-16,Electroplating method,False,other,high,摘要为超临界流体中金属粉末共沉积，非孔填充或添加剂化学
+US-2016315159-A1,US,2016-10-27,Low resistance sinker contact,False,other,high,sinker contact填充金属，非酸性硫酸铜孔填充
+US-2015299885-A1,US,2015-10-22,Method for coating the surface of an organic or metallic material with particular organic compounds by means of a pulsed-current electrochemical reduction of the diazonium ions of said organic compounds,False,other,high,重氮盐脉冲电流还原接枝涂层，非酸性硫酸铜孔填充
+TW-201642718-A,TW,2016-12-01,配線用基板之製造方法,False,other,high,摘要仅提电镀形成金属层，未提酸性硫酸铜或填充
+CN-109786752-B,CN,2020-11-10,电解铜箔及其制造方法以及包括该电解铜箔的二次电池,False,other,high,电解铜箔用于二次电池集电体，非孔填充
+KR-100387565-B1,KR,2003-10-10,Method for manufacturing wavelength transferred body,False,other,high,摘要为金银铜涂层制品，未涉及孔填充或添加剂
+CN-110382747-A,CN,2019-10-25,Composite chrome plating overlay film and piston ring with the overlay film,False,other,high,复合镀铬活塞环，非酸性硫酸铜孔填充
+CN-106521494-A,CN,2017-03-22,"Ni, S codoped TiO2 film, application and preparation method thereof",False,other,high,涉及Ni-P-SnO2复合镀层与TiO2薄膜，非酸性硫酸铜孔填充
+WO-2014092335-A1,WO,2014-06-19,Method for improving adhesion between polymer film and metal layer,False,other,high,涉及聚合物膜与金属层粘附，非孔填充或添加剂
+TW-202548095-A,TW,2025-12-16,Inert anode reaction chamber,False,other,high,阳极腔、惰性阳极、膜属电镀设备结构
+EP-4230775-A1,EP,2023-08-23,Tin alloy plating solution,False,other,high,锡合金电镀液，含锡盐和整平剂，非酸性硫酸铜填充
+CN-105358741-B,CN,2018-04-20,镀敷叠层体的制造方法及镀敷叠层体,False,other,high,摘要为锡/银镀敷叠层体，涉及耐磨导电滑动，非酸性硫酸铜填充
+JP-5379528-B2,JP,2013-12-25,,False,other,high,涉及可剥离电解铜箔及载体箔，非孔填充或添加剂
+JP-6899040-B1,JP,2021-07-07,,False,unknown,low,无标题摘要内容，无法判断
+US-2020264112-A1,US,2020-08-20,Method and apparatus for monitoring edge bevel removal area in semiconductor apparatus and electroplating system,False,other,high,监测边缘斜角去除区，非孔填充或添加剂
+US-2018016694-A1,US,2018-01-18,Low stress property modulated materials and methods of their preparation,False,other,high,摘要仅述电沉积低应力涂层，未提孔填充或添加剂
+KR-20020062621-A,KR,2002-07-26,Lift and rotate assembly for use in a workpiece processing station and a method of attaching the same,False,other,high,升降旋转组件，属设备结构，与填充无关
+CN-105431987-A,CN,2016-03-23,Method for fabrication of anisotropic conductive member and method for fabrication of anisotropic conductive bonding package,False,other,high,摘要未提酸性硫酸铜电镀或铜，仅'导电构件填充微孔'
+US-2005061661-A1,US,2005-03-24,Electrodeposition device and electrodeposition system for coating structures which have already been made conductive,False,other,high,电镀设备结构，未涉及酸性硫酸铜孔填充或添加剂
+CN-121451185-B,CN,2026-04-28,一种高抗剥离、高抗氧化的pet复合铜箔及其制备方法,False,other,high,PET复合铜箔电解沉积，非孔/沟槽填充
+JP-2024513852-A,JP,2024-03-27,,False,unknown,low,无标题摘要，无法判断填充或添加剂
+US-10190228-B2,US,2019-01-29,Copper electroplating baths and electroplating methods capable of electroplating megasized photoresist defined features,True,other,low,铜电镀液含杂环氮共聚物，用于光刻胶大特征填充
+JP-4011336-B2,JP,2007-11-21,,False,unknown,low,标题与摘要均为空，无法判断
+EP-3317437-A1,EP,2018-05-09,Cobalt filling of interconnects in microelectronics,False,other,high,摘要为钴电镀填充，非酸性硫酸铜体系
+US-6238540-B1,US,2001-05-29,Method for microplasma electrolytic processing of surfaces of electroconductive materials,False,other,high,微等离子电解表面处理，非孔填充
+CN-115012007-B,CN,2023-09-26,"Copper-graphene electroplating solution, copper-graphene composite foil and preparation method thereof",False,other,high,制备铜-石墨烯复合箔，非孔填充
+JP-2011225991-A,JP,2011-11-10,Method of direct electrodeposition on semiconductor,False,other,high,仅提半导体上金属电沉积及电流波形，未提酸性硫酸铜或孔填充
+CN-104372392-A,CN,2015-02-25,Method for improving uniformity of small-curvature semiarc-surface chromium coating,False,other,high,涉及铬镀层，非酸性硫酸铜孔填充
+CN-115956143-A,CN,2023-04-11,用于形成半导体特征结构的电化学组件,False,other,high,电沉积头定位设备，未提孔填充或添加剂
+TW-201618210-A,TW,2016-05-16,半導體處理用大氣電漿設備,False,other,high,大氣電漿處理金屬種子層，非酸性硫酸銅電鍍填充
+CN-112064084-A,CN,2020-12-11,Preparation method of metal monoatomic titanium suboxide electrode,False,other,high,摘要为亚氧化钛电极制备，产双氧水，非酸性硫酸铜电镀填充
+US-7153590-B2,US,2006-12-26,Composite copper foil and manufacturing method thereof,False,other,high,涉及复合铜箔及载体箔制造，非孔填充或添加剂
+TW-I651421-B,TW,2019-02-21,"Electrolytic copper foil, electrode comprising the same, secondary battery comprising the same, and method for manufacturing the same",False,other,high,电解铜箔避免卷对卷褶皱，非孔填充
+US-11266332-B2,US,2022-03-08,Muting glucose sensor oxygen response and reducing electrode edge growth with pulsed current plating,False,other,high,铂黑电镀葡萄糖传感器电极，非铜填充
+KR-101719115-B1,KR,2017-03-22,Carbon support catalyst,False,other,low,标题为碳载催化剂，摘要缺失，与酸性硫酸铜填孔无关
+CN-114031769-B,CN,2024-03-26,"Quaternary ammonium salt leveling agent, preparation method thereof, electroplating solution containing quaternary ammonium salt leveling agent and electroplating method",True,pcb_via,high,季铵盐整平剂用于盲孔填充，涉及电镀液添加剂
+US-9691425-B2,US,2017-06-27,Laminating magnetic cores for on-chip magnetic devices,False,other,high,磁性层与隔离层叠层，非铜电镀填充
+CN-112760682-A,CN,2021-05-07,Additive for improving pinhole of 4.5-micron lithium ion electrolytic copper foil,False,other,high,锂离子电解铜箔针孔添加剂，非孔/沟槽填充
+JP-7632594-B2,JP,2025-02-19,,False,unknown,low,标题与摘要均为空，无内容可判断
+TW-202146710-A,TW,2021-12-16,Electrohydrodynamic ejection printing and electroplating for photoresist-free formation of metal features,False,unknown,high,未提酸性硫酸铜或孔/沟槽填充，仅金属特征部
+WO-2025006057-A1,WO,2025-01-02,Electroplating systems and methods,False,unknown,high,摘要仅描述电镀系统阳极电源结构，未提填充
+CN-110552031-A,CN,2019-12-10,Plastic electroplating process for automotive interior trim panel,False,other,high,汽车内饰塑料电镀，涉及ABS与铬酸，非酸性硫酸铜填孔
+EP-2855738-A4,EP,2016-01-27,Additives for producing copper electrodeposits having low oxygen content,False,unknown,high,摘要为空，标题仅提低氧铜沉积，未涉及孔填充或添加剂化学
+JP-2016148023-A,JP,2016-08-18,Amino sulfonic acid based polymers for copper electroplating,True,unknown,high,摘要称聚合物用作铜电镀浴整平剂，属添加剂化学
+TW-I465334-B,TW,2014-12-21,"Electronic material for electronic parts and method for manufacturing the same, use of its connector terminals, connectors and electronic parts",False,other,high,连接器端子金属层，非酸性硫酸铜孔填充
+CN-120231103-A,CN,2025-07-01,铜箔、含该铜箔的电极、含该电极的二次电池及其制法,False,other,high,涉及铜箔及二次电池电极，非孔填充
+WO-2018215057-A1,WO,2018-11-29,"Noble metal salt preparation, a method for production thereof and use for electroplating",False,other,high,贵金属盐用于贵金属电镀，非酸性硫酸铜填充
+KR-101659841-B1,KR,2016-09-26,"Copper foil with attached carrier foil, method for manufacturing copper foil with attached carrier foil, and copper clad laminate board for laser beam drilling obtained by using copper foil with attached carrier foil",False,other,high,铜箔及载体箔制造，非孔填充
+US-2004129576-A1,US,2004-07-08,Electrolytic processing apparatus and method,False,other,high,电解处理装置，含抛光面、电极头，属设备结构
+TW-201439383-A,TW,2014-10-16,錫或錫合金電鍍液,False,other,high,锡或锡合金电镀液，非酸性硫酸铜，属其他金属电镀
+KR-102530410-B1,KR,2023-05-09,Plating apparatus,False,other,high,标题为电镀设备，摘要为空，无填充或添加剂内容
+KR-100729061-B1,KR,2007-06-14,Copper electrolytic solution containing polymer having dialkylamino group of specified structure and organic sulfur compound as additive and electrolytic copper foil produced therewith,False,other,high,标题为电解铜箔及电解液添加剂，非孔填充
+CN-105418891-B,CN,2019-03-22,杂环氮化合物，聚环氧化物和多卤化物的反应产物,True,unknown,high,摘要称可作整平剂用于铜电镀液
+US-9704826-B2,US,2017-07-11,Chip on package structure and method,False,unknown,high,仅封装vias/dies，未提酸性硫酸铜电镀
+US-2021272910-A1,US,2021-09-02,Chemical direct pattern plating method,False,other,high,摘要仅提互连层、金属线、阻挡层，未提酸性硫酸铜或孔填充
+US-12077876-B2,US,2024-09-03,"System for reliable, high throughput, complex electric field generation, and method for producing coatings therefrom",False,other,high,摘要为电沉积波形控制器及纳米层状合金，非孔填充
+KR-20200043273-A,KR,2020-04-27,Tin alloy plating solution,False,other,high,锡合金电镀液，非酸性硫酸铜孔填充
+KR-20020095179-A,KR,2002-12-20,Method and apparatus for electrodeposition of uniform film with minimal edge exclusion on substrate,False,other,high,标题为电沉积均匀膜及边缘排除装置，非孔填充
+EP-3271168-A4,EP,2019-03-13,Flexible and compliant thermal interface materials,False,unknown,high,标题为热界面材料，非铜电镀填充
+KR-20180094561-A,KR,2018-08-24,"Polymer-metal catalytic hybrid materials for water oxidation catalysis, and method of manufacturing the same",False,other,high,水氧化催化材料，非酸性硫酸铜电镀填充
+TW-I870270-B,TW,2025-01-11,負極材料用銅箔原材料製備裝置,False,other,high,铜箔原材料制备，非孔填充
+US-10985378-B2,US,2021-04-20,Electrolyzed copper foil and current collector of energy storage device,False,other,high,摘要为电解铜箔及集流体，非孔填充或添加剂
+CN-107868965-B,CN,2019-05-28,一种用于控制镀铬钢板表面氧化铬量的方法,False,other,high,镀铬钢板表面氧化铬控制，非酸性硫酸铜孔填充
+EP-3276046-A4,EP,2018-11-21,Plating solution using ammonium salt,False,unknown,low,仅提铵盐电镀液，未涉及铜填充或添加剂
+US-2025043452-A1,US,2025-02-06,Systems and methods for high density electrochemical additive manufacturing with cmos microanode array,False,other,high,摘要为additive manufacturing与microanode array电沉积，非孔填充
+EP-1461478-A2,EP,2004-09-29,Composite plating film and a process for forming the same,False,other,high,镍铜复合镀膜关注耐磨润滑，非酸性铜填充
+CN-118407098-A,CN,2024-07-30,热管理用金属基金刚石复合材料电沉积-放电循环加工方法,False,other,high,摘要为金刚石复合材料电沉积-放电加工，非孔填充
+US-6867136-B2,US,2005-03-15,Method for electrochemically processing a workpiece,True,damascene,low,摘要称在半导体features/cavities上镀铜形成平面层
+EP-0909839-B1,EP,2002-12-11,Galvanic hard chromium layer,False,other,high,标题为电镀硬铬层，与酸性硫酸铜填充无关
+CN-116724145-A,CN,2023-09-08,用于蚀刻塑料衬底的至少一个表面的方法,False,other,high,摘要为蚀刻塑料衬底，用高锰酸根离子及磷酸，非铜电镀填充
+CN-100469948-C,CN,2009-03-18,一旦进入金属沉积用来倾斜基片的方法和相关设备,False,other,high,摘要仅述倾斜基片限制气泡及电镀设备结构，未提孔填充或添加剂
+WO-2018155592-A1,WO,2018-08-30,"Method for producing hollow structure, plated composite and hollow structure",False,other,high,铜镀层包覆铝芯，溶铝制中空散热结构，非孔填充
+EP-2417285-B1,EP,2014-07-16,Composition for metal plating comprising suppressing agent for void free submicron feature filling,True,unknown,low,标题含suppressing agent及feature filling
+TW-I518213-B,TW,2016-01-21,導電性結構之形成方法,False,unknown,low,摘要为空，仅标题「導電性結構之形成方法」无法判断是否酸性硫酸铜填充
+KR-20170140076-A,KR,2017-12-20,Power supply member capable of supplying power to anode and plating apparatus,False,other,high,阳极供电构件，非孔填充
+CN-104862750-B,CN,2018-02-06,Electrodeposition composition and the method using the composition coating semiconductor substrate,False,unknown,low,(JSON截断，靠正则兜底)
+US-2010108525-A1,US,2010-05-06,Light-induced plating,False,other,high,光诱导镀覆设备，未涉及酸性硫酸铜或孔填充
+JP-5579928-B2,JP,2014-08-27,,False,unknown,low,标题为None、摘要为空，无内容可判断
+US-2014322859-A1,US,2014-10-30,Fabrication of ionic liquid electrodeposited cu-sn-zn-s-se thin films and method of making,False,other,high,CZTS/CZTSS薄膜沉积，非孔填充
+JP-2017088940-A,JP,2017-05-25,Porous nickel thin film and method of producing the same,False,other,high,镍镀膜多孔薄膜，非酸性硫酸铜孔填充
+CN-108546865-A,CN,2018-09-18,A kind of preparation method of high-strength Antioxidant alloy material,False,other,high,合金材料制备，非酸性硫酸铜电镀填充
+CN-1636084-A,CN,2005-07-06,Dynamic pulse plating for high aspect ratio features,False,unknown,high,摘要仅称金属沉积，未提酸性硫酸铜或添加剂
+CN-109183105-A,CN,2019-01-11,A method of side washing position in correction and monitoring copper plating,False,other,high,涉及铜电镀侧洗位置校正监测，非孔填充
+KR-20200121689-A,KR,2020-10-26,metallic multi-layer thin film and method thoereof,False,other,high,多层金属箔增强机械强度，非孔填充
+WO-2008076677-A1,WO,2008-06-26,Methods and systems for barrier layer surface passivation,False,unknown,high,仅提gapfill copper与barrier passivation，未提酸性硫酸铜电镀或添加剂
+US-11118278-B2,US,2021-09-14,Enhanced plating bath and additive chemistries for cobalt plating,False,other,high,钴电镀浴及添加剂，非酸性硫酸铜
+CN-120344722-A,CN,2025-07-18,能够防止撕裂或褶皱缺陷的铜箔、包括该铜箔的电极、包括该铜箔的二次电池及其制造方法,False,other,high,涉及铜箔及二次电池电极，非孔槽填充或添加剂化学
+JP-7206364-B1,JP,2023-01-17,,False,unknown,high,标题摘要均缺失，无法判断相关性
+US-2007227895-A1,US,2007-10-04,Crystalline chromium deposit,False,other,high,摘要为三价铬电镀铬沉积，非酸性硫酸铜孔填充
+TW-201739972-A,TW,2017-11-16,Apparatus and method for treating electrolyte,False,other,high,仅电解液铜离子移动还原，未涉及孔填充
+US-2022076858-A1,US,2022-03-10,"Flexible conductive thin film based on silver powder and pdms, and preparation method therefor",False,other,high,银粉与PDMS柔性导电膜，非酸性硫酸铜电镀填充
+US-10147510-B1,US,2018-12-04,Electroplated AU for conformal coating of high aspect ratio silicon structures,False,other,high,电镀AU保形涂覆光栅，非酸性硫酸铜填充
+CN-117947468-A,CN,2024-04-30,Electrolytic preparation method of ultra-high purity copper,False,other,high,电解制备超纯铜，非孔填充
+CN-110158124-A,CN,2019-08-23,A kind of electro-coppering leveling agent and its electroplate liquid of application,True,pcb_via,high,电镀铜整平剂吸附盲孔口，提升填孔率
+KR-20120014383-A,KR,2012-02-17,Apparatus to plate substrate,False,other,high,电镀设备结构，控制边缘过度镀覆，未涉及孔填充或添加剂
+KR-20220141326-A,KR,2022-10-19,,False,unknown,low,标题为None、摘要为空，无法判断
+EP-1067221-A3,EP,2004-09-08,Method and apparatus for plating substrate and plating facility,False,damascene,high,电镀设备结构；仅提填充互连沟槽
+JP-2017526115-A,JP,2017-09-07,,False,unknown,low,标题为None且摘要为空，无内容可判
+US-2007077441-A1,US,2007-04-05,Metal plating using seed film,False,other,high,摘要为种子膜与电容结构，未提孔/沟槽填充或添加剂
+US-2024179849-A1,US,2024-05-30,Laminate for wiring board,False,other,high,摘要仅提绝缘基板层和铜布线，未涉及电镀填充
+WO-2004009879-A1,WO,2004-01-29,Plating device,False,other,high,电镀设备结构，未提酸性硫酸铜或孔填充
+US-2017338356-A1,US,2017-11-23,System and method for manufacturing photovoltaic structures with a metal seed layer,False,other,high,光伏结构电镀金属栅，非孔填充
+JP-2024539353-A,JP,2024-10-28,,False,unknown,low,标题为None且摘要为空，无内容可判断
+US-2018291517-A1,US,2018-10-11,Electroplating apparatus for tailored uniformity profile,False,unknown,high,摘要为电镀均匀性 apparatus/shield，未提酸性硫酸铜或孔填充
+WO-2020006532-A1,WO,2020-01-02,Zincating and doping of metal liner for liner passivation and adhesion improvement,False,other,high,涉及金属衬里锌化与自形成阻挡层，非铜电镀填充
+KR-20160011594-A,KR,2016-02-01,Film-forming metal solution and metal film-forming method,False,other,high,摘要为金属膜形成液，未涉及酸性硫酸铜或孔填充
+TW-201736607-A,TW,2017-10-16,Titanium Copper Foil Having Plated Layer,False,other,high,钛铜箔及Sn镀层，涉及焊接粘附与蚀刻，非孔填充
+CN-120272997-A,CN,2025-07-08,Metal electroplating composition and application method thereof,True,pcb_via,high,摘要提及整平剂、无孔洞缺陷、解决孔口封闭、通孔盲孔填充
+CN-114642084-A,CN,2022-06-17,填充印刷电路板和其他基板中的通孔的单步电解方法,True,pcb_via,high,铜填充PCB通孔和微过孔，酸性镀液含增亮剂平整剂
+CN-107920424-B,CN,2022-03-04,布线基板的制造方法,False,other,high,摘要讲布线基板制造，未提酸性硫酸铜电镀或添加剂
+US-2014252619-A1,US,2014-09-11,Interconnect structure that avoids insulating layer damage and methods of making the same,True,damascene,high,摘要提及damascene opening及填充导电层
+CN-109952391-A,CN,2019-06-28,The method of offer laminate coat and product prepared therefrom on workpiece,False,other,high,滚镀/振动电镀制层压涂层，非孔填充
+US-12604560-B2,US,2026-04-14,Solar cells formed via aluminum electroplating,False,other,high,铝电镀太阳能电极，非酸性硫酸铜孔填充
+US-6372114-B1,US,2002-04-16,Method of forming a semiconductor device,False,other,high,仅提选择性沉积阻挡层、种子层和金属镀层，未涉孔填充
+CN-110541178-A,CN,2019-12-06,copper decoration brightener and preparation method thereof,False,other,high,铜装饰光亮剂，未涉及孔/沟槽填充
+US-10280528-B2,US,2019-05-07,Nickel-based electrochemical cell cathode with an alumina-coated co-deposit,False,other,high,镍基合金电沉积，非酸性硫酸铜孔填充
+KR-101099068-B1,KR,2011-12-26,Plating apparatus and plating method,False,other,high,仅电镀设备与方法，未涉及填充或添加剂
+KR-20010080395-A,KR,2001-08-22,Stratified composite material for sliding elements and method for the production thereof,False,other,high,摘要为空；标题为滑动元件复合材料
+EP-4032960-A4,EP,2023-09-27,Adhesive and antenna device,False,other,high,标题为粘合剂及天线装置，无电镀填充内容
+JP-3661763-B2,JP,2005-06-22,,False,other,high,铜箔表面处理，非孔填充
+CN-108624925-B,CN,2020-11-10,一种镁合金表面超疏水结构的复合制备方法,False,other,high,镁合金超疏水结构，含铜盐电沉积，非酸性硫酸铜孔填充
+US-2019244819-A1,US,2019-08-08,Semiconductor device and method for manufacturing semiconductor device,False,other,high,摘要为化学镀镍膜，非酸性硫酸铜填充
+US-11854829-B2,US,2023-12-26,Method for structuring a substrate,False,other,high,摘要为选择性蚀刻钛种子层并沉积铜导线，非孔/沟槽填充
+US-2021285119-A1,US,2021-09-16,Electrolytic treatment apparatus and electrolytic treatment method,False,unknown,high,电解处理设备结构，未提酸性硫酸铜或孔填充
+EP-3786315-A1,EP,2021-03-03,"Surface-treated copper foil, copper clad laminate, and printed wiring board",False,other,high,摘要为表面处理铜箔及覆铜板，非孔填充或电镀添加剂
+CN-115997049-B,CN,2026-03-24,基板支架、镀覆装置、镀覆方法以及存储介质,False,other,high,基板支架检测镀液泄漏，属镀覆装置结构
+US-2019284714-A9,US,2019-09-19,Process for forming a transition zone terminated superconformal filling,True,damascene,high,超共形填充凹槽，电沉积金属电解质含抑制剂
+KR-101877017-B1,KR,2018-07-12,Semiconductor reactor and method of forming coating layer on metallic substrate for semiconductor reactor,False,other,high,摘要为等离子电解氧化形成涂层，非酸性硫酸铜填孔
+EP-1092790-A2,EP,2001-04-18,Electroplating of copper from alkanesulfonate electrolytes,True,damascene,high,摘要提及trenches or vias金属化，属孔/沟槽填充
+KR-20010050311-A,KR,2001-06-15,Double pressure vessel chemical dispenser unit,False,other,high,电镀液分配设备，未涉及孔填充或添加剂化学
+WO-2023051766-A1,WO,2023-04-06,无氰电镀金镀液及其应用和电镀制金凸块的方法以及金凸块和电子部件,False,other,high,摘要为“无氰电镀金镀液”制金凸块，非酸性硫酸铜填充
+CN-108796563-B,CN,2021-05-07,Preparation method of rolled copper shading ring sheet and rolled copper shading ring sheet,False,other,high,遮光圈片电镀铜瘤层增粗糙，非孔沟槽填充
+CN-120344711-A,CN,2025-07-18,掩模的制造方法及掩模,False,unknown,high,摘要为掩模制造方法，涉及绝缘层、金属层和开口，未提酸性硫酸铜电镀或填充。
+JP-WO2009116347-A1,JP,2011-07-21,,False,unknown,low,无标题与摘要内容，无法判断
+US-6409904-B1,US,2002-06-25,Method and apparatus for depositing and controlling the texture of a thin film,False,other,high,摘要讲薄膜织构与冷加工，未提酸性硫酸铜或孔填充
+US-11094630-B2,US,2021-08-17,Formation of semiconductor devices including electrically programmable fuses,False,other,high,可编程熔丝，未提铜电镀填充
+JP-WO2019221106-A1,JP,2021-07-15,,False,unknown,low,未提供标题和摘要，无法判断
+KR-20020092444-A,KR,2002-12-11,"Copper-plating solution, plating method and plating apparatus",False,unknown,low,摘要为空，标题仅泛称镀铜液及设备，未提填充或添加剂
+WO-2024073866-A1,WO,2024-04-11,"Electrode, and use and preparation method thereof",False,other,high,摘要仅提反向脉冲电镀阳极，未提孔填充或添加剂
+KR-20140023236-A,KR,2014-02-26,"Electrolytic copper foil, and secondary battery collector and secondary battery using electrolytic copper foil",False,other,high,电解铜箔用于二次电池集流体，非孔沟槽填充
+KR-20020065352-A,KR,2002-08-13,Power source device for supplying plating current,False,other,high,仅涉及极性反转供电的电源装置，未提酸性硫酸铜或孔填充
+US-2014342178-A1,US,2014-11-20,"Electrolytic copper foil, and circuit board and flexible circuit board using the electrolytic copper foil",False,other,high,电解铜箔用于柔性电路板，涉及晶粒与弯曲特性，非孔填充或添加剂
+US-2017263499-A1,US,2017-09-14,Semiconductor manufacturing method,False,other,high,摘要仅提镀金属膜及清洗喷嘴，未涉及孔填充或添加剂
+CN-104195602-A,CN,2014-12-10,Composition for metal plating comprising suppressing agent for void free submicron feature filling,True,damascene,high,金属电镀抑制剂用于无空洞亚微米填充
+JP-2017190507-A,JP,2017-10-19,Plating apparatus and plating method,False,other,high,电镀设备结构，涉及stock storage移动，非孔填充或添加剂
+KR-20060072497-A,KR,2006-06-28,Apparatus and method for electro chemical plating,False,unknown,low,标题仅“电化学镀设备和方法”，未提酸性硫酸铜或孔填充
+US-2007218284-A1,US,2007-09-20,Graphite product and its fabrication method,False,other,high,石墨成型后覆盖金属涂层，与酸性硫酸铜孔填充无关
+CN-120390477-A,CN,2025-07-29,探测器电极制作方法及探测器,False,other,high,摘要为金电镀电极加厚，非酸性硫酸铜孔填充
+CN-121777518-A,CN,2026-04-03,铜箔复合体及其制备方法、铜箔及制备方法和应用,False,other,high,铜箔复合体制备，非孔填充
+KR-20240001018-A,KR,2024-01-03,,False,unknown,low,标题与摘要均为空，无内容可判断
+CN-120971122-A,CN,2025-11-18,Method for manufacturing TEM sample,False,other,high,电化学镀导电层保护TEM样品，非孔填充
+KR-20230007379-A,KR,2023-01-12,,False,unknown,low,无标题摘要，无法判断填充或添加剂
+US-2015368821-A1,US,2015-12-24,Fabricating Porous Metallic Coatings Via Electrodeposition and Compositions Thereof,False,other,high,摘要为多孔金属涂层电沉积，非孔填充
+CN-112447980-B,CN,2021-09-28,"Electrolytic copper foil, electrode comprising same and lithium ion battery",False,other,high,电解铜箔用于锂离子电池电极，非孔/沟槽填充
+JP-2008115469-A,JP,2008-05-22,Bar-code nanowire containing iron and gold and its manufacturing method,False,other,high,铁和金多层纳米线，脉冲电沉积，非酸性铜填孔
+TW-I638590-B,TW,2018-10-11,"Carrier copper foil, laminated body, printed wiring board, and printed wiring board manufacturing method",False,other,high,附載體銅箔剝離極薄銅層，與孔洞填充無關
+JP-2022033718-A,JP,2022-03-02,Antibacterial chromium electroplating,False,other,high,摘要为电镀铬抗菌涂层，非酸性硫酸铜孔填充
+CN-110892051-A,CN,2020-03-17,润滑系统中用于金属部件以改善摩擦性能的催化金属涂层,False,other,high,涉及润滑系统与催化材料，非铜电镀填充
+TW-202138632-A,TW,2021-10-16,維護構件、基板保持模組、鍍覆裝置、及維護方法,False,other,high,涉及基板夾具電接點維護與研磨體，非孔填充或添加劑
+JP-2007505996-A,JP,2007-03-15,,False,unknown,low,未提供标题和摘要，无法判断
+WO-2004057060-A3,WO,2005-12-01,Multi-chemistry electrochemical processing system,False,unknown,high,多化学液电镀系统属设备结构，未涉及酸性硫酸铜填充
+US-9260790-B2,US,2016-02-16,Method for preparing polycrystalline structures having improved mechanical and physical properties,False,other,high,电沉积后热处理晶粒长大，非孔填充或添加剂
+KR-20210091823-A,KR,2021-07-22,,False,unknown,high,标题与摘要均为空，无内容可判断
+CN-106164342-B,CN,2019-07-12,金属在导电氧化物衬底上的电镀,False,other,high,摘要为透明导电氧化物上镀锌/钴/铜，非孔填充
+WO-2013016067-A1,WO,2013-01-31,Light induced plating of metals on silicon photovoltaic cells,False,other,high,光伏电池金属接触电镀，非孔/沟槽填充
+EP-3321396-B1,EP,2021-07-07,Barrel plating or high-speed rotary plating using a neutral tin plating solution,False,other,high,摘要为空；标题为中性锡镀液滚镀，非酸性硫酸铜填充
+KR-20190068514-A,KR,2019-06-18,Electroplating apparatus for tailored uniformity profile,False,other,high,电镀均匀性控制，非孔填充或添加剂
+US-2018332714-A1,US,2018-11-15,Printed circuit board and method of fabricating the same,False,other,high,涉及PCB线路层与金表面处理，非孔填充
+CN-110528036-B,CN,2020-12-15,一种led支架电镀方法和led支架,False,other,high,LED支架电镀及镀层退火，非孔填充
+US-2014374267-A1,US,2014-12-25,Method to produce metal matrix nanocomposite,False,other,high,摘要为纳米片金属复合电沉积涂层，未涉及酸性硫酸铜或孔填充
+US-11158590-B1,US,2021-10-26,Capacitor interposer layer (CIL) in a die-to-wafer three-dimensional (3D) integrated circuit (IC) (3DIC),False,other,high,摘要仅涉及铜-铜键合与电容中介层，未提电镀填充
+JP-2023510776-A,JP,2023-03-15,,False,unknown,low,标题与摘要均为空，无内容可判断
+EP-1590506-A1,EP,2005-11-02,Stencil manufacture,False,other,high,丝网印刷模板电铸，非孔填充
+CN-109989083-A,CN,2019-07-09,Pretreating process is electroplated in the super roughening lead frame of one kind,False,other,high,酸铜电镀用于引线框架粗化，非孔填充
+US-2014234663-A1,US,2014-08-21,Coated articles and methods,False,other,high,仅electrodeposition涂层，无孔填充或添加剂
+CN-104349582-A,CN,2015-02-11,"Copper foil for circuit board, and circuit board",False,other,high,电解铜箔用于电路板，涉及树脂粘合与反射率，非孔填充
+US-2016076162-A1,US,2016-03-17,Film formation apparatus and film formation method for forming metal film,False,other,high,摘要为金属膜成膜装置，未提酸性硫酸铜或孔填充
+EP-3117027-A2,EP,2017-01-18,Electroplating of metals on conductive oxide substrates,False,other,high,在透明导电氧化物层上镀锌种子层及铜层，非孔填充
+CN-105401178-A,CN,2016-03-16,Electroplating and chemical plating combined plating solution used for zinc die cast alloy,False,other,high,用于压铸锌合金的无氰预电镀铜，非孔/沟槽填充
+US-10487411-B1,US,2019-11-26,Method for synchronous electroplating filling of differential vias and electroplating device implementing same,True,other,high,摘要提及电镀填充铜、微孔、不同尺寸同步填充
+CN-106367743-A,CN,2017-02-01,Preparation method for super-hydrophobic red copper surface with corrosion resistance,False,other,high,超疏水红铜表面防腐，非孔填充或添加剂
+JP-3839452-B2,JP,2006-11-01,,False,unknown,low,无标题与摘要内容，无法判断
+JP-2001262392-A,JP,2001-09-26,Megasonic plating by dipping type array,False,other,high,摘要为兆声波电镀装置，改善镀层平整度，未涉及孔沟槽填充
+CN-113600636-A,CN,2021-11-05,Copper foil pipe processing technology for lithium battery production,False,other,high,铜箔管加工与冷轧铜箔，非孔填充
+WO-0070127-A9,WO,2002-02-21,Method and apparatus related to an electroplated structure,False,other,high,场发射显示器电镀结构，非孔填充
+WO-9940615-A9,WO,2000-11-30,Method and apparatus for low-temperature annealing of metallization micro-structures in the production of a microelectronic device,False,unknown,high,摘要提metallization填充与退火，未提酸性硫酸铜
+EP-2157668-A1,EP,2010-02-24,Connector and metallic material for connector,False,other,high,连接器Cu-Sn合金触点，与孔填充无关
+WO-2010031215-A1,WO,2010-03-25,Method for substantially uniform copper deposition onto semiconductor wafer,False,other,high,仅提均匀铜膜与硫酸铜电解液，未提孔槽填充或添加剂
+US-2019296323-A1,US,2019-09-26,Galvanic metal-water cell with nickel-molybdenum cathode,False,other,high,镍钼阴极金属-水电池，非酸性硫酸铜孔填充
+JP-6129242-B2,JP,2017-05-17,,False,unknown,low,无标题摘要，无法判断填充或添加剂
+CN-107354493-B,CN,2020-04-24,Surface electrolytic treatment device for clothing accessories,False,other,high,对服饰配件电解赋予金属色，非孔填充
+US-9034165-B2,US,2015-05-19,Underpotential deposition-mediated layer-by-layer growth of thin films,False,other,high,UPD薄膜生长用于燃料电池催化剂，非铜填充
+US-2006283710-A1,US,2006-12-21,Methods of and apparatus for making high aspect ratio microelectromechanical structures,False,other,high,摘要为电化学挤出制MEMS结构，未提酸性硫酸铜或孔沟填充
+CN-112516673-A,CN,2021-03-19,Slurry coating process of diatomite filter for lithium electro-copper foil system,False,other,high,电解铜箔生产挂浆工艺，非孔填充
+CN-114892248-A,CN,2022-08-12,Electroplating clamp,False,other,high,电镀夹具结构，涉及晶圆定位与密封导电，非孔填充
+US-11598015-B2,US,2023-03-07,Fabrication of dendritic structures and tags,False,other,high,摘要为电极形成枝晶结构，非孔填充或添加剂
+TW-I531418-B,TW,2016-05-01,在流體處理系統中使工件表面潤濕的方法及裝置,False,unknown,high,标题仅提流体处理系统润湿，未涉及铜电镀填充
+US-9869029-B2,US,2018-01-16,Composition for metal plating comprising suppressing agent for void free submicron feature filling,True,damascene,high,摘要提及无空洞亚微米特征填充及抑制剂添加剂
+CN-120683572-A,CN,2025-09-23,一种用于先进封装铜柱电镀液整平剂及电镀液,True,other,high,先进封装铜柱电镀整平剂，属添加剂化学
+US-9425164-B1,US,2016-08-23,Low alpha tin,False,other,high,涉及锡与钋去除，非酸性硫酸铜电镀填充
+JP-2016084528-A,JP,2016-05-19,"Copper heat releasing material, copper foil with carrier, connector, terminal, laminate, shield material, printed wiring board, metal processing member, electronic apparatus and manufacturing method of printed wiring board",False,other,high,摘要为铜散热材料及表面粗糙度，与孔填充无关
+CN-117107148-A,CN,2023-11-24,一种高强度复合钢板及其冲压工艺,False,other,high,摘要为钢板冲压及锌锰电镀，与酸性硫酸铜填充无关
+KR-102297316-B1,KR,2021-09-02,"Method for forming metal wiring layer, device for forming metal wiring layer, and storage medium",False,unknown,low,标题仅提金属布线层，未提酸性硫酸铜填充
+US-6139712-A,US,2000-10-31,Method of depositing metal layer,False,other,high,摘要为晶圆电镀装置结构，非孔填充
+JP-4416979-B2,JP,2010-02-17,,False,unknown,high,仅提半导体铜电镀添加剂，未涉孔填充或抑制剂等
+JP-5758557-B1,JP,2015-08-05,,False,unknown,low,标题与摘要为空，无法判断
+US-2020355998-A1,US,2020-11-12,"Roll stamp for imprint device, and manufacturing method therefor",False,other,high,涉及压印辊金属模具，非酸性硫酸铜电镀填充
+WO-2026127995-A1,WO,2026-06-18,Electrodeposition applicator,False,other,high,摘要为电沉积涂布器设备，涉及涂层施加，非孔/沟槽填充或添加剂化学
+CN-109415825-B,CN,2021-04-13,具有高比表面积的金属/金属硫属元素化物电极,False,other,high,铜沉积物用于水氧化电极，非孔填充
+CN-115522252-A,CN,2022-12-27,Electroplating system and detection method thereof,False,other,high,电镀系统检测接点电阻，属设备检测，与孔填充无关
+US-11079207-B1,US,2021-08-03,Plated expanding bullet and method of manufacturing the bullet,False,other,high,摘要为子弹电镀，非孔/沟槽填充
+WO-2004081261-B1,WO,2005-07-14,Plating apparatus,False,unknown,high,摘要为电镀装置结构（喷嘴/搅拌），非填充或添加剂化学
+WO-2012132576-A1,WO,2012-10-04,Rolled copper or copper-alloy foil provided with roughened surface,False,other,high,涉及压延铜箔粗化表面与基镀层，非孔填充
+KR-102360638-B1,KR,2022-02-09,Power supply member capable of supplying power to anode and plating apparatus,False,other,high,标题为供电构件及电镀装置，属设备结构
+EP-3275260-A4,EP,2018-05-23,A spatial diversity scheme in communication systems of beamforming,False,unknown,high,标题为波束成形通信系统，与酸性硫酸铜电镀填充无关
+TW-202328505-A,TW,2023-07-16,Electroplating system and method of electroplating a substrate,False,other,high,摘要仅描述电镀系统桨板结构，非孔填充或添加剂
+EP-3529398-B1,EP,2022-10-19,A method of depositing a tin layer on a metal substrate and a use of a structure comprising a nickel/phosphorous alloy underlayer and said tin layer obtained with said method,False,other,high,标题为沉积锡层及镍磷合金底层，非酸性硫酸铜孔填充
+EP-3807452-A1,EP,2021-04-21,Electrolytic treatment process for coating stainless steel objects,False,other,high,不锈钢对象金属层电沉积，非孔填充
+WO-2025107523-A1,WO,2025-05-30,Flexible ph sensor and measurement system,False,other,high,pH传感器，非酸性硫酸铜电镀填充
+CN-107937948-A,CN,2018-04-20,A kind of neodymium iron boron magnetic body and its preparation process for having composite deposite,False,other,high,钕铁硼磁体复合镀层，非孔沟槽填充
+CN-118335592-A,CN,2024-07-12,一种提高硅衬底与金属铝结合力的工艺方法,False,other,high,硅衬底与金属铝结合，非酸性硫酸铜电镀填充
+US-2006032760-A1,US,2006-02-16,Method of manufacturing lithographic printing plate support,False,other,high,铝板电化学粗化，非酸性硫酸铜孔填充
+EP-4417723-A4,EP,2025-07-02,Easily crushable electrodeposited copper,False,unknown,low,(JSON截断，靠正则兜底)
+CN-1509204-A,CN,2004-06-30,作为极端环境用表面活性剂/添加剂的二(全氟烷基磺酰基)酰亚胺及其盐，以及使用方法,False,other,high,摘要为全氟磺酰亚胺表面活性剂/添加剂，非酸性硫酸铜填充
+US-11905613-B2,US,2024-02-20,Electroplating bath containing trivalent chromium and process for depositing chromium,False,other,high,摘要为沉积铬的三价铬电镀液，非酸性硫酸铜填充
+CN-107740145-A,CN,2018-02-27,A kind of highly conductive carbon pores liquid of pcb board and its preparation method and application,False,other,high,PCB碳孔液导电黑/银包铜，非酸性硫酸铜填充或添加剂
+US-8454815-B2,US,2013-06-04,Plating bath and method,True,unknown,low,含整平剂铜镀液，沉积铜层基本平坦
+US-11814744-B2,US,2023-11-14,Substrate cleaning components and methods in a plating system,False,other,high,摘要为电镀系统组件清洗与冲洗结构，非孔填充或添加剂
+CN-118292060-A,CN,2024-07-05,"Additive for preparing low-warpage high-tensile copper foil, electroplating solution, low-warpage high-tensile copper foil and preparation method of additive",False,other,high,摘要为铜箔制备添加剂及电镀液，属铜箔制造，与孔/沟槽填充无关
+TW-I858370-B,TW,2024-10-11,Methods for the electrodeposition of nanotwinned copper,True,unknown,high,铜电解液含整平剂季铵氮和加速剂有机硫
+US-2018006290-A1,US,2018-01-04,Reticulated electrode structure and method of making the same,False,other,high,电池网状电极电镀金属，非孔填充或添加剂
+WO-2018225739-A1,WO,2018-12-13,"Steel sheet for cans, and production method therefor",False,other,high,罐用钢板铬层，非酸性硫酸铜孔填充
+CN-111149198-A,CN,2020-05-12,通掩模互联制造中的电氧化金属去除,False,other,high,摘要为电化学去除金属，非酸性硫酸铜电镀填充
+CN-105745360-B,CN,2017-12-08,"Copper foil, copper clad laminate and printed substrate with carrier foils",False,other,high,载体箔/铜箔层压板剥离，非孔填充
+CN-113186574-B,CN,2022-08-26,Method for inhibiting copper thermal expansion in TSV,True,tsv,high,摘要含TSV镀铜填充及添加剂分子浓度
+EP-2327814-B1,EP,2013-03-20,Leveler Compounds,True,unknown,low,(JSON截断，靠正则兜底)
+CN-114746271-B,CN,2024-08-02,"Polyarylene sulfide resin composition, molded article, laminate, and method for producing same",False,other,high,仅PAS表面粗糙化后形成金属镀层，未涉及孔填充或酸性硫酸铜
+US-2014370313-A1,US,2014-12-18,Novel adhesion promoting agents for metallization of substrate surfaces,False,other,high,仅提金属化与粘附促进剂，未涉及酸性硫酸铜或孔填充
+KR-20190106222-A,KR,2019-09-18,Flexible Copper Clad Layer and manufacturing method thereof,False,other,high,铜箔层压膜，非孔填充
+US-2019018323-A1,US,2019-01-17,HOROLOGICAL COMPONENT FORMED FROM AMAGNETIC BINARY CuNi ALLOY,False,other,high,CuNi合金钟表部件电沉积，非酸性硫酸铜孔填充
+US-9653354-B2,US,2017-05-16,"Metal wiring layer forming method, metal wiring layer forming apparatus, and recording medium",False,other,high,形成Ni基金属布线层，非酸性硫酸铜填孔
+CN-113249757-B,CN,2025-03-04,Electroplating method,False,other,high,摘要讲基板支架密封件泄漏检测，与酸性硫酸铜填充无关
+CN-117552002-A,CN,2024-02-13,复合铜箔及其制备方法、生产系统,False,other,high,复合铜箔制备，非孔/沟槽填充
+CN-111526660-A,CN,2020-08-11,附载体铜箔及铜箔基板,False,other,high,涉及附载体铜箔及超薄铜层剥离面，非孔填充或添加剂
+CN-114934302-A,CN,2022-08-23,Cyanide-free electrogilding liquid and application thereof,False,other,high,无氰镀金技术，非酸性硫酸铜填充
+US-2014251798-A1,US,2014-09-11,Substrate electroplating jig,False,other,high,电镀夹具结构，未涉及孔填充或添加剂
+US-9852943-B2,US,2017-12-26,Method for manufacturing a conductor to be used as interconnect member,False,unknown,high,摘要仅提recess和metal set，未提酸性硫酸铜或孔填充
+US-7435324-B2,US,2008-10-14,Noncontact localized electrochemical deposition of metal thin films,False,other,high,选择性电镀金属薄膜，未提铜填充或添加剂
+TW-202513298-A,TW,2025-04-01,可撓性覆銅積層板,False,other,high,摘要為可撓性覆銅積層板與Ni合金層，非孔填充
+KR-102499511-B1,KR,2023-02-14,,False,unknown,low,标题与摘要均为空，无法判断
+US-2022200010-A1,US,2022-06-23,"Electrolytic copper foil proof against tear or wrinkle defects, electrode comprising same, secondary battery comprising same, and manufacturing method therefor",False,other,high,电解铜箔及电池电极，非孔填充
+EP-3130691-A4,EP,2017-10-11,Plated steel sheet,False,other,high,标题为镀钢板，无摘要，与酸性硫酸铜填孔无关
+CN-105734621-A,CN,2016-07-06,Electrolytic copper plating solution,False,other,high,仅提及矩形电路图案，未涉及孔/沟槽填充或添加剂化学
+KR-20130084373-A,KR,2013-07-25,Plating equipment for solar cell wafer using electroplating and light-induced plating jointly and method of the same,False,other,high,太阳能电池晶圆双面电镀设备，非孔/沟槽填充
+US-2017251557-A1,US,2017-08-31,Horizontal method of electroless metal plating of substrates with ionic catalysts,False,other,high,摘要为化学镀金属，非酸性硫酸铜电镀
+JP-7770476-B2,JP,2025-11-14,,False,unknown,low,标题与摘要均为空，无法判断
+CN-109735883-B,CN,2021-02-12,Device and method for micro electro-deposition of laser-assisted flexible follow-up tool electrode,False,other,high,微细电沉积制造零件，未涉及孔/沟槽填充
+US-12264407-B2,US,2025-04-01,"Cu—Ni—Si based copper alloy plate, Cu—Ni—Si based copper alloy plate with plating film, and methods of producing the same",False,other,high,铜合金板成分与Ni浓度梯度，非酸性硫酸铜填孔
+CN-120231104-A,CN,2025-07-01,铜箔、含该铜箔的电极、含该电极的二次电池及其制法,False,other,high,铜箔表面粗糙度与光泽，非孔填充
+US-2025057051-A1,US,2025-02-13,Fabrication of electroplated nickel-iron layers with titanium-copper seed layer,False,other,high,电镀镍铁层，非酸性硫酸铜填充或添加剂
+KR-20180014377-A,KR,2018-02-08,Leveler for plating comprising Choline compounds and copper plating method using the same,True,unknown,high,铜电镀整平剂含choline基团，属添加剂化学
+CN-115335434-A,CN,2022-11-11,Composition for copper bump electrodeposition comprising polyaminoamide type leveling agent,True,other,high,含铜离子、酸和聚氨基酰胺整平剂
+US-2003048582-A1,US,2003-03-13,"Soft magnetic film and thin film magnetic head using soft magnetic film, process for manufacturing soft magnetic film and process for manufacturing thin film magnetic head",False,other,high,涉及软磁膜与磁头，非铜电镀填充
+TW-201610239-A,TW,2016-03-16,Electroplating bath analysis,False,unknown,high,仅金属电镀液有机添加剂测定，未提酸性铜或填充
+KR-20140113639-A,KR,2014-09-24,Graphite composite film,False,unknown,high,摘要为空，标题为石墨复合膜，与酸性硫酸铜填孔无关
+US-2009301889-A1,US,2009-12-10,Electrolytic Method For Filling Holes and Cavities With Metals,False,other,high,仅金属沉积电解质、氧化还原体系，未提酸性硫酸铜
+JP-5362921-B1,JP,2013-12-11,,False,unknown,low,标题与摘要均为空，无法判断
+EP-3686320-A1,EP,2020-07-29,Surface-treatment device and surface-treatment method,False,other,high,表面处理装置喷淋工件，非孔填充或添加剂
+US-12398479-B2,US,2025-08-26,"Copper electroplating baths containing reaction products of amines, polyacrylamides and bisepoxoides",True,unknown,high,摘要明确反应产物用作levelers，属铜电镀添加剂化学
+CN-116936689-A,CN,2023-10-24,Method for metallizing copper of silicon heterojunction solar cell,False,other,high,太阳能电池铜栅线电极金属化，非孔槽填充
+CN-120359413-A,CN,2025-07-22,Quantification of unstable reaction products or decomposition products without the use of standard chemicals,True,other,high,酸性铜电镀液中SPS分解产物定量，属添加剂化学
+KR-101740092-B1,KR,2017-05-25,"Copper foil for printed wiring board, method for producing said copper foil, resin substrate for printed wiring board, and printed wiring board",False,other,high,铜箔制造，非孔/沟槽填充
+KR-100514426-B1,KR,2005-09-14,Method and apparatus for preparing and feeding treatment liquid,False,unknown,high,标题为处理液供给设备，摘要为空，未涉及填充
+US-12312704-B2,US,2025-05-27,Platinum electrolyte,False,other,high,铂电解质及铂层电解沉积，非酸性硫酸铜填充
+CN-117587472-A,CN,2024-02-23,Electroplating solution for through blind hole co-plating and application thereof and method for through blind hole co-plating of HDI board,True,pcb_via,high,酸性硫酸铜电镀液含抑制剂整平剂，用于HDI盲孔填孔前电镀
+EP-3728702-B1,EP,2021-09-22,Composition for tin or tin alloy electroplating comprising suppressing agent,False,other,high,标题为锡或锡合金电镀，非酸性硫酸铜填充
+WO-2015006418-A1,WO,2015-01-15,Plating adhesion promotion,False,other,high,聚合物基材金属镀层及附着促进剂，与孔填充无关
+KR-101776067-B1,KR,2017-09-07,Electrolytic copper plating soution,False,unknown,low,摘要为空，标题仅提电镀铜溶液，未涉及填充或添加剂
+US-11094866-B2,US,2021-08-17,"Method for producing an optoelectronic component, and optoelectronic component",False,other,high,摘要为光电组件种子层与焊料层，非酸性硫酸铜填孔
+CN-110172716-B,CN,2021-08-17,"Leveler, electroplating solution, and use thereof in electroplating devices having photoresist-defining features",True,unknown,low,(JSON截断，靠正则兜底)
+TW-I665340-B,TW,2019-07-11,Detection method for an electroplating process,False,unknown,high,仅检测添加剂浓度和杂质，未提酸性铜填充
+KR-102811254-B1,KR,2025-05-23,"Leak check method, leak check apparatus, plating method, and plating apparatus",False,unknown,high,摘要为空，标题仅检漏与电镀设备，未提孔填充
+US-2005211551-A1,US,2005-09-29,Apparatus and methods for electrochemical processing of microelectronic workpieces,False,unknown,high,摘要为电化学处理装置与反应容器结构，未涉及孔填充或添加剂
+KR-20230058528-A,KR,2023-05-03,,False,unknown,low,未提供标题和摘要，无法判断
+CN-112795964-A,CN,2021-05-14,Ultrathin strippable composite copper foil and preparation method thereof,False,other,high,复合铜箔/载体铜箔制备，非孔填充
+WO-2004001823-A1,WO,2003-12-31,Semiconductor device manufacturing method,False,other,high,摘要讲铜布线形成barrier film，未提孔填充
+CN-120776401-A,CN,2025-10-14,Preparation method of double-component stripping layer carrier copper foil and double-component stripping layer carrier copper foil,False,other,high,载体铜箔及剥离层制备，属铜箔制造，非孔填充
+CN-103732805-B,CN,2017-03-29,The excellent Tinplated copper alloy terminal material of plug property,False,other,high,锡镀铜合金端子材料，涉及摩擦系数，非酸性硫酸铜孔填充
+JP-6397620-B2,JP,2018-09-26,,False,unknown,high,标题与摘要均为空，无法判断
+US-10634996-B2,US,2020-04-28,"Composite member and method of manufacturing the same, and aliphatic polycarbonate-containing layer",False,other,high,涉及精细布线金属墨水与聚合物层，非酸性铜电镀填充
+US-2019368064-A1,US,2019-12-05,Copper Deposition in Wafer Level Packaging of Integrated Circuits,True,other,high,酸性铜电镀添加剂整平剂配方，用于晶圆级封装铜凸块
+WO-2013132157-A1,WO,2013-09-12,Anode and method of operating an electrolysis cell,False,other,high,标题为阳极及电解池操作，非酸性硫酸铜填充或添加剂
+CN-118954572-A,CN,2024-11-15,一种脉冲电镀溶铜装置及溶铜工艺,False,other,high,涉及溶铜槽增加电镀液铜离子，非孔填充或添加剂
+CN-112195489-A,CN,2021-01-08,"Protective coating of pipe wall, electroplating method and application",False,other,high,油管内壁防腐三层镍铜镍复合镀层，非孔沟槽填充
+WO-2021067419-A1,WO,2021-04-08,Wafer shielding for prevention of lipseal plate-out,False,other,high,摘要讲lipseal防镀屏蔽，非孔填充或添加剂化学
+CN-120925057-B,CN,2025-12-12,一种半导体晶圆水平电镀设备,False,other,high,摘要为晶圆电镀设备结构及气泡处理，非孔填充或添加剂
+TW-200413578-A,TW,2004-08-01,Tin plating method,False,other,high,摘要为锡/锡合金电镀，非酸性硫酸铜填充
+CN-118932449-A,CN,2024-11-12,金属栅线的电沉积方法及金属栅线,False,other,high,光伏金属栅线电沉积，非孔槽填充或酸性铜添加剂
+US-9988730-B2,US,2018-06-05,Method of forming a metal layer and method of manufacturing a substrate having such metal layer,False,other,high,PCB表面处理及铜电镀，未涉及孔/沟槽填充或酸性硫酸铜添加剂
+JP-7238712-B2,JP,2023-03-14,,False,unknown,low,标题与摘要均为空，无内容可判断
+KR-20150080709-A,KR,2015-07-10,Method for plating product from formed polyphthalamide,False,other,high,PPA表面处理及化学镀镍，非酸性硫酸铜填充
+KR-102961902-B1,KR,2026-05-11,,False,unknown,high,标题摘要均为空，无法判断
+WO-2006047526-A2,WO,2006-05-04,Article of manufacturing and process for anodically coating aluminum and/or titanium with ceramic oxides,False,other,high,阳极氧化铝钛陶瓷涂层，非酸性硫酸铜填充
+US-2024318343-A1,US,2024-09-26,Substrate liquid processing apparatus and substrate liquid processing method,False,other,high,控制镀液供给与供电的电解镀方法，属设备结构
+US-2015167195-A1,US,2015-06-18,Apparatus and Method for Fast Evaluation of Electroplating Formulation Performance in Microvia Filling,True,pcb_via,high,评估microvia filling电镀配方，计算filling performance
+WO-2008021657-A1,WO,2008-02-21,Electrolytic looping for forming layering in the deposit of a coating,False,other,high,仅泛述金属镀层沉积，未提酸性铜或孔填充
+US-2026234828-A1,US,2026-08-13,Carbon-based direct plating process,False,other,high,碳基分散体预处理非导电基材以金属电镀，非孔填充
+WO-2008140623-A1,WO,2008-11-20,Instantaneous electrodeposition of metal nanostructures on carbon nanotubes,False,other,high,碳纳米管上电沉积金属结构，非孔填充或添加剂
+US-2022402772-A1,US,2022-12-22,Non-reagent methods and process control for measuring and monitoring halide concentrations in electrodeposition solutions for iron triad metals and their alloys,False,other,high,铁 triad 金属电镀液卤化物监测，非铜填充
+KR-102222382-B1,KR,2021-03-04,Low transmission loss copper foil,False,other,high,标题为低传输损耗铜箔，属铜箔制造非孔填充
+KR-20250124270-A,KR,2025-08-19,,False,unknown,low,无标题和摘要内容
+WO-2015142101-A1,WO,2015-09-24,"Electrolytic copper foil, and collector, negative electrode, and lithium battery comprising same",False,other,high,电解铜箔及热处理，非孔填充
+CN-107365931-B,CN,2019-03-08,一种硬质合金滚刀,False,other,high,摘要为硬质合金滚刀及耐蚀涂层，非酸性硫酸铜孔填充
+CN-112760700-B,CN,2022-03-18,Electroplating device for pulse electroplating,False,other,high,涉及脉冲电镀装置结构，未提孔填充或添加剂
+KR-101739547-B1,KR,2017-05-24,Electrodeposited alloys and methods of making same using power pulses,False,other,high,标题为电沉积合金，未涉及酸性硫酸铜填充或添加剂
+JP-2007224114-A,JP,2007-09-06,"Composition for forming insulation film, insulation film for use in semiconductor device, process for producing the same and semiconductor device",False,other,high,摘要为绝缘膜组合物，非酸性硫酸铜电镀填充
+JP-2005320631-A,JP,2005-11-17,Improved plating method,False,other,high,仅泛称金属或合金电沉积，周期性中断电流改善覆盖，未涉及铜填充
+WO-2022202221-A1,WO,2022-09-29,Dissimilar metal joined body and method for manufacturing same,False,other,high,涉及铝铜压接接头与防腐金属膜，非孔填充
+JP-7671694-B2,JP,2025-05-02,,False,unknown,low,标题摘要均为空，无法判断
+CN-112533389-B,CN,2021-08-10,Method for processing printed circuit board by combining die imprinting and curing process,False,other,high,涉及模具压印、铜箔转移与刻蚀成线路，非酸性硫酸铜电镀填充
+EP-4260666-A1,EP,2023-10-18,Aqueous alkaline cleaner solution for glass filler removal and method,False,other,high,玻璃填料去除碱性清洗液，非酸性硫酸铜孔填充或添加剂
+WO-2007115030-A1,WO,2007-10-11,Crystalline chromium deposit,False,other,high,摘要为三价铬电镀铬沉积，非酸性硫酸铜填充
+CN-103857833-A,CN,2014-06-11,"Copper foil excellent in adhesion with resin, method for manufacturing same, and printed wiring board or battery negative electrode material using electrolytic copper foil",False,other,high,电解铜箔粗化颗粒改善树脂粘附，非孔填充
+KR-102628252-B1,KR,2024-01-24,,False,unknown,low,摘要为空，无法判断
+CN-122105559-A,CN,2026-05-29,High-thickness-diameter-ratio PCB through hole pulse electroplating method based on deep plating capability time evolution rule,True,pcb_via,high,PCB通孔脉冲电镀，涉及深镀能力与填充
+WO-2023281759-A1,WO,2023-01-12,"Surface-treated copper foil, copper-clad laminate, and printed wiring board",False,other,high,铜箔表面处理层，非酸性硫酸铜孔填充
+WO-2017159965-A1,WO,2017-09-21,Organic additive for electrolytic copper plating for forming high-flatness copper-plated film and electrolytic copper plating solution containing same,True,unknown,high,含至少两种整平剂，用于图案铜膜平坦化
+JP-WO2022202540-A1,JP,2022-09-29,,False,unknown,low,未提供标题与摘要，无法判断
+US-12295269-B2,US,2025-05-06,Low-cost and high-strength bi-based superconducting wire/tape and preparation method thereof,False,other,high,Bi基超导线材表面Cu层，非孔填充
+CN-113832504-B,CN,2022-12-16,一种镍模具及其制备方法和应用、减反射膜及其制备方法和应用,False,other,high,镍模具与减反射膜，非酸性硫酸铜电镀填充
+US-9366290-B2,US,2016-06-14,High strength low friction engineered material for bearings and other applications,False,other,high,摘要为轴承低摩擦材料，金属微晶格填充聚合物，非酸性硫酸铜电镀填孔
+WO-2013076886-A2,WO,2013-05-30,Method for fabricating solar cell element,False,other,high,摘要为太阳能电池形成Zn层，非酸性硫酸铜填充
+EP-1342816-A3,EP,2006-05-24,Tin plating method,False,other,high,锡镀层减少晶须，非酸性硫酸铜填充
+CN-115305534-A,CN,2022-11-08,High-speed electro-coppering additive for advanced packaging and preparation method thereof,True,pcb_via,high,含整平剂光亮剂抑制剂，评盲孔深镀能力
+TW-201016932-A,TW,2010-05-01,Stainless steel plumbing fixtures with resistant coatings,False,other,high,摘要为不锈钢水槽电镀铬耐刮涂层，非铜填充
+TW-202516740-A,TW,2025-04-16,積層體及積層體之製造方法,False,other,high,摘要仅涉及树脂层与seed layer黏附，非孔填充
+TW-I826698-B,TW,2023-12-21,Methods of reducing or eliminating deposits after electrochemical plating in an electroplating processor,False,other,high,摘要讲减少电镀设备不溶性沉积物及冲洗，非孔填充或添加剂
+US-9175398-B2,US,2015-11-03,Metallic materials with embedded luminescent particles,False,other,high,金属层嵌入发光颗粒用于防伪，与酸性硫酸铜填孔无关
+CN-112609100-A,CN,2021-04-06,Foam copper and preparation method and application thereof,False,other,high,泡沫铜制备，涉及化学沉积/电沉积，非孔填充
+US-10867921-B2,US,2020-12-15,Semiconductor structure with tapered conductor,False,unknown,high,仅提tapered conductor结构，未提电镀填充
+CN-118563378-A,CN,2024-08-30,一种三价铬铁合金镀液及镀层的制备工艺,False,other,high,摘要为三价铬铁合金镀液，非酸性硫酸铜填充
+EP-2157668-B1,EP,2015-11-11,Connector and metallic material for connector,False,other,high,标题为连接器及金属材料，未涉及电镀填充
+TW-201527607-A,TW,2015-07-16,電鍍用鹼前處理,True,tsv,high,摘要提及TSV及酸性電鍍液沉積銅填充凹陷特徵部
+TW-541597-B,TW,2003-07-11,Method and apparatus for encapsulation of an edge of a substrate during an electro-chemical deposition process,False,other,high,基板边缘封装防沉积，非孔填充或添加剂
+TW-202424276-A,TW,2024-06-16,Electrodeposition systems,False,unknown,high,摘要仅述惰性阳极与离子交换膜系统结构
+CN-112458509-A,CN,2021-03-09,Clamp for electroplating photovoltaic cell,False,other,high,光伏电池电镀夹具，仅涉及夹紧固定结构
+US-12098229-B2,US,2024-09-24,"Resin composition for plating, and plated molded article",False,other,high,摘要为电镀用树脂组合物及镀覆成型品，关注附着力与热循环，非孔填充
+US-2005230262-A1,US,2005-10-20,Electrochemical methods for the formation of protective features on metallized features,False,other,high,摘要为镍钴保护层，非铜填充或添加剂
+US-10470291-B2,US,2019-11-05,Process for preparing an energy saving anti-burst heat dissipation device,False,other,high,摘要为铜粉金属镀层与散热装置，非孔填充
+CN-109468677-A,CN,2019-03-15,A kind of vertical continuous electro-plating method,False,other,high,仅整流器电流补偿控制，未涉及孔填充或添加剂
+EP-2218804-A1,EP,2010-08-18,Copper-zinc alloy electroplating bath and plating method using the copper-zinc alloy electroplating bath,False,other,high,铜锌合金电镀液，非酸性硫酸铜填充
+US-2003168340-A1,US,2003-09-11,Process and apparatus for electroplating microscopic features uniformly across a large substrate,False,other,high,摘要讲电镀设备结构，未提酸性硫酸铜或填充
+EP-3714085-B1,EP,2023-08-09,Composition for cobalt electroplating comprising leveling agent,False,other,high,标题为钴电镀组合物，非酸性硫酸铜填充
+WO-0245476-A3,WO,2003-02-13,Apparatus and method for electrochemically depositing metal on a semiconductor workpiece,False,other,high,仅描述反应器阳极结构，未涉及铜填充或添加剂
+US-2011067360-A1,US,2011-03-24,Method for manufacturing high porosity graphite capillary structure,False,other,high,电解质溶液形成微结构后PVD石墨，非铜填充
+TW-I711127-B,TW,2020-11-21,附載體之銅箔及其之製造方法、以及附配線層之無芯支撐體及印刷配線板之製造方法,False,other,high,涉及附載體銅箔、抗反射層及快閃蝕刻，非孔/溝槽填充或添加劑
+JP-WO2023013556-A1,JP,2023-02-09,,False,unknown,low,标题摘要为空，无法判断
+CN-1958868-A,CN,2007-05-09,Plating apparatus and manufacturing process for semiconductor device,False,unknown,high,涉及电镀装置及阳极钝化，未提孔槽填充或添加剂
+CN-113235150-A,CN,2021-08-10,Electroplating clamping device and electroplating equipment,False,other,high,摘要为太阳能电池夹持设备结构，非孔填充
+US-9496249-B2,US,2016-11-15,3DIC package and methods of forming the same,False,other,high,摘要仅涉及3DIC封装与Through Via互连，未提酸性硫酸铜电镀填充或添加剂
+CN-118007206-A,CN,2024-05-10,High-stability gold sodium sulfite electroplating solution and pulse electroplating process thereof,False,other,high,金钠亚硫酸盐镀液，非铜填充
+CN-105862093-A,CN,2016-08-17,Method for electroplating Ni-Cr-PTFE composite coating in ionic liquid,False,other,high,电镀Ni-Cr-PTFE复合镀层，非酸性硫酸铜孔填充
+JP-5442386-B2,JP,2014-03-12,,False,unknown,high,标题与摘要均为空，无内容可判断
+CN-113490770-B,CN,2024-07-02,"Electrolytic copper foil capable of preventing tearing or wrinkling, electrode comprising the electrolytic copper foil, secondary battery comprising the electrode, and method for producing the electrolytic copper foil",False,other,high,摘要为电解铜箔抗撕裂/皱褶及电极，非孔填充或添加剂
+US-9903036-B2,US,2018-02-27,Method of manufacturing rotogravure cylinders,False,other,high,凹版滚筒铜镀、铬镀及雕刻，非孔填充
+KR-20220148248-A,KR,2022-11-04,,False,unknown,low,标题与摘要均为空，无内容可判断
+CN-107385480-A,CN,2017-11-24,A kind of device and process for preparing metal base ultra-hydrophobicity surface,False,other,high,制备超疏水性表面，非孔沟槽填充
+CN-122082059-A,CN,2026-05-26,一种在SnSe表面制备Ni金属化界面层的方法,False,other,high,电沉积Ni金属化界面层，非酸性硫酸铜孔填充
+EP-1923488-A2,EP,2008-05-21,A process for manufacturing a multilayer printed circuit board,True,unknown,low,(JSON截断，靠正则兜底)
+US-9613863-B2,US,2017-04-04,Method for forming electroless metal through via,False,other,high,摘要为化学镀Ni后镀Cu通孔，非酸性硫酸铜填充
+WO-2006069369-A2,WO,2006-06-29,A method for constructing contact formations,True,unknown,high,含SPS/MPS加速剂与PEG、硫酸，属酸性铜添加剂化学
+US-2016010237-A1,US,2016-01-14,Process for Making Heat Stable Color Anodized Aluminum and Articles Formed Thereby,False,other,high,铝硬质阳极氧化后沉积铜/锡层，非孔填充
+CN-119040978-B,CN,2025-10-21,一种高曲率PdSe纳米针尖催化剂的制备方法及应用,False,other,high,PdSe纳米针尖催化剂，非酸性硫酸铜电镀填充
+US-2017256622-A1,US,2017-09-07,Rare earth metal surface-activated plasma doping on semiconductor substrates,False,other,high,稀土金属掺杂半导体，非铜电镀填充
+EP-1390134-A2,EP,2004-02-25,Bis (perfluoroalkanesulfonyl) imides and their salts as surfactants/additives for applications having extreme environments and methods therefor,False,unknown,high,摘要仅提表面活性剂/添加剂用于极端环境，未涉及酸性硫酸铜电镀填充
+TW-202521777-A,TW,2025-06-01,Electroplating method and electroplating apparatus,False,unknown,high,摘要仅述边缘电极调节沉积速率均匀性，未提酸性硫酸铜或孔填充
+EP-2586893-B1,EP,2022-09-21,Copper plating bath and corresponding method,False,unknown,low,摘要为空，仅有标题“Copper plating bath”，无法确认孔填充或添加剂化学
+US-9913383-B2,US,2018-03-06,Printed circuit board and method of fabricating the same,False,other,high,摘要讲PCB电路图案层与金表面处理，非微孔填充
+KR-20100088176-A,KR,2010-08-09,"Manufacturing method of carbon black sheet with thin layer of metal nanoparticles catalyst by pulse electroplating, carbon black sheet and mea for fuel cell prepared by using this sheet",False,other,high,摘要为燃料电池碳黑片金属纳米颗粒催化剂，非铜填充
+US-2003159941-A1,US,2003-08-28,Additives for electroplating solution,True,unknown,low,摘要提及铜离子和有机电镀添加剂，但未明确填充应用
+CN-102644095-A,CN,2012-08-22,Method of copper electroplating,True,unknown,low,摘要提及铜电镀液含第一添加剂化合物，属添加剂化学，但未明确填充应用
+US-2025215598-A1,US,2025-07-03,"Leveling agent, composition, and application thereof",True,unknown,high,摘要公开整平剂聚吡啶化合物，属添加剂化学
+CN-110424034-A,CN,2019-11-08,一种不规则陶瓷颗粒表面金属化方法,False,other,high,陶瓷颗粒表面镀金属，非孔填充
+CN-111936674-A,CN,2020-11-13,Copper electrodeposition sequence for cobalt lined features,False,unknown,low,(JSON截断，靠正则兜底)
+CN-118345361-A,CN,2024-07-16,一种厚布屏蔽织物制备方法,False,other,high,织物屏蔽层镀铜，非孔/沟槽填充或添加剂
+CN-118272899-A,CN,2024-07-02,一种液体传输系统及其在太阳能电池上的应用方法,False,other,high,太阳能电池电镀液输送系统，未涉及孔/沟槽填充
+CN-111971421-B,CN,2023-06-09,"Surface-treated copper foil, copper-clad laminate, and printed wiring board",False,other,high,摘要为表面处理铜箔及覆铜板，非孔填充或添加剂
+CN-122257067-A,CN,2026-06-23,Silver-based graphene layered composite electric contact material and preparation method and application thereof,False,other,high,银基石墨烯电接触材料，涉及银镀层，非酸性硫酸铜填孔
+CN-100432300-C,CN,2008-11-12,超声增强电镀设备和方法,False,other,high,超声增强电镀设备，未涉及孔填充或添加剂
+WO-2004075266-A2,WO,2004-09-02,Method for immersing a substrate,False,unknown,high,仅述浸入流体溶液，未提酸性硫酸铜或填充
+WO-2025154252-A1,WO,2025-07-24,Substrate holder and plating device,False,other,high,基板保持架与供电触点，非孔填充或添加剂
+TW-201945595-A,TW,2019-12-01,Composition for cobalt or cobalt alloy electroplating,False,other,high,鈷電鍍組成物，非酸性硫酸銅填充
+JP-2023512730-A,JP,2023-03-28,,False,unknown,low,无标题和摘要内容，无法判断
+JP-2023002304-A,JP,2023-01-10,Method of forming metal film,False,unknown,high,仅提金属膜、固体电解质膜及添加剂，未涉及铜填充
+US-8906446-B2,US,2014-12-09,Apparatus and method for electroless deposition of materials on semiconductor substrates,False,other,high,摘要为electroless deposition，非酸性硫酸铜电镀填充
+CN-107922324-A,CN,2018-04-17,β‑萘酚醚磺酸盐、其制备方法及其作为亮度改进剂的用途,False,unknown,high,摘要仅提电解质和亮度改进剂，未涉及酸性硫酸铜或孔填充
+TW-201209230-A,TW,2012-03-01,Copper filling of through-silicon vias,True,tsv,high,电解铜沉积组合物用于TSV自下而上填充
+JP-6398144-B2,JP,2018-10-03,,False,unknown,low,标题为None、摘要为空，无内容可判断
+US-2026250872-A1,US,2026-08-27,Plating solution,False,unknown,high,仅提金属离子与高光泽，未涉及铜填充或添加剂
+JP-7450932-B2,JP,2024-03-18,,False,unknown,low,无标题与摘要内容，无法判断
+US-2021079548-A1,US,2021-03-18,Composition for tin or tin alloy electroplating comprising suppressing agent,False,other,high,锡或锡合金电镀，非酸性硫酸铜孔填充
+TW-201441432-A,TW,2014-11-01,電鍍方法,True,damascene,high,摘要提及鑲嵌、介層孔、電鍍抑制劑/促進劑
+KR-102380928-B1,KR,2022-04-01,"Plating system, a plating system control method, and a storage medium containing a program for causing a computer to execute the plating system control method",False,unknown,high,标题仅为电镀系统及控制方法，属设备控制，无填充或添加剂信息
+JP-2021042414-A,JP,2021-03-18,"Plating method, plating apparatus, and anode holder",False,other,high,涉及阳极掩膜与方形基板均匀性，属电镀设备结构
+CN-110769645-B,CN,2020-08-21,超薄平板热管吸液芯及其制造方法,False,other,high,摘要为热管吸液芯制造，未提酸性硫酸铜电镀或孔填充
+KR-101918008-B1,KR,2018-11-13,"Copper-clad steel foil, anode collector, method for producing same, and battery",False,other,high,铜包钢箔、电池集流体，非孔填充
+US-12084374-B2,US,2024-09-10,"Method for producing glass wafers for packaging electronic devices, and electronic component produced according to the method",False,unknown,high,玻璃模压成型，无酸性硫酸铜电镀或孔填充
+CN-107250440-B,CN,2019-07-30,金电镀溶液和方法,False,other,high,摘要为金电镀溶液，非酸性硫酸铜孔填充
+KR-20250178131-A,KR,2025-12-26,Nuclear fuel cladding and method for manufacturing the same,False,other,high,标题为核燃料包壳，未涉及电镀或孔填充
+JP-3642730-B2,JP,2005-04-27,,False,unknown,low,标题为None且摘要为空，无法判断
+EP-1644558-B1,EP,2019-04-03,High purity electrolytic sulfonic acid solutions,False,unknown,high,标题为高纯电解磺酸溶液，未涉及铜电镀填充或添加剂
+US-11753736-B2,US,2023-09-12,Indium electroplating on physical vapor deposition tantalum,False,other,high,摘要为indium electroplating，非酸性硫酸铜填充
+CN-112899745-A,CN,2021-06-04,Equipment for horizontally electroplating photovoltaic cell,False,other,high,光伏电池电镀设备，镀液含铜/镍/锡离子，非孔填充
+CN-116497413-A,CN,2023-07-28,Conductive material for FPC (Flexible printed Circuit) and preparation method thereof,False,other,high,摘要为导电膜上电镀形成铜箔，非孔填充
+CN-105492659-A,CN,2016-04-13,Method for manufacturing metal-filled microstructure,False,other,high,仅提电解镀填充微孔，未提酸性硫酸铜或铜
+US-2026218406-A1,US,2026-07-30,"Composite material, composite material manufacturing method, terminal, and terminal manufacturing method",False,other,high,摘要为银层复合涂层，非酸性硫酸铜孔填充
+US-2018138513-A1,US,2018-05-17,"Metal deposition methods for forming bimetallic structures, batteries incorporating bipolar current collectors made therefrom, and applications thereof",False,other,high,双金属集流体电池，非孔沟槽填充
+US-6582578-B1,US,2003-06-24,Method and associated apparatus for tilting a substrate upon entry for metal deposition,False,other,high,摘要为倾斜浸入与气泡控制，未涉及孔填充或添加剂
+US-2019198472-A1,US,2019-06-27,Designs and methods for conductive bumps,False,other,high,涉及Cu基体与Sn凸点电镀，非孔沟槽填充
+US-2013196506-A1,US,2013-08-01,"Apparatuses and Methods for Gas Mixed Liquid Polishing, Etching, and Cleaning",False,other,high,涉及气体混合液体抛光/蚀刻/清洗，非酸性硫酸铜电镀填充
+EP-3049556-A1,EP,2016-08-03,Novel adhesion promoting agents for metallisation of substrate surfaces,False,other,high,非导电基材金属化粘附促进，非孔填充或添加剂
+US-2017076834-A1,US,2017-03-16,"Electrical contact material, method of producing an electrical contact material, and terminal",False,other,high,电气接触材料，铜基材上设中间层与锡外层，非孔填充
+KR-20180048691-A,KR,2018-05-10,,False,unknown,high,标题与摘要均为空，无内容可判断
+JP-2006084475-A,JP,2006-03-30,"Probe card assembly and kit, and method for using the same",False,unknown,high,探针卡组装与探针元件，非酸性硫酸铜填充
+CN-114134546-A,CN,2022-03-04,Integrating sphere and preparation method thereof,False,other,high,涉及积分球含金膜电镀，非酸性硫酸铜填充
+CN-111454195-B,CN,2022-11-08,Isoindigo quaternary ammonium salt compound and preparation method and application thereof,True,unknown,high,作为季铵盐类整平剂用于酸性电镀铜
+CN-119710665-A,CN,2025-03-28,"Surface treatment method of copper foil, antioxidation copper foil and negative electrode of lithium battery",False,other,high,铜箔表面抗氧化处理，非孔填充或添加剂化学
+TW-202512392-A,TW,2025-03-16,Method of forming multilayer wiring structure,False,other,high,多层布线结构，铜磷合金，未提电镀填充
+CN-116065201-A,CN,2023-05-05,一种摩擦辅助快速电铸铜方法,False,other,high,电铸铜用于回转体零件和铜箔，非孔填充
+US-2003102226-A1,US,2003-06-05,Plating bath and method for depositing a metal layer on a substrate,False,other,high,摘要提及多种金属电镀及添加剂，未提酸性硫酸铜或孔/沟槽填充
+JP-5781525-B2,JP,2015-09-24,,False,unknown,low,标题为None且摘要为空，无法判断
+JP-2018530675-A,JP,2018-10-18,,False,unknown,low,无标题和摘要，无法判断相关性
+US-9108858-B2,US,2015-08-18,Nanofilaments of catalytic materials for chemical process improvements,False,other,high,Haber-Bosch催化丝，非酸性硫酸铜电镀填充
+WO-2026028551-A1,WO,2026-02-05,"Material for electronic component and method for producing same, lead frame material and method for producing same, and semiconductor package",False,other,high,涉及Ni层与焊料润湿性，非酸性硫酸铜孔填充
+WO-2010066693-A1,WO,2010-06-17,"Method for machining the surface of a wafer for producing a solar cell, and wafer",False,other,high,太阳能电池表面处理，非孔填充
+TW-I876662-B,TW,2025-03-11,軟性銅箔基板,False,other,high,軟性銅箔基板耐腐蝕，非孔填充
+KR-20170085425-A,KR,2017-07-24,"Copper Foil, Method for Manufacturing The Same, Electrode Comprising The Same, and Secondary Battery Comprising The Same",False,other,high,标题为Copper Foil制造，非孔填充
+EP-0792462-B1,EP,2004-08-04,Probe card assembly and method of using the same,False,other,high,探针卡组件与探针元件，非酸性硫酸铜电镀填充
+WO-2016044712-A1,WO,2016-03-24,Methods of preparing articles by electrodeposition and additive manufacturing processes,False,other,high,摘要为预成型件电沉积纳米层状材料，非孔填充
+WO-2025225704-A1,WO,2025-10-30,"Plating solution, method for producing plating film, and metal member",False,other,high,摘要仅提含氮金属区域抑制裂纹，未涉及孔填充或添加剂
+CN-110760905-A,CN,2020-02-07,Application of alkaline cyanide-free copper plating process in gravure industry,False,other,high,凹版印刷辊碱性镀铜，非孔/沟槽填充
+CN-111826617-A,CN,2020-10-27,Electromagnetic wave shielding film and method for producing same,False,other,high,电磁屏蔽膜金属层电镀，非孔填充
+KR-20140130755-A,KR,2014-11-11,"Copper foil with carrier, method for manufacturing copper foil with carrier, copper foil with carrier for printed circuit board, and printed circuit board",False,other,high,载体铜箔制造，非孔槽填充或添加剂化学
+CN-115287714-A,CN,2022-11-04,Preparation method of electrolytic copper foil with high peel strength and high elongation,False,other,high,电解铜箔制备，非孔/沟槽填充
+CN-108998818-B,CN,2020-06-09,一种在闭孔泡沫铝表面沉积铜镀层的方法,False,other,high,闭孔泡沫铝表面沉积铜镀层，非孔/沟槽填充
+EP-3612345-B1,EP,2023-09-27,Method for forming a welded assembly and related gear,False,other,high,标题为焊接组件及齿轮，与酸性硫酸铜电镀填充无关
+US-2021079552-A1,US,2021-03-18,Methods for electropolishing and coating aluminum on air and/or moisture sensitive substrates,False,other,high,铝的电抛光与涂覆，非酸性硫酸铜孔填充
+TW-202302915-A,TW,2023-01-16,"Roughened copper foil, copper foil with carrier, copper-clad laminate, and printed wiring board",False,other,high,铜箔粗化表面形态，非孔填充或添加剂
+CN-101048537-A,CN,2007-10-03,Surface comprising a microstructure that reduces adhesion and associated production method,False,other,high,摘要为反向脉冲电镀制减粘附微结构，用于莲花效应自清洁，非孔填充
+US-2001054557-A1,US,2001-12-27,Electroplating of metals using pulsed reverse current for control of hydrogen evolution,False,other,high,摘要讲三价铬镀铬控制析氢，非酸性硫酸铜孔填充
+TW-202346655-A,TW,2023-12-01,半導體處理系統及操作其之方法及非暫態電腦可讀取媒體,False,unknown,high,摘要仅述浸没晶圆与图像监测液面，无电镀填充
+US-2019148302-A1,US,2019-05-16,Semiconductor Package and Method,False,unknown,high,摘要为封装结构与再分布层，未提电镀填充
+US-2014131072-A1,US,2014-05-15,Connection structure for a substrate and a method of fabricating the connection structure,False,other,high,摘要涉及连接垫、导电凸块和底部填充，非孔填充
+US-6127205-A,US,2000-10-03,Process for manufacturing a molded electronic component having pre-plated lead terminals,False,other,high,电容器预镀引线端子，非孔填充或酸性硫酸铜添加剂
+JP-5301115-B2,JP,2013-09-25,,False,other,high,太阳能电池接触电镀，非孔填充
+KR-20220158161-A,KR,2022-11-30,Electrolytic copper solution composition comprising fullerene,False,other,high,仅提铜电镀液及镀层均匀性，未涉及酸性硫酸铜或孔填充
+CN-106757212-B,CN,2018-02-02,ELECTROPLATING Sn-Ag ALLOY solution for wafer-level packaging,False,other,high,电镀锡银合金溶液，非酸性硫酸铜孔填充
+JP-6479265-B2,JP,2019-03-06,,False,unknown,high,标题与摘要均为空，无内容可判断
+CN-116164789-B,CN,2025-10-10,一种自校正可穿戴温湿度传感系统及制备方法和应用,False,other,high,温湿度传感系统，非酸性硫酸铜电镀填充
+KR-101745854-B1,KR,2017-06-20,Plating Apparatus for Golf Ball,False,other,high,标题为高尔夫球电镀装置，属电镀设备，非铜互连填充
+EP-4421215-A1,EP,2024-08-28,Steel sheet for cans and method for producing same,False,other,high,罐用钢板铬涂层，非酸性硫酸铜电镀填充
+CN-112331566-A,CN,2021-02-05,Manufacturing equipment and manufacturing method for surface roughness of lead frame,False,other,high,引线框架表面粗糙度电解铜，非孔沟槽填充
+EP-3275260-A1,EP,2018-01-31,A spatial diversity scheme in communication systems of beamforming,False,unknown,high,摘要为波束通信空间分集，与电镀填充无关
+CN-116752223-B,CN,2023-11-10,Local electroplating device for semiconductor lead frame die,False,other,high,摘要为引线框架局部电镀装置机械结构，非孔填充或添加剂
+EP-4265825-A1,EP,2023-10-25,"Cup-shaped chuck of substrate holding device, and substrate holding device",False,other,high,基板保持装置夹盘结构，非孔填充或添加剂
+US-2004178078-A1,US,2004-09-16,"Electroplated copper interconnection structure, process for making and electroplating bath",True,damascene,high,摘要含copper damascene及via openings填充
+CN-103898570-B,CN,2017-03-01,Stannum or tin alloy electric plating liquid,False,other,high,锡或锡合金电镀液，非铜填充
+CN-111690839-B,CN,2022-11-25,Thermally stable nickel-cobalt material and method of thermally stabilizing the nickel-cobalt material,False,other,high,镍钴材料热稳定，非酸性硫酸铜孔填充
+JP-5175992-B1,JP,2013-04-03,,False,unknown,low,标题与摘要均为空，无法判断
+US-2015376792-A1,US,2015-12-31,Atmospheric plasma apparatus for semiconductor processing,False,other,high,大气等离子体处理金属种子层，非电镀填充
+CN-119221071-A,CN,2024-12-31,电镀设备及电镀设备的清洗方法,False,other,high,电镀设备清洗方法，非孔填充或添加剂
+CN-119824493-A,CN,2025-04-15,"Electrolytic copper foil and preparation equipment, negative plate, battery monomer and battery thereof",False,other,high,电解铜箔制备设备，非孔填充
+CN-113564569-B,CN,2023-10-31,Lcp塑料的化学粗化及金属化工艺方法,False,other,high,LCP塑料金属化，酸铜仅表面电镀，非孔填充
+CN-105734628-B,CN,2018-10-02,Metal membrane formation device and metal film formation method,False,other,high,固体电解质膜沉积金属膜，非孔填充
+WO-2023146591-A1,WO,2023-08-03,Surging flow for bubble clearing in electroplating systems,False,other,high,摘要为电镀槽气泡清除与排液阀操作，非孔填充或添加剂
+KR-20130087493-A,KR,2013-08-06,"Metallization processes, mixtures, and electronic devices",False,unknown,low,标题仅提金属化工艺与混合物，未提酸性铜填充
+KR-20220119388-A,KR,2022-08-29,,False,unknown,low,标题为空、摘要为空，无法判断
+WO-2011029507-A1,WO,2011-03-17,Process for the electrolytic copper plating of zinc diecasting having a reduced tendency to blister formation,False,other,high,锌压铸件铜电镀防起泡，非孔填充
+EP-1553211-A1,EP,2005-07-13,"Tin-silver-copper plating solution, plating film containing the same, and method for forming the plating film",False,other,high,锡银铜合金电镀液，非酸性硫酸铜孔填充
+US-RE40386-E,US,2008-06-17,Chrome plated parts and chrome plating method,False,other,high,摘要为镀铬工艺，非酸性硫酸铜孔填充
+CN-114923871-A,CN,2022-08-19,一种铜电镀液中添加剂副产物相对含量水平的表征方法及其应用,False,other,high,铜电镀液添加剂副产物表征，未涉及孔填充
+EP-3080340-A1,EP,2016-10-19,Copper electrodeposition bath containing an electrochemically inert cation,True,damascene,high,摘要称沟槽bottom-up填充，开口低于40nm
+EP-1029949-A3,EP,2004-02-25,Supporting structure,False,unknown,low,无摘要，标题未涉及电镀填充
+EP-3575446-A4,EP,2020-11-04,"Surface-treated plated material, connector terminal, connector, ffc terminal, ffc, fpc and electronic component",False,unknown,high,标题为表面处理镀覆材料及连接器，未涉及孔填充
+US-11346014-B2,US,2022-05-31,"Electrolytic copper foil, method for producing same, and high-capacity Li secondary battery negative electrode including same",False,other,high,电解铜箔用于锂电负极集流体，非孔填充
+TW-I876386-B,TW,2025-03-11,Leveler and electroplating composition for filling via hole,True,pcb_via,high,PCB via hole填充用leveler，减少voids
+US-2022069425-A1,US,2022-03-03,Tab and battery including the tab,False,other,high,铜箔材料电池极耳，非孔/沟槽填充或添加剂
+JP-WO2015040998-A1,JP,2017-03-02,,False,unknown,low,无标题与摘要，无法判断
+JP-2020502728-A,JP,2020-01-23,,False,unknown,low,标题为None，摘要为空，无信息可判
+JP-6463735-B2,JP,2019-02-06,,False,unknown,low,标题与摘要均为空，无内容可判断
+CN-112118672-A,CN,2020-12-22,具有长岛状微结构的进阶反转电解铜箔及应用其的铜箔基板,False,other,high,摘要讲电解铜箔微粗糙面与树脂结合力，非孔填充
+US-10030315-B2,US,2018-07-24,Separation of alpha emitting species from plating baths,False,other,high,锡电镀及Polonium分离，非铜孔填充
+CN-206418212-U,CN,2017-08-18,Electroplate framework,False,other,high,涉及光伏电池电镀框架，非孔/沟槽填充或添加剂化学
+KR-102961155-B1,KR,2026-05-08,,False,unknown,low,标题与摘要均为空，无法判断
+WO-2024200956-A1,WO,2024-10-03,Method for treating packaging for radioactive material against corrosion,False,other,high,放射性包装表面电解沉积金属M防腐蚀，非孔填充
+JP-6024714-B2,JP,2016-11-16,,False,unknown,low,标题与摘要均为空，无法判断
+KR-20040076847-A,KR,2004-09-03,"Copper electrolytic solution containing quaternary amine compound polymer with specific skeleton and organo-sulfur compound as additives, and electrolytic copper foil manufactured using the same",False,other,high,电解铜箔制造，非孔沟槽填充
+CN-105586615-A,CN,2016-05-18,Method for pulse pre-nickeling of surface of magnesium alloy,False,other,high,镁合金表面预镀镍，非酸性硫酸铜填充
+US-8617362-B2,US,2013-12-31,Electrode and method of forming the master electrode,False,other,high,涉及电化学电池用电极结构，未提酸性硫酸铜或孔填充
+US-2013084656-A1,US,2013-04-04,Method for manufacturing a semiconductor device,False,unknown,high,检测电压调控基液/纯水浓度，未提孔填充或添加剂
+US-9222930-B2,US,2015-12-29,Fabrication of tunneling junction for nanopore DNA sequencing,False,other,high,电镀仅用于缩小隧道结，非孔/沟槽填充
+TW-201247946-A,TW,2012-12-01,Electroplating method,True,pcb_via,high,摘要提及硫酸铜电镀液填充通孔(via holes)
+US-7393786-B2,US,2008-07-01,Method for manufacturing copper wires on substrate of flat panel display device,False,other,high,平板显示copper wires，未提孔/沟槽填充
+CN-112236845-A,CN,2021-01-15,通过锌掺杂增强金属衬里的钝化和粘附,False,other,high,摘要讲阻挡层/掺杂衬里粘附，未提孔填充或添加剂
+CN-117480872-A,CN,2024-01-30,填充印刷电路板和其他基板中的通孔的单步电解方法,True,pcb_via,high,酸性铜电解质填充通孔和微过孔，PCB铜电镀
+EP-4204609-A4,EP,2024-10-30,Compositions and methods for the electrodeposition of nanotwinned copper,False,unknown,low,仅标题提纳米孪晶铜电沉积，未涉及填充或添加剂
+TW-200741870-A,TW,2007-11-01,Method and compositions for direct copper plating and filling to form interconnects in the fabrication of semiconductor devices,True,damascene,high,摘要提及铜电镀填充形成互连，属大马士革填充
+WO-2006122895-A1,WO,2006-11-23,Method for producing coated surfaces and use thereof,False,unknown,high,仅提金属层电沉积，未涉及铜填充或添加剂
+KR-20180080514-A,KR,2018-07-12,"Electrolytic Copper Foil Having High Corrosion Resistance and Excellent Adhesiveness with Active Material, Electrode Comprising The Same, Secondary Battery Comprising The Same, and Method for Manufacturing The Same",False,other,high,电解铜箔及电池电极，非孔/沟槽填充
+CN-112427485-B,CN,2022-12-20,Special energy-efficient production line of high tin bronze tire bead steel wire,False,other,high,摘要为高锡青铜钢丝生产线，含bronze plating device，非孔/沟槽填充
+US-2005201176-A1,US,2005-09-15,Method for the preparation of nanometer scale particle arrays and the particle arrays prepared thereby,False,other,high,纳米颗粒阵列，非孔/沟槽填充
+US-2022356596-A1,US,2022-11-10,Plating system and method of plating wafer,False,other,high,摘要仅描述电镀腔进出口和阻挡件，属设备结构
+EP-3961774-A1,EP,2022-03-02,Tab and battery including the tab,False,other,high,铜箔材料电池极耳，非孔填充或添加剂
+CN-111286770-A,CN,2020-06-16,Composite material with high binding force,False,other,high,铝基阳极氧化膜后电镀单金属，非孔填充
+WO-2014053300-A1,WO,2014-04-10,Holding device for a product and treatment method,False,other,high,涉及holding device密封与电接触，属电镀设备结构，非孔填充或添加剂
+CN-105732974-A,CN,2016-07-06,Amino sulfonic acid based polymers for copper electroplating,True,unknown,low,氨基磺酸系聚合物作铜电镀调平剂，未提填充
+US-12553143-B2,US,2026-02-17,Shock absorber and method for manufacturing shock absorber,False,other,high,三价铬镀层用于减震器活塞杆，非铜填充
+CN-118422201-A,CN,2024-08-02,在有价值的材料循环中制造电路板和/或基板,False,other,high,涉及电路板生产废料循环，未提电镀填充
+EP-4288999-A1,EP,2023-12-13,Method and wet chemical compositions for diffusion barrier formation,False,other,high,摘要为锰氧化物扩散阻挡层湿法，非酸性硫酸铜填充
+CN-105448755-B,CN,2019-02-15,一种铜柱凸点的封装方法及封装结构,False,other,high,铜柱凸点封装，非孔/沟槽填充
+KR-100662722-B1,KR,2006-12-28,Composite chromium plating film and sliding member having the same and its production method,False,other,high,标题为复合铬镀膜及滑动构件，非酸性硫酸铜填孔
+CN-103993345-A,CN,2014-08-20,Adjustable current shield for electroplating processes,False,unknown,high,摘要为“镀覆设备”的“电流屏蔽”结构，非孔填充或添加剂
+KR-102081078-B1,KR,2020-02-25,Flexible copper clad laminate and method for manufacturing the same,False,other,high,标题为柔性覆铜板制造，与酸性硫酸铜电镀填充无关
+CN-112626573-A,CN,2021-04-09,Method for directly electroplating copper on surface of magnesium alloy,False,other,high,焦磷酸铜直接镀铜，非酸性硫酸铜孔填充
+JP-2024124398-A,JP,2024-09-12,"Ultra-thin copper foil, method of manufacturing the same, and article manufactured therefrom",False,other,high,超薄铜箔制造，非孔填充
+KR-20020074195-A,KR,2002-09-28,"Copper electroplating liquid, pretreatment liquid for copper electroplating and method of copper electroplating",False,unknown,low,标题仅提铜电镀液，未涉及填充或添加剂
+US-2019100854-A1,US,2019-04-04,High resistance virtual anode for electroplating cell,False,other,high,高阻虚拟阳极属电镀槽设备结构，非孔填充或添加剂
+JP-2000174025-A,JP,2000-06-23,Microstructure having electromigration resistance and manufacture thereof,False,other,high,摘要讲Cu膜抗电迁移，未提孔/沟槽填充或添加剂
+CN-102839406-A,CN,2012-12-26,Wetting wave front control for reduced air entrapment during wafer entry into electroplating bath,False,other,high,仅晶片进入减少空气截留，非孔填充或添加剂
+EP-1516357-A2,EP,2005-03-23,Substrate holder and plating apparatus,False,other,high,涉及基板夹具与吸盘，未提酸性硫酸铜填充或添加剂
+JP-2020166983-A,JP,2020-10-08,Oxide superconducting wire rod,False,other,high,摘要为超导线材Cu plating稳定层硬度，非孔填充
+JP-7343474-B2,JP,2023-09-12,,False,unknown,low,标题摘要均无内容，无法判断
+US-12076965-B2,US,2024-09-03,Topology optimized high interface packing structures,False,other,high,摘要为层压材料多孔晶格结构，未涉及酸性硫酸铜电镀填充
+EP-3656892-C0,EP,2023-06-07,Method for co2 reduction into hydrocarbons,False,other,high,标题为CO2还原制烃，与酸性硫酸铜电镀填充无关
+WO-2017150283-A1,WO,2017-09-08,"Copper foil with carrier, production method for same, production method for coreless support with wiring layer, and production method for printed circuit board",False,other,high,铜箔载具与抗反射层，非孔填充
+KR-102441765-B1,KR,2022-09-07,Filling plating system and filling plating method,False,unknown,low,摘要为空，仅标题含Filling plating，不能确认酸性硫酸铜孔填充
+WO-2008036984-A2,WO,2008-03-27,Technique for plating substrate devices using voltage switchable dielectric material and light assistance,False,other,high,VSD材料光切换导电图形，未涉及酸性铜填充或添加剂
+EP-2017374-A2,EP,2009-01-21,Plating apparatus and method,False,other,high,摘要为电镀设备结构（diaphragm、循环系统），非填充添加剂
+CN-112593266-B,CN,2024-12-31,Sn镀覆材料及其制造方法,False,other,high,摘要为Sn镀覆材料及Cu-Sn合金层，非酸性硫酸铜孔填充
+TW-202511540-A,TW,2025-03-16,Compositions for the electrodeposition of nanotwinned copper,True,other,high,酸性硫酸铜含抑制剂/加速剂/整平剂，摘要称superfill铜于微电子基板features
+TW-202003926-A,TW,2020-01-16,High flat copper electroplating method and copper electroplating product,True,other,low,含整平剂/抑制剂/加速剂铜电镀配方，但未明确孔填充
+US-2004018675-A1,US,2004-01-29,Nickel plating process having controlled hydrogen concentration,False,other,high,镍电镀控氢，非酸性硫酸铜孔填充或添加剂
+CN-110137094-A,CN,2019-08-16,A kind of die-bonding method of SiC chip,False,other,high,摘要为SiC芯片贴片，采用氨基磺酸盐镀镍，非酸性硫酸铜填充
+JP-6853370-B2,JP,2021-03-31,,False,unknown,low,标题与摘要均为空，无法判断
+US-2024254645-A1,US,2024-08-01,Low temperature hybrid bonding metallization,True,tsv,high,摘要提及via内铜电镀及nanotwin copper层
+CN-110791746-A,CN,2020-02-14,Method and device for rapidly filling vertical silicon through hole with liquid alloy,False,tsv,high,填充材料为焊料合金，铜仅作润湿层
+JP-7194716-B2,JP,2022-12-22,,False,unknown,low,标题None，摘要为空，无法判断
+EP-2545596-B1,EP,2016-05-11,Methods for performing electrolytic processes and an etching process,False,unknown,low,仅提电解与蚀刻，未提酸性硫酸铜填充
+TW-I512149-B,TW,2015-12-11,Electrolytic copper plating solution and method of electrolytic copper plating,False,unknown,high,仅标题，未提填充或添加剂化学
+US-9206493-B2,US,2015-12-08,"Method for leaching copper oxide, replacing sulfuric acid with a non-polluting organic leaching agent",False,other,high,铜氧化物浸出，非酸性硫酸铜电镀填充
+TW-201715087-A,TW,2017-05-01,自含有α胺基酸及雙環氧化物的反應產物的銅電鍍浴電鍍光致抗蝕劑限定的特徵之方法,False,other,high,摘要提及光致抗蚀剂限定特征，非孔/沟槽填充
+EP-1592825-A1,EP,2005-11-09,Mixture of oligomeric phenazinium compounds and acid bath for electrolytically depositing a copper deposit,True,unknown,high,酸性铜电镀液添加剂，含低聚吩嗪鎓化合物
+JP-5985812-B2,JP,2016-09-06,,False,unknown,high,标题与摘要均为空，无内容可判断
+TW-201739956-A,TW,2017-11-16,Method of filling through-holes to reduce voids and other defects,True,pcb_via,high,摘要提及电镀铜填充through-holes，属孔填充
+KR-101796326-B1,KR,2017-11-09,Substrate processing device and substrate processing method,False,unknown,low,仅标题为基板处理设备，无摘要支持酸性硫酸铜填充
+US-2013112110-A1,US,2013-05-09,Chemical and electrochemical synthesis and deposition of chalcogenides from room temperature ionic liquids,False,other,high,摘要为硫族化物玻璃薄膜沉积，非酸性硫酸铜填充
+KR-101392779-B1,KR,2014-05-08,Wafer substrate carrier apparatus for bifacial electroplating bifacial solar cells,False,other,high,标题为双面太阳能电池电镀载具装置，属设备结构，非孔填充
+JP-2018517794-A,JP,2018-07-05,,False,unknown,low,无标题摘要内容
+US-2013264214-A1,US,2013-10-10,Metal plating for ph sensitive applications,False,other,high,仅semiconductors金属电镀，非孔填充
+US-11549903-B1,US,2023-01-10,Enhanced microfabrication using electrochemical techniques,False,other,high,摘要涉及etching蚀刻终点监测，非电镀填充
+KR-102920504-B1,KR,2026-02-02,,False,unknown,low,标题与摘要均为空，无法判断
+JP-7878657-B2,JP,2026-06-23,,False,unknown,low,无标题与摘要内容，无法判断
+CN-101426959-A,CN,2009-05-06,"Electrolytic copper foil, surface-treated copper foil using the electrolytic copper foil, copper-clad laminate using the surface-treated copper foil, and method for producing the electrolytic copper foil",False,other,high,电解铜箔制造，非孔/沟槽填充
+EP-1009869-A1,EP,2000-06-21,Cyanide-free monovalent copper electroplating solutions,False,other,high,碱性无氰一价铜镀液，非酸性硫酸铜填充
+JP-2016526094-A,JP,2016-09-01,,False,unknown,low,标题与摘要均为空，无内容可判断
+US-2015017467-A1,US,2015-01-15,Ternary or quaternary alloy coating for steam ageing and cured humidity adhesion elongated steel element comprising a ternary or quaternary brass alloy coating and corresponding method,False,other,high,铜锌合金涂层用于钢丝橡胶粘合，非孔填充
+CN-1320960-A,CN,2001-11-07,形成无铅凸点互连的方法,False,other,high,电镀纯锡或锡合金焊料凸点，非酸性硫酸铜填孔
+TW-202424278-A,TW,2024-06-16,Flow distribution apparatus for an inert anode plating cell,False,other,high,惰性阳极电镀槽结构，未提孔填充或添加剂
+KR-102900334-B1,KR,2025-12-15,Rust-preventing bath for coating copper foil and copper foil manufacturing apparatus including the same,False,other,high,标题为铜箔防锈浴及制造设备，非孔填充
+KR-20150082541-A,KR,2015-07-15,Composition for metal electroplating comprising leveling agent,False,unknown,low,摘要缺失，无法判断是否酸性硫酸铜填充
+CN-112210813-B,CN,2024-11-29,Accommodating cavity and wafer electroplating system comprising same,False,other,high,晶圆电镀系统容纳腔及过滤气泡，属设备结构
+KR-20080069913-A,KR,2008-07-29,Method for improving the performance of nickel electrodes,False,other,high,镍电极、氯化钠电解，非酸性硫酸铜填充
+US-2013220685-A1,US,2013-08-29,"Copper foil for printed wiring board, method for producing said copper foil, resin substrate for printed wiring board and printed wiring board",False,other,high,铜箔粗糙层改善树脂粘附，非孔填充
+US-2025219100-A1,US,2025-07-03,"Copper foil, electrode including the same, secondary battery including the same, and method of manufacturing the same",False,other,high,铜箔、电极及二次电池，非孔填充
+CN-102011169-B,CN,2014-10-08,Electroplating apparatus and electroplating method,False,other,high,摘要仅涉及电镀装置槽体循环结构，未提酸性硫酸铜或孔填充
+EP-1133588-A2,EP,2001-09-19,Stratified composite material for sliding elements and method for the production thereof,False,other,high,摘要为电镀滑动层合金，非酸性硫酸铜孔填充
+JP-WO2022154102-A1,JP,2022-07-21,,False,unknown,low,标题为None且摘要为空，无法判断
+KR-20130010492-A,KR,2013-01-28,Anodized coating over aluminum and aluminum alloy coated substrates and coated articles,False,other,high,阳极氧化涂层，非铜电镀填充
+TW-201127999-A,TW,2011-08-16,Copper electroplating composition,True,unknown,high,含抑制剂/加速剂/整平剂，用于微沟槽或通孔金属化
+KR-101705734-B1,KR,2017-02-14,Copper electroplating solution and method of copper electroplating using the same,False,unknown,low,标题仅提“Copper electroplating solution”，无孔填充或添加剂信息
+CN-108728879-A,CN,2018-11-02,The complex and preparation method thereof of ferrous metals and plastics,False,other,high,涉及铁基金属与塑料复合及电镀层，非酸性硫酸铜孔填充
+US-2019330754-A1,US,2019-10-31,"Electrolytic copper foil for secondary battery, having enhanced physical properties at low temperature, and method for producing the same",False,other,high,电解铜箔用于二次电池，非孔填充，属铜箔制造
+JP-2018119219-A,JP,2018-08-02,"Substrate holder, method for holding substrate with substrate holder, and plating device",False,other,high,基板保持具与屏蔽板改善膜厚均匀性，非孔填充
+EP-1524338-A4,EP,2008-02-27,Plating device,False,other,high,标题为电镀设备，属设备结构不相关
+CN-106884191-A,CN,2017-06-23,"A kind of electrolyte for differential arc oxidation, differential arc oxidation method and application",False,other,high,微弧氧化电解液，非酸性硫酸铜电镀填充
+CN-110351956-A,CN,2019-10-18,A method of it is formed a film direct electroplating line plate based on graphene,False,other,high,石墨烯成膜直接电镀取代沉铜，未提孔填充
+WO-2018057707-A1,WO,2018-03-29,Copper electrodeposition in microelectronics,True,damascene,high,摘要称用于半导体集成电路超填充亚微米特征，含抑制剂添加剂
+CN-102381032-A,CN,2012-03-21,Method of manufacturing liquid discharge head,False,other,high,金属模具形成流路，未涉及酸性硫酸铜电镀
+JP-2000511235-A,JP,2000-08-29,,False,unknown,low,标题摘要均为空，无内容可判断
+CN-222499405-U,CN,2025-02-18,AEM electrolyzed water catalyst and electrolytic tank,False,other,high,电解水催化剂及电解槽，与铜电镀填充无关
+KR-20230141859-A,KR,2023-10-10,,False,unknown,low,标题摘要均为空，无内容可判断
+EP-2586893-A2,EP,2013-05-01,Copper plating bath and method,True,unknown,high,含leveling agent且沉积planar铜层
+CN-110769616-A,CN,2020-02-07,Method for manufacturing circuit board structure,False,unknown,low,(JSON截断，靠正则兜底)
+US-2019186035-A1,US,2019-06-20,Articles including surface coatings and methods to produce them,False,unknown,high,摘要仅涉及耐腐蚀涂层，未提电镀填充
+EP-1525609-B1,EP,2008-11-26,Device for etching semiconductors with a large surface area,False,other,high,摘要为电解液蚀刻晶圆，非孔填充
+TW-201602424-A,TW,2016-01-16,用於在反應性金屬膜上電化學沉積金屬的方法（二）,False,other,high,摘要为反应性金属膜上电化学沉积，未提酸性硫酸铜或孔填充
+US-2025313689-A1,US,2025-10-09,Thermoplastic composition for metal plating,False,other,high,热塑性组合物用于金属镀覆，未涉及酸性硫酸铜填孔或添加剂
+JP-2025063010-A,JP,2025-04-15,Metal-clad laminates having polymer films and metal layers,False,other,high,摘要为金属覆铜板及聚合物膜金属层，非孔填充
+JP-WO2014156362-A1,JP,2017-02-16,,False,unknown,low,标题与摘要均为空，无法判断
+KR-20250105301-A,KR,2025-07-08,Plating device,False,other,high,电镀装置结构，摘要未提孔填充或添加剂
+JP-3967879-B2,JP,2007-08-29,,False,unknown,low,标题None摘要为空，无填充或添加剂信息
+US-2016040295-A1,US,2016-02-11,Method for activating a copper surface for electroless plating,False,other,high,化学镀铜表面活化，非酸性硫酸铜填充
+US-9788423-B2,US,2017-10-10,Copper foil with carrier,False,other,high,涉及印刷电路板铜箔粗糙层与树脂粘附，非孔填充
+US-2019051446-A1,US,2019-02-14,"Coil pattern, method for forming same, and chip device including same",False,other,high,线圈图案与各向异性镀层，非孔槽填充
+US-2004163963-A1,US,2004-08-26,Method of supplying solution for electrochemical processes from double-cavity electrode housing,False,other,high,阳极组件双腔供液，属电镀设备结构
